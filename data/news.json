@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 05:07:08",
+  "updated_at": "2026-12-18 05:48:47",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -63,6 +63,50 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/421/0009352057?sid=105",
+      "title": "연내 500만씩 확보하라…'모두의AI' 3사, 정부지원금 놓고 경쟁",
+      "press": "뉴스1",
+      "reporter": "",
+      "time_text": "8분 전",
+      "published_ts": 1797540000,
+      "published_at": "2026-12-18 05:40:00",
+      "snippet": "정부가 추진하는 대국민 인공지능(AI) 서비스 '모두의 AI'에 참여한 SK텔레콤(017670)·KT(030200)·카카오(035720)가 각각 연내 월간 활성 이용자 수(MAU) 500만... KT는 내년 2000만 명 규모의 월간 이용자 트래픽을 수용할 수 있도록 시스템을 구축한다는 방침을 공개하기도 했다. 다만 현재 국내 AI 서비스 이용자...",
+      "is_important": true,
+      "body_preview": "SKT·KT·카카오 각각 MAU 500만명 목표…첫날 합산 이용 100만 돌파정부 인프라 지원비 1700억 성과별 배분…서비스 품질 경쟁 본격화 대국민 인공지능(AI) 서비스 '모두의 AI' 서비스 공개 행사에서 유용하 카카오 모두의 AI 프로덕트 총괄이 '톡톡박사'를 소개하고 있다. ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이민주 기자 = 정부가 추진하는 대국민 인공지능(AI) 서비스 '모두의 AI'에 참여한 SK텔레콤(017670)·KT(030200)·카카오(035720)가 각각 연내 월간 활성 이용자 수(MAU) 500만 명 확보를 목표로 경쟁에 나섰다.내년 정부가 투입하는 인프라 지원비 1700억 원도 이용 실적과 서비스 만족도 등에 따라 차등 배분된다. 3사는 기존 플랫폼의 이용자 기반을 활용해 초기 이용자를 확보하는 한편 서비스 품질과 편의성을 높여 이용자 확대에 나설 계획이다.18일 과학기술정보통신부와 업계에 따르면 모두의 AI는 출시 첫날인 15일 3개 서비스의 합산 이용자 수가 100만 명을 넘어섰다. 과기정통부는 지난 17일 열린 '디지털플랫폼 정책포럼·자율기구 최종보고회'에서 이 같은 실적을 공개했다.데이터플랫폼 기업 아이지에이웍스의 모바일인덱스에 따르면 SK텔레콤의 '에이닷올' 정식 출시일인 15일 일간 활성 이용자 수(DAU)는 34만 2895명으로 집계됐다. 서비스 개편 전날(14만 592명) 대비 143.9% 증가했다.에이닷올은 SK텔레콤이 기존 에이닷을 개편해 선보인 AI 에이전트다. 모바일인덱스의 15일 이용자 수는 에이닷올과 업데이트 이전 버전의 에이닷 앱 이용자를 합산한 수치다.",
+      "important_sentence": "SKT·KT·카카오 각각 MAU 500만명 목표…첫날 합산 이용 100만 돌파정부 인프라 지원비 1700억 성과별 배분…서비스 품질 경쟁 본격화 대국민 인공지능(AI) 서비스 '모두의 AI' 서비스 공개 행사에서 유용하 카카오 모두의 AI 프로덕트 총괄이 '톡톡박사'를 소개하고 있다.",
+      "summary_line": "정부가 추진하는 대국민 인공지능(AI) 서비스 '모두의 AI'에 참여한 SK텔레콤(017670)·KT(030200)·카카오(035720)가 각각 연내 월간 활성 이용자 수(MAU) 500만 명 확보를 목표로 경쟁에 나섰다.내년 정부가 투입하는 인프라 지원비 1700억 원도 이용 실적과 서비스 만족도 등에 따라 차등 배분된다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/044/0000293569?sid=104",
+      "title": "[Editorial] Free isn’t enough",
+      "press": "코리아헤럴드",
+      "reporter": "",
+      "time_text": "11면 1단",
+      "published_ts": 1797539472,
+      "published_at": "2026-12-18 05:31:12",
+      "snippet": "The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search...",
+      "is_important": false,
+      "body_preview": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacyA free service can still carry a hefty price. In artificial intelligence, the bill may arrive through public subsidies or lost confidence in a tool that has yet to earn users’ trust. That is the test facing South Korea’s “AI for all” initiative.The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV.Yet the launch brought access failures, slow answers and search problems. Most glitches eased later in the day, and Science and ICT Minister Bae Kyung-hoon apologized Wednesday. But doubts about the usefulness of public AI will take longer to dispel.President Lee Ja",
+      "summary_line": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacyA free service can still carry a hefty price."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/421/0009352054?sid=105",
+      "title": "모두의AI가 예약·결제 실수하면 누가 책임지나…약관 제각각",
+      "press": "뉴스1",
+      "reporter": "",
+      "time_text": "18분 전",
+      "published_ts": 1797539400,
+      "published_at": "2026-12-18 05:30:00",
+      "snippet": "18일 뉴스1 취재에 따르면 모두의AI 서비스를 운영 중인 SK텔레콤(017670)과 KT(030200), 카카오(035720)는 각각 다른 기준의 책임 범위를 서비스 약관에 명시하고... KT '이음큐브'는 이용자 요청에 따라 AI가 정보 검색이나 외부 서비스 호출 등을 수행하는 행위를 '실행'으로 정의한다. 이용약관 제8조는 AI가 기술적...",
+      "is_important": true,
+      "body_preview": "이용자 승인·AI 오작동·외부 서비스 오류…상황별 책임 기준 달라\"책임 소재와 피해보상 기준이 명확하게 정립돼야\" 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사에서 방문객들이 부스를 둘러보고 있다. 2026.12.14 ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이기범 신민경 기자 = 인공지능(AI)에게 KTX 승차권 예약을 맡겼는데 날짜를 잘못 지정하거나 이용자가 승인하지 않은 예약을 진행했다면 누가 책임져야 할까.대국민 AI 서비스 '모두의AI'가 전화를 대신 걸거나 KTX 예매를 처리하는 등 이용자의 일상 업무를 수행하는 기능을 선보였지만, AI가 업무를 잘못 처리했을 때의 책임 기준은 업체마다 다르게 규정돼 있다. 이용자의 지시와 승인 여부, 외부 서비스의 오류 등 사고가 발생한 상황에 따라 책임 소재를 가리는 문제도 복잡해질 수 있다.18일 뉴스1 취재에 따르면 모두의AI 서비스를 운영 중인 SK텔레콤(017670)과 KT(030200), 카카오(035720)는 각각 다른 기준의 책임 범위를 서비스 약관에 명시하고 있는 것으로 확인됐다.우선 AI가 이용자의 요청대로 업무를 수행하는 경우다. 세 서비스 중 AI 에이전트의 대리 업무와 관련한 사항을 비교적 구체적으로 명시한 건 SK텔레콤의 '에이닷올'이다. SK텔레콤은 이용자의 요청이나 사전 설정에 따라 AI가 조회, 예약, 주문, 일정관리 등을 대신 수행하는 행위를 '대리수행업무'로 정의한다.에이닷올 이용약관 제16조는 이용자가 업무 대상과 조건을 명확히 입력하도록 하고, AI가 위임 범위를 벗어나는 행동을 하려면 이용자 확인을 거치도록 ",
+      "important_sentence": "2026.12.14 ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이기범 신민경 기자 = 인공지능(AI)에게 KTX 승차권 예약을 맡겼는데 날짜를 잘못 지정하거나 이용자가 승인하지 않은 예약을 진행했다면 누가 책임져야 할까.대국민 AI 서비스 '모두의AI'가 전화를 대신 걸거나 KTX 예매를 처리하는 등 이용자의 일상 업무를 수행하는 기능을 선보였지만, AI가 업무를 잘못 처리했을 때의 책임 기준은 업체마다 다르게 규정돼 있다.",
+      "summary_line": "이용자 승인·AI 오작동·외부 서비스 오류…상황별 책임 기준 달라\"책임 소재와 피해보상 기준이 명확하게 정립돼야\" 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사에서 방문객들이 부스를 둘러보고 있다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/020/0003770681?sid=102",
