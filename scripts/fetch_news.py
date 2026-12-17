@@ -38,6 +38,144 @@ def matches_rule(rule, text_lower):
     return all(tok in text_lower for tok in tokens)
 
 
+# 마침표·물음표·느낌표 같은 문장 종결 부호 뒤의 공백에서만 자른다.
+# (소수점 "5.26%" 처럼 부호 뒤에 공백이 없는 경우는 나누지 않는다.)
+SENTENCE_BOUNDARY = re.compile(r"(?<=[.!?。？！][\"'”’)\]])\s+|(?<=[.!?。？！])\s+")
+# 일부 언론사가 쓰는 "표지.ㅣ본문" 형태의 구분자
+SENTENCE_BOUNDARY_PIPE = re.compile(r"(?<=[.!?。？！][\"'”’)\]])\s*[ㅣ｜]\s*|(?<=[.!?。？！])\s*[ㅣ｜]\s*")
+CAPTION_HINTS = ("사진=", "자료=", "제공=", "ⓒ", "그래픽=", "이미지입니다", "자료사진", "표지")
+QUOTE_CHARS = "\"'“”‘’"
+LEAD_TAG = re.compile(r"^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]]\s*)+")
+BYLINE_PREFIX = re.compile(r"^.{0,40}?(?:기자|특파원|앵커)\s*[=|｜]\s*")
+
+
+def strip_matching_quotes(text):
+    s = (text or "").strip()
+    while len(s) > 1 and s[0] in QUOTE_CHARS and s[-1] == s[0]:
+        s = s[1:-1].strip()
+    return s
+
+
+def split_sentences(text):
+    """기사 본문·검색 요약을 문장 단위로 나눈다. (한국어 기사 문장 경계 고려)"""
+    t = re.sub(r"\s+", " ", text or "").strip()
+    if not t:
+        return []
+    out = []
+    for piece in SENTENCE_BOUNDARY_PIPE.split(t):
+        for chunk in SENTENCE_BOUNDARY.split(piece):
+            chunk = strip_matching_quotes(chunk)
+            if chunk:
+                out.append(chunk)
+    return out
+
+
+def norm_text(text):
+    """문장 비교용 정규화 (공백·부호·따옴표 제거, 소문자)."""
+    return re.sub(r"[\s\"'“”‘’·,.\-–—…!?]", "", text or "").lower()
+
+
+def clean_sentence(sent):
+    """요약문에 앞서 붙는 앵커 태그·바이라인·사진 캡션을 걷어낸다."""
+    s = (sent or "").strip()
+    s = LEAD_TAG.sub("", s).strip()
+    s = BYLINE_PREFIX.sub("", s).strip()
+    for hint in ("이미지입니다", "사진=", "자료=", "제공=", "그래픽=", "ⓒ", "표지"):
+        idx = s.find(hint)
+        if 0 <= idx <= 100:
+            rest = s[idx + len(hint):].lstrip(" .·,|ㅣ\"'”’")
+            if len(rest) >= 20:
+                s = rest
+                break
+    return re.sub(r"^([A-Za-z]{2,5})\s+\1", r"\1", s).strip()
+
+
+def find_important_sentence(sentences, importants):
+    """중요 키워드 토큰이 모두 들어간 첫 번째 문장을 돌려준다."""
+    for sent in sentences:
+        low = sent.lower()
+        for rule in importants:
+            if matches_rule(rule, low):
+                return sent
+    return ""
+
+
+def fit_important_sentence(sent, importants, max_len=110):
+    """한 줄에 잘려도 중요 키워드가 보이도록, 키워드가 뒤쪽에 있으면 앞 절에서 끊는다."""
+    if len(sent) <= max_len:
+        return sent
+    low = sent.lower()
+    positions = [low.find(tok) for rule in importants for tok in rule.lower().split() if tok]
+    positions = [p for p in positions if p >= 0]
+    if not positions:
+        return sent
+    pos = min(positions)
+    if pos < max_len - 40:
+        return sent
+    start = 0
+    for m in re.finditer(r"(?:,|·|…|\.\.\.)\s*", sent[:pos]):
+        start = m.end()
+    if start == 0:
+        start = max(0, pos - 30)
+    chunk = sent[start:].strip()
+    if len(chunk) > max_len:
+        chunk = chunk[:max_len].rstrip() + "…"
+    return ("…" if start > 0 else "") + chunk
+
+
+def pick_summary_line(sentences, title="", important_sentence=""):
+    """기사 대표 요약 한 문장을 고른다. (중요 문장과 겹치면 다음 문장 우선)"""
+    key_norm = norm_text(important_sentence)
+    title_norm = norm_text(title)
+    fallback = ""
+    for sent in sentences:
+        sent = clean_sentence(sent)
+        if len(sent) < 12:
+            continue
+        if any(hint in sent for hint in CAPTION_HINTS):
+            continue
+        n = norm_text(sent)
+        if not n:
+            continue
+        if title_norm and n == title_norm and not fallback:
+            continue
+        if not fallback:
+            fallback = sent
+        if n != key_norm:
+            return sent
+    return fallback
+
+
+def is_important_now(item, importants):
+    hay = f"{item.get('title', '')} {item.get('snippet', '')} {item.get('body_preview', '')}".lower()
+    return bool(item.get("is_important")) or any(matches_rule(r, hay) for r in importants)
+
+
+def derive_card_lines(item, importants, body_full=""):
+    """중요 문장(1줄)과 요약 문장(1~2줄)을 계산한다.
+
+    body_full 은 상세페이지에서 받은 전체 본문(최대 4000자). 없으면 body_preview(800자)를 쓴다.
+    """
+    body = body_full or item.get("body_preview") or ""
+    snippet = item.get("snippet") or ""
+    body_sents = split_sentences(body)
+    snip_sents = split_sentences(snippet)
+    pool = body_sents or snip_sents
+
+    important_sentence = ""
+    if is_important_now(item, importants):
+        important_sentence = find_important_sentence(pool, importants)
+        if not important_sentence:
+            important_sentence = find_important_sentence(snip_sents, importants)
+        if important_sentence:
+            important_sentence = fit_important_sentence(important_sentence, importants)
+
+    summary_line = pick_summary_line(pool, item.get("title", ""), important_sentence)
+    if not summary_line:
+        summary_line = pick_summary_line(snip_sents, item.get("title", ""), important_sentence)
+    return important_sentence, summary_line
+
+
 def parse_naver_time(time_text, now_dt):
     t = (time_text or "").strip()
     dt = now_dt
@@ -322,6 +460,17 @@ def main():
     kw_set = set(keywords)
     kept_existing = [a for a in existing.get("articles", []) if a.get("keyword") in kw_set]
 
+    # 이미 수집된 기사(2줄 요약 필드가 없는 기존 데이터)도 현재 중요 키워드 기준으로 보강
+    for a in kept_existing:
+        needs_summary = not a.get("summary_line")
+        needs_important = is_important_now(a, importants) and not a.get("important_sentence")
+        if needs_summary or needs_important:
+            imp_sent, sum_line = derive_card_lines(a, importants)
+            if imp_sent:
+                a["important_sentence"] = imp_sent
+            if sum_line and needs_summary:
+                a["summary_line"] = sum_line
+
     seen = {f"{a['keyword']}|{a['url']}" for a in kept_existing}
     with ThreadPoolExecutor(max_workers=4) as pool:
         batches = list(pool.map(fetch_kw, keywords))
@@ -360,6 +509,12 @@ def main():
         it["is_important"] = any(matches_rule(im, full_text) for im in importants)
         if body_text:
             it["body_preview"] = body_text[:800]
+        # 화면용 2줄 요약: 중요 문장(진한 1줄) + 요약 문장(1~2줄)
+        important_sentence, summary_line = derive_card_lines(it, importants, body_full=body_text)
+        if important_sentence:
+            it["important_sentence"] = important_sentence
+        if summary_line:
+            it["summary_line"] = summary_line
         new_articles.append(it)
 
     merged = new_articles + kept_existing

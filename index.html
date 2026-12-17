@@ -47,7 +47,15 @@
   .kw { background: var(--naver-soft); color: var(--naver-dark); font-weight: 700; padding: 2px 7px; border-radius: 6px; margin-right: 6px; }
   .title-link { color: var(--text); text-decoration: none; font-size: 15px; font-weight: 700; }
   .title-link:hover { text-decoration: underline; }
-  .snip { margin: 0; font-size: 13px; color: var(--text-sub); }
+  .lines { display: flex; flex-direction: column; gap: 4px; }
+  .line-imp { margin: 0; font-size: 13.5px; font-weight: 700; color: var(--text); border-left: 3px solid var(--amber); padding-left: 7px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden; }
+  .line-sum { margin: 0; font-size: 12.8px; line-height: 1.5; color: var(--text-sub); display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+  .line-sum.one { -webkit-line-clamp: 1; line-clamp: 1; }
+  .line-sum.two { -webkit-line-clamp: 2; line-clamp: 2; }
+  @media (prefers-color-scheme: dark) {
+    .line-imp { color: #ffffff; background: rgba(251, 191, 36, 0.12); border-radius: 4px; padding: 2px 6px 2px 7px; }
+    .line-sum { color: #d7dee8; }
+  }
   .url-link { font-family: ui-monospace, monospace; font-size: 11.5px; color: var(--naver-dark); word-break: break-all; }
   .foot { font-family: ui-monospace, monospace; font-size: 11.5px; color: var(--text-muted); }
   .empty { grid-column: 1 / -1; text-align: center; padding: 40px; border: 1px dashed var(--border); border-radius: 12px; color: var(--text-muted); }
@@ -137,6 +145,156 @@ function matchTokens(rule, hay) {
   return toks.length > 0 && toks.every(t => hay.includes(t));
 }
 
+/* ---------- 카드 2줄 요약: 중요 문장 1줄 + 요약 문장 1~2줄 ---------- */
+const SENT_END = ".!?。？！";
+const QUOTE_PAIRS = "\"'“”‘’)」』";
+const CAPTION_HINTS = ["사진=", "자료=", "제공=", "그래픽=", "ⓒ", "이미지입니다", "표지"];
+const lineCache = new Map();
+
+function normLine(s) {
+  return String(s || "").replace(/[\s\"'“”‘’·,.\-–—…!?]/g, "").toLowerCase();
+}
+
+function stripQuotes(s) {
+  let t = String(s || "").trim();
+  while (t.length > 1 && QUOTE_PAIRS.includes(t[0]) && t[t.length - 1] === t[0]) t = t.slice(1, -1).trim();
+  return t;
+}
+
+function splitSentences(text) {
+  const t = String(text || "").replace(/\s+/g, " ").trim();
+  if (!t) return [];
+  const out = [];
+  let start = 0, i = 0;
+  while (i < t.length) {
+    if (SENT_END.includes(t[i])) {
+      let j = i + 1;
+      while (j < t.length && QUOTE_PAIRS.includes(t[j])) j++;
+      if (j >= t.length || t[j] === " ") {
+        out.push(t.slice(start, j));
+        let k = j;
+        while (k < t.length && t[k] === " ") k++;
+        if (k < t.length && (t[k] === "ㅣ" || t[k] === "｜")) {
+          k++;
+          while (k < t.length && t[k] === " ") k++;
+        }
+        start = k;
+        i = k;
+        continue;
+      }
+    }
+    i++;
+  }
+  if (start < t.length) out.push(t.slice(start));
+  return out.map(stripQuotes).filter(Boolean);
+}
+
+function cleanSentence(raw) {
+  let t = String(raw || "").trim();
+  t = t.replace(/^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]]\s*)+/, "").trim();
+  t = t.replace(/^.{0,40}?(?:기자|특파원|앵커)\s*[=|｜]\s*/, "").trim();
+  for (const hint of ["이미지입니다", "사진=", "자료=", "제공=", "그래픽=", "ⓒ", "표지"]) {
+    const idx = t.indexOf(hint);
+    if (idx >= 0 && idx <= 100) {
+      const rest = t.slice(idx + hint.length).replace(/^[ .·,|ㅣ\"'”’]+/, "");
+      if (rest.length >= 20) { t = rest; break; }
+    }
+  }
+  return t.replace(/^([A-Za-z]{2,5})\s+\1/, "$1").trim();
+}
+
+function findImportantSentence(sentences, importants) {
+  for (const s of sentences) {
+    const low = s.toLowerCase();
+    for (const rule of importants) if (matchTokens(rule, low)) return s;
+  }
+  return "";
+}
+
+function fitSentence(sent, importants, maxLen = 110) {
+  if (sent.length <= maxLen) return sent;
+  const low = sent.toLowerCase();
+  let pos = -1;
+  importants.forEach(rule => {
+    rule.toLowerCase().split(/\s+/).filter(Boolean).forEach(tok => {
+      const p = low.indexOf(tok);
+      if (p >= 0 && (pos < 0 || p < pos)) pos = p;
+    });
+  });
+  if (pos < 0 || pos < maxLen - 40) return sent;
+  let start = 0;
+  for (let i = 0; i < pos; i++) if (",·…".includes(sent[i])) start = i + 1;
+  if (!start) start = Math.max(0, pos - 30);
+  let chunk = sent.slice(start).trim();
+  if (chunk.length > maxLen) chunk = chunk.slice(0, maxLen).trim() + "…";
+  return (start > 0 ? "…" : "") + chunk;
+}
+
+function pickSummary(sentences, title, importantSentence) {
+  const keyN = normLine(importantSentence);
+  const titleN = normLine(title);
+  let fallback = "";
+  for (const raw of sentences) {
+    const s = cleanSentence(raw);
+    if (s.length < 12) continue;
+    if (CAPTION_HINTS.some(h => s.includes(h))) continue;
+    const n = normLine(s);
+    if (!n) continue;
+    if (titleN && n === titleN && !fallback) continue;
+    if (!fallback) fallback = s;
+    if (n !== keyN) return s;
+  }
+  return fallback;
+}
+
+function isImportantNow(a, importants) {
+  if (a.is_important) return true;
+  const hay = `${a.title || ""} ${a.snippet || ""} ${a.body_preview || ""}`.toLowerCase();
+  return importants.some(r => matchTokens(r, hay));
+}
+
+function cardLines(a, importants) {
+  const cacheKey = `${a.url || ""}|${importants.join(",")}`;
+  const cached = lineCache.get(cacheKey);
+  if (cached) return cached;
+
+  const bodySents = splitSentences(a.body_preview || "");
+  const snipSents = splitSentences(a.snippet || "");
+  const pool = bodySents.length ? bodySents : snipSents;
+  const isImp = isImportantNow(a, importants);
+
+  let importantSentence = "";
+  if (isImp) {
+    const stored = String(a.important_sentence || "").trim();
+    if (stored && importants.some(r => matchTokens(r, stored.toLowerCase()))) {
+      importantSentence = stored;
+    } else {
+      importantSentence = findImportantSentence(pool, importants) || findImportantSentence(snipSents, importants);
+      if (importantSentence) importantSentence = fitSentence(importantSentence, importants);
+    }
+  }
+
+  let summary = String(a.summary_line || "").trim();
+  if (!summary || normLine(summary) === normLine(importantSentence)) {
+    summary = pickSummary(pool, a.title, importantSentence) || pickSummary(snipSents, a.title, importantSentence);
+  }
+
+  const res = { isImp, importantSentence, summary };
+  lineCache.set(cacheKey, res);
+  return res;
+}
+
+function linesHtml(L) {
+  const parts = [];
+  if (L.importantSentence) {
+    parts.push(`<p class="line-imp" title="${esc(L.importantSentence)}">${esc(L.importantSentence)}</p>`);
+  }
+  if (L.summary && normLine(L.summary) !== normLine(L.importantSentence)) {
+    parts.push(`<p class="line-sum ${L.importantSentence ? "one" : "two"}" title="${esc(L.summary)}">${esc(L.summary)}</p>`);
+  }
+  return parts.length ? `<div class="lines">${parts.join("")}</div>` : "";
+}
+
 function render() {
   const kws = data.keywords || [];
   document.getElementById("strip").innerHTML =
@@ -145,10 +303,11 @@ function render() {
 
   const q = searchQuery.trim().toLowerCase();
   const localEx = localExText.split(",").map(s => s.trim()).filter(Boolean);
+  const importants = data.importants || [];
 
   let list = (data.articles || []).filter(a => {
     if (kwFilter !== "ALL" && a.keyword !== kwFilter) return false;
-    if (impOnly && !a.is_important) return false;
+    if (impOnly && !isImportantNow(a, importants)) return false;
     const hay = `${a.title || ""} ${a.snippet || ""} ${a.body_preview || ""} ${a.press || ""} ${a.reporter || ""}`.toLowerCase();
     if (q && !matchTokens(q, hay)) return false;
     if (localEx.some(ex => matchTokens(ex, hay))) return false;
@@ -156,7 +315,10 @@ function render() {
   });
 
   list.sort((a, b) => {
-    if (sortMode === "imp" && a.is_important !== b.is_important) return (b.is_important?1:0)-(a.is_important?1:0);
+    if (sortMode === "imp") {
+      const ai = isImportantNow(a, importants), bi = isImportantNow(b, importants);
+      if (ai !== bi) return (bi ? 1 : 0) - (ai ? 1 : 0);
+    }
     return (b.published_ts || 0) - (a.published_ts || 0);
   });
 
@@ -166,18 +328,21 @@ function render() {
     grid.innerHTML = `<div class="empty">조건에 맞는 기사가 없습니다.</div>`;
     return;
   }
-  grid.innerHTML = list.map(a => `
-    <div class="card ${a.is_important ? "imp" : ""}">
+  grid.innerHTML = list.map(a => {
+    const L = cardLines(a, importants);
+    return `
+    <div class="card ${L.isImp ? "imp" : ""}">
       <div class="meta">
         <div><span class="kw">${esc(a.keyword)}</span><strong>${esc(a.press)} · ${esc(a.reporter || "기자 미표기")}</strong></div>
-        <span>${a.is_important ? "⭐" : ""}</span>
+        <span>${L.isImp ? "⭐" : ""}</span>
       </div>
       <a class="title-link" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>
-      ${a.snippet ? `<p class="snip">${esc(a.snippet)}</p>` : ""}
+      ${linesHtml(L)}
       <a class="url-link" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.url)}</a>
       <div class="foot">${esc(a.published_at)}</div>
     </div>
-  `).join("");
+  `;
+  }).join("");
 }
 
 window.setKw = function(k) { kwFilter = k; render(); };
@@ -249,7 +414,7 @@ document.getElementById("saveCfgBtn").onclick = async () => {
 async function loadData() {
   try {
     const r = await fetch("data/news.json?t=" + Date.now());
-    if (r.ok) { data = await r.json(); render(); }
+    if (r.ok) { data = await r.json(); lineCache.clear(); render(); }
   } catch (e) {}
 }
 loadData();
