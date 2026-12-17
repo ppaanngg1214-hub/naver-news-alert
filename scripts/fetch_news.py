@@ -38,6 +38,21 @@ def matches_rule(rule, text_lower):
     return all(tok in text_lower for tok in tokens)
 
 
+def any_excluded(text_lower, excludes):
+    """제외어 판정. 띄어쓰기 차이('kt롤스터' ↔ 'kt 롤스터')까지 같은 단어로 본다."""
+    for rule in excludes:
+        if matches_rule(rule, text_lower):
+            return True
+    compact_text = re.sub(r"\s+", "", text_lower)
+    if not compact_text:
+        return False
+    for rule in excludes:
+        tokens = [re.sub(r"\s+", "", t) for t in rule.lower().split() if t]
+        if tokens and all(tok in compact_text for tok in tokens):
+            return True
+    return False
+
+
 # 마침표·물음표·느낌표 같은 문장 종결 부호 뒤의 공백에서만 자른다.
 # (소수점 "5.26%" 처럼 부호 뒤에 공백이 없는 경우는 나누지 않는다.)
 SENTENCE_BOUNDARY = re.compile(r"(?<=[.!?。？！][\"'”’)\]])\s+|(?<=[.!?。？！])\s+")
@@ -460,7 +475,22 @@ def main():
 
     # Keep only articles belonging to currently configured keywords
     kw_set = set(keywords)
-    kept_existing = [a for a in existing.get("articles", []) if a.get("keyword") in kw_set]
+    # 제외어를 나중에 추가해도 이미 저장된 기사까지 소급해서 걸러 낸다.
+    kept_existing = []
+    for a in existing.get("articles", []):
+        if a.get("keyword") not in kw_set:
+            continue
+        full_text = f"{a.get('title', '')} {a.get('snippet', '')} {a.get('body_preview', '')}".lower()
+        if any_excluded(full_text, excludes):
+            continue
+        if (a.get("keyword") or "").lower() == "kt" and "kt" not in f"{a.get('title', '')} {a.get('snippet', '')}".lower():
+            continue
+        kept_existing.append(a)
+
+    # 중요 키워드가 바뀌었을 수 있으므로 기존 기사의 별표 여부도 최신 설정으로 다시 계산
+    for a in kept_existing:
+        imp_hay = f"{a.get('title', '')} {a.get('snippet', '')} {a.get('body_preview', '')}".lower()
+        a["is_important"] = any(matches_rule(im, imp_hay) for im in importants)
 
     # 이미 수집된 기사(2줄 요약 필드가 없는 기존 데이터)도 현재 중요 키워드 기준으로 보강
     for a in kept_existing:
@@ -485,7 +515,7 @@ def main():
             quick_text = f"{it['title']} {it['snippet']}".lower()
             if it["keyword"].lower() == "kt" and "kt" not in quick_text:
                 continue
-            if any(matches_rule(ex, quick_text) for ex in excludes):
+            if any_excluded(quick_text, excludes):
                 continue
             key = f"{it['keyword']}|{it['url']}"
             if key in seen:
@@ -502,7 +532,7 @@ def main():
         if it["published_ts"] < cutoff_ts:
             continue
         full_text = f"{it['title']} {it['snippet']} {body_text}".lower()
-        if any(matches_rule(ex, full_text) for ex in excludes):
+        if any_excluded(full_text, excludes):
             continue
         key = f"{it['keyword']}|{it['url']}"
         if key in seen:

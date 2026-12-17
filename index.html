@@ -145,6 +145,15 @@ function matchTokens(rule, hay) {
   return toks.length > 0 && toks.every(t => hay.includes(t));
 }
 
+/* 제외어: 띄어쓰기가 달라도('kt롤스터' ↔ 'kt 롤스터') 같은 단어로 본다. */
+function matchExclude(rule, hay) {
+  if (matchTokens(rule, hay)) return true;
+  const compact = hay.replace(/\s+/g, "");
+  if (!compact) return false;
+  const toks = rule.toLowerCase().split(/\s+/).filter(Boolean).map(t => t.replace(/\s+/g, ""));
+  return toks.length > 0 && toks.every(t => compact.includes(t));
+}
+
 /* ---------- 카드 2줄 요약: 중요 문장 1줄 + 요약 문장 1~2줄 ---------- */
 const SENT_END = ".!?。？！";
 const QUOTE_PAIRS = "\"'“”‘’)」』";
@@ -304,10 +313,14 @@ function render() {
   const q = searchQuery.trim().toLowerCase();
   const localEx = localExText.split(",").map(s => s.trim()).filter(Boolean);
   const importants = data.importants || [];
+  const excludes = data.excludes || [];
 
   let list = (data.articles || []).filter(a => {
     if (kwFilter !== "ALL" && a.keyword !== kwFilter) return false;
     if (impOnly && !isImportantNow(a, importants)) return false;
+    // 봇이 제외어를 재수집에 반영하기 전에도 화면에서 바로 숨김 (관리자 설정 저장 직후 대비)
+    const exHay = `${a.title || ""} ${a.snippet || ""} ${a.body_preview || ""}`.toLowerCase();
+    if (excludes.some(ex => matchExclude(ex, exHay))) return false;
     const hay = `${a.title || ""} ${a.snippet || ""} ${a.body_preview || ""} ${a.press || ""} ${a.reporter || ""}`.toLowerCase();
     if (q && !matchTokens(q, hay)) return false;
     if (localEx.some(ex => matchTokens(ex, hay))) return false;
