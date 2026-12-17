@@ -10,6 +10,7 @@
     --text: #111827; --text-sub: #4b5563; --text-muted: #6b7280;
     --naver: #03c75a; --naver-dark: #029e47; --naver-soft: rgba(3, 199, 90, 0.12);
     --amber: #d97706; --amber-soft: rgba(245, 158, 11, 0.14);
+    --danger: #dc2626;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -17,20 +18,26 @@
       --text: #f3f4f6; --text-sub: #cbd5e1; --text-muted: #94a3b8;
       --naver: #05d663; --naver-dark: #05d663; --naver-soft: rgba(5, 214, 99, 0.15);
       --amber: #fbbf24; --amber-soft: rgba(251, 191, 36, 0.16);
+      --danger: #f87171;
     }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif; line-height: 1.45; }
   .wrap { max-width: 900px; margin: 0 auto; padding: 18px 14px 40px; }
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
   .brand { display: flex; align-items: center; gap: 8px; }
   .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--naver); }
   h1 { font-size: 20px; margin: 0; }
+  .actions { display: flex; gap: 8px; align-items: center; }
   .btn { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
   .btn-primary { background: var(--naver); border-color: var(--naver); color: #fff; }
   .strip { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
   .chip { border: 1px solid var(--border); background: var(--surface); color: var(--text-sub); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
   .chip.active { background: var(--naver-soft); border-color: var(--naver); color: var(--naver-dark); }
+  .filter-box { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 10px; }
+  @media (min-width: 680px) { .filter-box { grid-template-columns: 1fr 1fr; } }
+  .input { width: 100%; border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 11px; border-radius: 8px; font-size: 13px; outline: none; }
+  .input:focus { border-color: var(--naver); }
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px; }
   .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
   @media (min-width: 680px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -44,15 +51,61 @@
   .url-link { font-family: ui-monospace, monospace; font-size: 11.5px; color: var(--naver-dark); word-break: break-all; }
   .foot { font-family: ui-monospace, monospace; font-size: 11.5px; color: var(--text-muted); }
   .empty { grid-column: 1 / -1; text-align: center; padding: 40px; border: 1px dashed var(--border); border-radius: 12px; color: var(--text-muted); }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 14px; display: none; }
+  .panel.open { display: block; }
+  .panel h2 { font-size: 15px; margin: 0 0 6px; }
+  .panel p { font-size: 12.5px; color: var(--text-muted); margin: 0 0 10px; }
+  .field { margin-bottom: 10px; }
+  .field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: var(--text-sub); }
+  textarea.input { min-height: 58px; resize: vertical; font-family: inherit; }
+  .msg { font-size: 12.5px; margin-top: 8px; }
+  .msg.err { color: var(--danger); }
+  .msg.ok { color: var(--naver-dark); }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <div class="brand"><span class="dot"></span><h1>네이버 뉴스 키워드 실시간 모니터</h1></div>
-    <button class="btn btn-primary" id="refreshBtn">새로고침</button>
+    <div class="actions">
+      <button class="btn" id="adminBtn">⚙️ 관리자 설정</button>
+      <button class="btn btn-primary" id="refreshBtn">새로고침</button>
+    </div>
   </div>
+
+  <div class="panel" id="adminPanel">
+    <h2>⚙️ 봇 수집 규칙 관리자 설정</h2>
+    <p>이 설정은 GitHub 토큰을 입력한 관리자 브라우저에서만 저장·적용할 수 있습니다. (팀원 일반 보기 화면에는 영향을 주지 않습니다)</p>
+    <div class="field">
+      <label>GitHub 토큰 (PAT · 이 브라우저에만 저장됨)</label>
+      <input class="input" type="password" id="patInput" placeholder="github_pat_... 또는 ghp_..." />
+    </div>
+    <div class="field">
+      <label>검색 키워드 (쉼표로 구분)</label>
+      <input class="input" type="text" id="cfgKw" placeholder="KT해킹, KT" />
+    </div>
+    <div class="field">
+      <label>제외 키워드 (제목·내용에 포함 시 수집 제외, 쉼표로 구분)</label>
+      <textarea class="input" id="cfgEx"></textarea>
+    </div>
+    <div class="field">
+      <label>중요 키워드 (⭐ 표시, 쉼표로 구분)</label>
+      <textarea class="input" id="cfgImp"></textarea>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn btn-primary" id="saveCfgBtn">저장 &amp; 즉시 재수집</button>
+      <button class="btn" id="closeCfgBtn">닫기</button>
+    </div>
+    <div class="msg" id="cfgMsg"></div>
+  </div>
+
   <div class="strip" id="strip"></div>
+
+  <div class="filter-box">
+    <input class="input" type="search" id="searchInput" placeholder="🔍 화면 실시간 검색 (제목·내용·매체·기자명)" />
+    <input class="input" type="search" id="localExInput" placeholder="🚫 내 화면에서만 숨길 단어 (쉼표로 구분)" />
+  </div>
+
   <div class="bar">
     <span id="status">불러오는 중...</span>
     <div style="display:flex;gap:8px;">
@@ -62,14 +115,26 @@
   </div>
   <div class="grid" id="grid"></div>
 </div>
+
 <script>
-let data = { keywords: [], articles: [] };
+const REPO = "ppaanngg1214-hub/naver-news-alert";
+let data = { keywords: [], excludes: [], importants: [], articles: [] };
 let kwFilter = "ALL";
 let impOnly = false;
 let sortMode = "latest";
+let searchQuery = "";
+let localExText = localStorage.getItem("news_local_ex") || "";
+
+document.getElementById("localExInput").value = localExText;
+document.getElementById("patInput").value = localStorage.getItem("news_admin_pat") || "";
 
 function esc(s) {
   return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+function matchTokens(rule, hay) {
+  const toks = rule.toLowerCase().split(/\s+/).filter(Boolean);
+  return toks.length > 0 && toks.every(t => hay.includes(t));
 }
 
 function render() {
@@ -78,11 +143,18 @@ function render() {
     `<button class="chip ${kwFilter==="ALL"?"active":""}" onclick="setKw('ALL')">전체</button>` +
     kws.map(k => `<button class="chip ${kwFilter===k?"active":""}" onclick="setKw('${esc(k)}')">${esc(k)}</button>`).join("");
 
+  const q = searchQuery.trim().toLowerCase();
+  const localEx = localExText.split(",").map(s => s.trim()).filter(Boolean);
+
   let list = (data.articles || []).filter(a => {
     if (kwFilter !== "ALL" && a.keyword !== kwFilter) return false;
     if (impOnly && !a.is_important) return false;
+    const hay = `${a.title || ""} ${a.snippet || ""} ${a.body_preview || ""} ${a.press || ""} ${a.reporter || ""}`.toLowerCase();
+    if (q && !matchTokens(q, hay)) return false;
+    if (localEx.some(ex => matchTokens(ex, hay))) return false;
     return true;
   });
+
   list.sort((a, b) => {
     if (sortMode === "imp" && a.is_important !== b.is_important) return (b.is_important?1:0)-(a.is_important?1:0);
     return (b.published_ts || 0) - (a.published_ts || 0);
@@ -91,7 +163,7 @@ function render() {
   document.getElementById("status").textContent = `기사 ${list.length}건 · 마지막 갱신 ${data.updated_at || "-"}`;
   const grid = document.getElementById("grid");
   if (!list.length) {
-    grid.innerHTML = `<div class="empty">아직 수집된 기사가 없습니다.</div>`;
+    grid.innerHTML = `<div class="empty">조건에 맞는 기사가 없습니다.</div>`;
     return;
   }
   grid.innerHTML = list.map(a => `
@@ -112,6 +184,67 @@ window.setKw = function(k) { kwFilter = k; render(); };
 document.getElementById("impBtn").onclick = () => { impOnly = !impOnly; document.getElementById("impBtn").classList.toggle("btn-primary", impOnly); render(); };
 document.getElementById("sortBtn").onclick = () => { sortMode = sortMode === "latest" ? "imp" : "latest"; document.getElementById("sortBtn").textContent = sortMode === "latest" ? "최신순 ↓" : "중요+최신순 ↓"; render(); };
 document.getElementById("refreshBtn").onclick = loadData;
+document.getElementById("searchInput").oninput = (e) => { searchQuery = e.target.value; render(); };
+document.getElementById("localExInput").oninput = (e) => {
+  localExText = e.target.value;
+  localStorage.setItem("news_local_ex", localExText);
+  render();
+};
+
+function fillAdminForm() {
+  document.getElementById("cfgKw").value = (data.keywords || []).join(", ");
+  document.getElementById("cfgEx").value = (data.excludes || []).join(", ");
+  document.getElementById("cfgImp").value = (data.importants || []).join(", ");
+}
+
+document.getElementById("adminBtn").onclick = () => {
+  fillAdminForm();
+  document.getElementById("cfgMsg").textContent = "";
+  document.getElementById("adminPanel").classList.toggle("open");
+};
+document.getElementById("closeCfgBtn").onclick = () => document.getElementById("adminPanel").classList.remove("open");
+
+document.getElementById("saveCfgBtn").onclick = async () => {
+  const msg = document.getElementById("cfgMsg");
+  const pat = document.getElementById("patInput").value.trim();
+  if (!pat) { msg.className = "msg err"; msg.textContent = "GitHub 토큰을 입력해 주세요."; return; }
+  localStorage.setItem("news_admin_pat", pat);
+
+  const parseList = (v) => v.split(/[,\n]/).map(s => s.trim()).filter(Boolean);
+  const newCfg = {
+    cutoff_at: data.cutoff_at || "2026-12-17 19:20:00",
+    keywords: parseList(document.getElementById("cfgKw").value),
+    excludes: parseList(document.getElementById("cfgEx").value),
+    importants: parseList(document.getElementById("cfgImp").value),
+  };
+  if (!newCfg.keywords.length) { msg.className = "msg err"; msg.textContent = "검색 키워드를 1개 이상 입력해 주세요."; return; }
+
+  msg.className = "msg"; msg.textContent = "저장 및 재수집 요청 중...";
+  try {
+    const hdrs = { Authorization: `Bearer ${pat}`, Accept: "application/vnd.github+json" };
+    const getR = await fetch(`https://api.github.com/repos/${REPO}/contents/config.json`, { headers: hdrs });
+    if (!getR.ok) throw new Error("config.json 조회 실패 (토큰 권한을 확인해 주세요)");
+    const cur = await getR.json();
+    const contentB64 = btoa(unescape(encodeURIComponent(JSON.stringify(newCfg, null, 2) + "\n")));
+    const putR = await fetch(`https://api.github.com/repos/${REPO}/contents/config.json`, {
+      method: "PUT",
+      headers: { ...hdrs, "Content-Type": "application/json" },
+      body: JSON.stringify({ message: "Update config.json from web monitor", content: contentB64, sha: cur.sha })
+    });
+    if (!putR.ok) throw new Error("저장 실패 (repo 쓰기 권한 필요)");
+
+    await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/news-bot.yml/dispatches`, {
+      method: "POST",
+      headers: { ...hdrs, "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main" })
+    });
+    msg.className = "msg ok";
+    msg.textContent = "저장 완료! 즉시 재수집을 시작했습니다. 약 30~40초 후 새로고침하면 반영됩니다.";
+  } catch (e) {
+    msg.className = "msg err";
+    msg.textContent = e.message || "오류가 발생했습니다.";
+  }
+};
 
 async function loadData() {
   try {

@@ -31,6 +31,13 @@ def clean_text(raw):
     return text
 
 
+def matches_rule(rule, text_lower):
+    tokens = [t for t in rule.lower().split() if t]
+    if not tokens:
+        return False
+    return all(tok in text_lower for tok in tokens)
+
+
 def parse_naver_time(time_text, now_dt):
     t = (time_text or "").strip()
     dt = now_dt
@@ -58,11 +65,26 @@ def parse_naver_time(time_text, now_dt):
     return int(dt.timestamp()), dt.strftime("%Y-%m-%d %H:%M:%S")
 
 
+def extract_article_body(page_html):
+    for pat in (
+        r'<article[^>]*id="dic_area"[^>]*>(.*?)</article>',
+        r'<div[^>]*id="dic_area"[^>]*>(.*?)</div>',
+        r'<div[^>]*id="articeBody"[^>]*>(.*?)</div>',
+        r'<div[^>]*id="newsct_article"[^>]*>(.*?)</div>',
+    ):
+        m = re.search(pat, page_html, re.S)
+        if m:
+            txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", m.group(1), flags=re.S)
+            return clean_text(txt)[:4000]
+    return ""
+
+
 def enrich(item):
+    item.setdefault("body_text", "")
     if "n.news.naver.com" not in item["url"]:
         return item
     try:
-        r = requests.get(item["url"], headers=HEADERS, timeout=4)
+        r = requests.get(item["url"], headers=HEADERS, timeout=5)
         if r.status_code != 200:
             return item
         dt_m = re.search(r'data-date-time="(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2})"', r.text)
@@ -82,6 +104,7 @@ def enrich(item):
                 if cand and len(cand) <= 40:
                     item["reporter"] = cand
                     break
+        item["body_text"] = extract_article_body(r.text)
     except Exception:
         pass
     return item
@@ -95,7 +118,7 @@ def fetch_kw(keyword):
     now_dt = datetime.now(KST)
     chunks = resp.text.split("sds-comps-profile-info-title-text")
     items = []
-    for chunk in chunks[1:12]:
+    for chunk in chunks[1:15]:
         press_m = re.search(r">([^<]+)</span>", chunk)
         press = clean_text(press_m.group(1)) if press_m else ""
         time_m = re.search(
@@ -141,7 +164,7 @@ def fetch_kw(keyword):
 
 def send_telegram(token, chat_id, item):
     star = "⭐ " if item.get("is_important") else ""
-    rep = item["reporter"] if item.get("reporter") else "기자 미표기"
+    rep = item["reporter"] if item["reporter"] else "기자 미표기"
     msg = (
         f"{star}[{item['keyword']}] {item['press']} · {rep}\n"
         f"{item['title']}\n"
@@ -163,8 +186,8 @@ def main():
     cutoff_dt = datetime.strptime(cfg["cutoff_at"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=KST)
     cutoff_ts = int(cutoff_dt.timestamp())
     keywords = cfg.get("keywords", [])
-    excludes = [w.lower() for w in cfg.get("excludes", [])]
-    importants = [w.lower() for w in cfg.get("importants", [])]
+    excludes = [w.strip() for w in cfg.get("excludes", []) if w.strip()]
+    importants = [w.strip() for w in cfg.get("importants", []) if w.strip()]
 
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     if DATA_PATH.exists():
@@ -172,7 +195,11 @@ def main():
     else:
         existing = {"articles": []}
 
-    seen = {f"{a['keyword']}|{a['url']}" for a in existing.get("articles", [])}
+    # Keep only articles belonging to currently configured keywords
+    kw_set = set(keywords)
+    kept_existing = [a for a in existing.get("articles", []) if a.get("keyword") in kw_set]
+
+    seen = {f"{a['keyword']}|{a['url']}" for a in kept_existing}
     with ThreadPoolExecutor(max_workers=4) as pool:
         batches = list(pool.map(fetch_kw, keywords))
 
@@ -181,8 +208,10 @@ def main():
         for it in batch:
             if it["published_ts"] < cutoff_ts - 300:
                 continue
-            tl = it["title"].lower()
-            if any(ex in tl for ex in excludes):
+            quick_text = f"{it['title']} {it['snippet']}".lower()
+            if it["keyword"].lower() == "kt" and "kt" not in quick_text:
+                continue
+            if any(matches_rule(ex, quick_text) for ex in excludes):
                 continue
             key = f"{it['keyword']}|{it['url']}"
             if key in seen:
@@ -195,16 +224,22 @@ def main():
 
     new_articles = []
     for it in candidates:
+        body_text = it.pop("body_text", "")
         if it["published_ts"] < cutoff_ts:
+            continue
+        full_text = f"{it['title']} {it['snippet']} {body_text}".lower()
+        if any(matches_rule(ex, full_text) for ex in excludes):
             continue
         key = f"{it['keyword']}|{it['url']}"
         if key in seen:
             continue
         seen.add(key)
-        it["is_important"] = any(im in it["title"].lower() for im in importants)
+        it["is_important"] = any(matches_rule(im, full_text) for im in importants)
+        if body_text:
+            it["body_preview"] = body_text[:800]
         new_articles.append(it)
 
-    merged = new_articles + existing.get("articles", [])
+    merged = new_articles + kept_existing
     merged.sort(key=lambda x: x.get("published_ts", 0), reverse=True)
     merged = merged[:300]
 
@@ -212,8 +247,8 @@ def main():
         "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S"),
         "cutoff_at": cfg["cutoff_at"],
         "keywords": keywords,
-        "excludes": cfg.get("excludes", []),
-        "importants": cfg.get("importants", []),
+        "excludes": excludes,
+        "importants": importants,
         "articles": merged,
     }
     DATA_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
