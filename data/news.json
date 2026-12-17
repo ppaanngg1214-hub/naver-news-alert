@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:05:44",
+  "updated_at": "2026-12-18 07:41:35",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -63,6 +63,73 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.maniareport.com/view.php?ud=20261218072251711791b55a0d56_19",
+      "title": "'아니 벌써?' 구자욱·원태인 '태풍의 눈' 소멸되자 FA 시장도 개점휴업...",
+      "press": "마니아타임즈",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797547174,
+      "published_at": "2026-12-18 07:39:34",
+      "snippet": "삼성, LG, KT, 두산, 한화, NC, 롯데 등 나머지 7개 구단은 외부 FA 영입 '제로'를 기록 중이다. 구단들이 지갑을 닫은 데는 냉정한 계산이 깔려 있다. 현재 시장에 남은 미계약 FA 11명은 대부분 주전급 기량을 갖췄지만, 30대 중후반의 나이나 B등급 이상 보상 규정(보호선수 25인 외 1명 및 보상금)이 걸림돌로...",
+      "is_important": false,
+      "summary_line": "삼성, LG, KT, 두산, 한화, NC, 롯데 등 나머지 7개 구단은 외부 FA 영입 '제로'를 기록 중이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723470",
+      "title": "사람 대신 AI가 전화하는 시대…달라지는 통신 서비스",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "11분 전",
+      "published_ts": 1797546634,
+      "published_at": "2026-12-18 07:30:34",
+      "snippet": "KT의 'AI 통화비서'는 소상공인을 대신해 매장으로 걸려오는 전화에 응대한다. 영업시간과 위치, 주차 등 기본적인 문의에 대응할 수 있다. LG유플러스 역시 소상공인 대상 'AI전화' 서비스를 제공하고 있다. 업계는 AI 전화 대행 서비스가 확대되면서 이에 대응하는 자동 응대 서비스도 한층 고도화될 것으로...",
+      "is_important": false,
+      "summary_line": "KT의 'AI 통화비서'는 소상공인을 대신해 매장으로 걸려오는 전화에 응대한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723481",
+      "title": "래블업, AI 추론 서비스 구축·운영 SW '토큰 팩토리 스위트' 출시",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "13분 전",
+      "published_ts": 1797546514,
+      "published_at": "2026-12-18 07:28:34",
+      "snippet": "KT 컨소시엄의 '모두의 AI' 서비스인 '이음큐브'에 추론 인프라 SW를 공급하고 AI 모델의 추론 성능도 최적화했다. 신정규 래블업 대표는 \"같은 장비를 써도 모델을 배포하고 요청을 나누며 자원을 쉬지 않게 하는 SW에 따라 토큰의 원가와 품질, 보안이 달라진다\"며 \"더 많은 조직이 비용과 보안을 동시에...",
+      "is_important": true,
+      "important_sentence": "KT 컨소시엄의 '모두의 AI' 서비스인 '이음큐브'에 추론 인프라 SW를 공급하고 AI 모델의 추론 성능도 최적화했다.",
+      "summary_line": "신정규 래블업 대표는 \"같은 장비를 써도 모델을 배포하고 요청을 나누며 자원을 쉬지 않게 하는 SW에 따라 토큰의 원가와 품질, 보안이 달라진다\"며 \"더 많은 조직이 비용과 보안을 동시에..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026121716035868402",
+      "title": "법인 신설과 합병, 수장 교체…유료방송 3사 엇갈린 행보",
+      "press": "뉴스웨이",
+      "reporter": "",
+      "time_text": "31분 전",
+      "published_ts": 1797545434,
+      "published_at": "2026-12-18 07:10:34",
+      "snippet": "SK브로드밴드는 신사업 분리를 통한 성장 기반 확보, KT스카이라이프는 합병을 통한 비용 효율화, LG헬로비전은 새로운 경영진을 중심으로 한 사업... KT스카이라이프는 사업 효율화를 위한 합병을 추진하고 있다. 하지만 내부 분위기는 녹록지 않다. KT스카이라이프는 지난달 이사회를 열고 100% 자회사인 KT...",
+      "is_important": false,
+      "summary_line": "SK브로드밴드는 신사업 분리를 통한 성장 기반 확보, KT스카이라이프는 합병을 통한 비용 효율화, LG헬로비전은 새로운 경영진을 중심으로 한 사업..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/001/0016506759?sid=104",
+      "title": "(EDITORIAL from Korea Herald on Dec. 18)",
+      "press": "연합뉴스",
+      "reporter": "",
+      "time_text": "34분 전",
+      "published_ts": 1797545224,
+      "published_at": "2026-12-18 07:07:04",
+      "snippet": "The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search...",
+      "is_important": false,
+      "body_preview": "dailies-editorials (1)(EDITORIAL from Korea Herald on Dec. 18)Free isn't enough: Korea's state-backed AI agents must earn trust through reliability, neutrality, privacyA free service can still carry a hefty price. In artificial intelligence, the bill may arrive through public subsidies or lost confidence in a tool that has yet to earn users' trust. That is the test facing South Korea's \"AI for all\" initiative. The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search problems. Most glitches eased later in the day, and Science and ICT Minister Bae Kyung-hoon apologized Wednesday. But d",
+      "summary_line": "dailies-editorials (1)(EDITORIAL from Korea Herald on Dec."
+    },
     {
       "keyword": "KT",
       "url": "https://dealsite.co.kr/articles/174817",
