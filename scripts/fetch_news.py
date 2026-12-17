@@ -1,0 +1,231 @@
+import html
+import json
+import os
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import requests
+
+KST = timezone(timedelta(hours=9))
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG_PATH = ROOT / "config.json"
+DATA_PATH = ROOT / "data" / "news.json"
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+    )
+}
+
+
+def clean_text(raw):
+    text = re.sub(r"<[^>]+>", "", raw or "")
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if text.endswith("새 창 열림"):
+        text = text[: -len("새 창 열림")].strip()
+    return text
+
+
+def parse_naver_time(time_text, now_dt):
+    t = (time_text or "").strip()
+    dt = now_dt
+    patterns = [
+        (r"^(\d+)\s*초\s*전$", lambda m: now_dt - timedelta(seconds=int(m.group(1)))),
+        (r"^(\d+)\s*분\s*전$", lambda m: now_dt - timedelta(minutes=int(m.group(1)))),
+        (r"^(\d+)\s*시간\s*전$", lambda m: now_dt - timedelta(hours=int(m.group(1)))),
+        (r"^(\d+)\s*일\s*전$", lambda m: now_dt - timedelta(days=int(m.group(1)))),
+        (r"^(\d+)\s*주\s*전$", lambda m: now_dt - timedelta(weeks=int(m.group(1)))),
+        (r"^(\d+)\s*(?:개월|달)\s*전$", lambda m: now_dt - timedelta(days=30 * int(m.group(1)))),
+        (r"^(\d+)\s*년\s*전$", lambda m: now_dt - timedelta(days=365 * int(m.group(1)))),
+    ]
+    matched = False
+    for pat, fn in patterns:
+        m = re.match(pat, t)
+        if m:
+            dt = fn(m)
+            matched = True
+            break
+    if not matched:
+        m = re.match(r"^(\d{4})\.(\d{1,2})\.(\d{1,2})\.?$", t)
+        if m:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 0, 0, 0, tzinfo=KST)
+    dt = dt.replace(microsecond=0)
+    return int(dt.timestamp()), dt.strftime("%Y-%m-%d %H:%M:%S")
+
+
+def enrich(item):
+    if "n.news.naver.com" not in item["url"]:
+        return item
+    try:
+        r = requests.get(item["url"], headers=HEADERS, timeout=4)
+        if r.status_code != 200:
+            return item
+        dt_m = re.search(r'data-date-time="(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2})"', r.text)
+        if dt_m:
+            dt_str = dt_m.group(1)
+            dt_obj = datetime.strptime(dt_str, "%Y-%m-%d %H:%M:%S").replace(tzinfo=KST)
+            item["published_at"] = dt_str
+            item["published_ts"] = int(dt_obj.timestamp())
+        for pat in (
+            r'class="media_end_head_journalist_name[^"]*"[^>]*>([^<]+)<',
+            r'class="byline_s[^"]*"[^>]*>([^<]+)<',
+            r'class="byline_p[^"]*"[^>]*>(.*?)</p>',
+        ):
+            rm = re.search(pat, r.text, re.S)
+            if rm:
+                cand = clean_text(rm.group(1))
+                if cand and len(cand) <= 40:
+                    item["reporter"] = cand
+                    break
+    except Exception:
+        pass
+    return item
+
+
+def fetch_kw(keyword):
+    url = f"https://search.naver.com/search.naver?where=news&query={quote_plus(keyword)}&sort=1"
+    resp = requests.get(url, headers=HEADERS, timeout=8)
+    if resp.status_code != 200:
+        return []
+    now_dt = datetime.now(KST)
+    chunks = resp.text.split("sds-comps-profile-info-title-text")
+    items = []
+    for chunk in chunks[1:12]:
+        press_m = re.search(r">([^<]+)</span>", chunk)
+        press = clean_text(press_m.group(1)) if press_m else ""
+        time_m = re.search(
+            r"sds-comps-profile-info-subtext.*?<span[^>]*>([^<]+)</span>", chunk, re.S
+        )
+        time_text = clean_text(time_m.group(1)) if time_m else ""
+        pub_ts, pub_at = parse_naver_time(time_text, now_dt)
+
+        nav_m = re.search(r'href="(https://n\.news\.naver\.com/[^"]+)"', chunk)
+        nav_url = html.unescape(nav_m.group(1)) if nav_m else ""
+        tit_m = re.search(
+            r'href="([^"]+)"[^>]*data-heatmap-target="\.tit"[^>]*>(.*?)</a>',
+            chunk,
+            re.S,
+        ) or re.search(
+            r'data-heatmap-target="\.tit"[^>]*href="([^"]+)"[^>]*>(.*?)</a>',
+            chunk,
+            re.S,
+        )
+        if not tit_m:
+            continue
+        link = nav_url or html.unescape(tit_m.group(1))
+        title = clean_text(tit_m.group(2))
+        if not title:
+            continue
+        body_m = re.search(r'data-heatmap-target="\.body"[^>]*>(.*?)</a>', chunk, re.S)
+        snippet = clean_text(body_m.group(1)) if body_m else ""
+        items.append(
+            {
+                "keyword": keyword,
+                "url": link,
+                "title": title,
+                "press": press,
+                "reporter": "",
+                "time_text": time_text,
+                "published_ts": pub_ts,
+                "published_at": pub_at,
+                "snippet": snippet,
+            }
+        )
+    return items
+
+
+def send_telegram(token, chat_id, item):
+    star = "⭐ " if item.get("is_important") else ""
+    rep = item["reporter"] if item.get("reporter") else "기자 미표기"
+    msg = (
+        f"{star}[{item['keyword']}] {item['press']} · {rep}\n"
+        f"{item['title']}\n"
+        f"🕒 {item['published_at']}\n"
+        f"{item['url']}"
+    )
+    try:
+        requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            json={"chat_id": chat_id, "text": msg, "disable_web_page_preview": False},
+            timeout=6,
+        )
+    except Exception:
+        pass
+
+
+def main():
+    cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    cutoff_dt = datetime.strptime(cfg["cutoff_at"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=KST)
+    cutoff_ts = int(cutoff_dt.timestamp())
+    keywords = cfg.get("keywords", [])
+    excludes = [w.lower() for w in cfg.get("excludes", [])]
+    importants = [w.lower() for w in cfg.get("importants", [])]
+
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if DATA_PATH.exists():
+        existing = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    else:
+        existing = {"articles": []}
+
+    seen = {f"{a['keyword']}|{a['url']}" for a in existing.get("articles", [])}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        batches = list(pool.map(fetch_kw, keywords))
+
+    candidates = []
+    for batch in batches:
+        for it in batch:
+            if it["published_ts"] < cutoff_ts - 300:
+                continue
+            tl = it["title"].lower()
+            if any(ex in tl for ex in excludes):
+                continue
+            key = f"{it['keyword']}|{it['url']}"
+            if key in seen:
+                continue
+            candidates.append(it)
+
+    if candidates:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            candidates = list(pool.map(enrich, candidates))
+
+    new_articles = []
+    for it in candidates:
+        if it["published_ts"] < cutoff_ts:
+            continue
+        key = f"{it['keyword']}|{it['url']}"
+        if key in seen:
+            continue
+        seen.add(key)
+        it["is_important"] = any(im in it["title"].lower() for im in importants)
+        new_articles.append(it)
+
+    merged = new_articles + existing.get("articles", [])
+    merged.sort(key=lambda x: x.get("published_ts", 0), reverse=True)
+    merged = merged[:300]
+
+    payload = {
+        "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S"),
+        "cutoff_at": cfg["cutoff_at"],
+        "keywords": keywords,
+        "excludes": cfg.get("excludes", []),
+        "importants": cfg.get("importants", []),
+        "articles": merged,
+    }
+    DATA_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if tg_token and tg_chat and new_articles:
+        for it in reversed(new_articles):
+            send_telegram(tg_token, tg_chat, it)
+
+    print(f"Fetched {len(new_articles)} new articles. Total: {len(merged)}")
+
+
+if __name__ == "__main__":
+    main()
