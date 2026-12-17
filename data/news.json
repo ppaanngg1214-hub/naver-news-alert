@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-17 22:03:00",
+  "updated_at": "2026-12-17 22:10:22",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010969,
   "config_snapshot": {
     "keywords": [
-      "KT해킹",
       "KT"
     ],
     "excludes": [
@@ -16,7 +15,10 @@
       "농구",
       "밀리의서재",
       "kt알파",
-      "tvn"
+      "tvn",
+      "위즈",
+      "kt위즈",
+      "kt wiz"
     ],
     "importants": [
       "kt 박윤영",
@@ -28,7 +30,6 @@
     ]
   },
   "keywords": [
-    "KT해킹",
     "KT"
   ],
   "excludes": [
@@ -40,7 +41,10 @@
     "농구",
     "밀리의서재",
     "kt알파",
-    "tvn"
+    "tvn",
+    "위즈",
+    "kt위즈",
+    "kt wiz"
   ],
   "importants": [
     "kt 박윤영",
@@ -172,18 +176,6 @@
       "published_ts": 1797509236,
       "published_at": "2026-12-17 21:07:16",
       "snippet": "이 문제로 KT 위즈와의 재계약도 실패했었다. 그리고 실제 작년 어깨 부상도 있었다. 구단들이 외국인 투수들에게 바라는 건, 부상 없이 시즌 내내 로테이션을 돌아주는 게 1번이다. 그게 안 될 것 같은 걱정을 하면, 영입을 생각하다가도 마음을 바꾸게 된다. 현재 KT와 NC 다이노스를 빼고는 외국인 투수 전력...",
-      "is_important": false
-    },
-    {
-      "keyword": "KT해킹",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064870?sid=105",
-      "title": "“모델보다 생태계·통제 관건”…한국MS, 에이전틱AI·자율보안 전략 ...",
-      "press": "디지털타임스",
-      "reporter": "",
-      "time_text": "8면 TOP",
-      "published_ts": 1797505693,
-      "published_at": "2026-12-17 20:08:13",
-      "snippet": "국내 금융권 해킹에서도 흔적이 발견된 AI 도구 ‘아르텍스’(ARTEX)가 대표적이다. MS에 따르면 해커가 공격 대상을 정한 지 3시간도 안 돼 클라우드... ◇KT·LGU+, 에이전트 통합 관리 나서= 이날 행사에선 고객사들의 사례 발표도 눈에 띄었다. 이성현 KT 과장은 회사가 지난 8월 MS와 함께 개발한 통신망 운용...",
       "is_important": false
     }
   ]
