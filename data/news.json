@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:41:35",
+  "updated_at": "2026-12-18 08:14:32",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -63,6 +63,73 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906741",
+      "title": "[2026 결산-과기·IT] AI가 키운 기회와 위협…'모두의 AI' 출시·금융권...",
+      "press": "뉴스웍스",
+      "reporter": "",
+      "time_text": "14분 전",
+      "published_ts": 1797548432,
+      "published_at": "2026-12-18 08:00:32",
+      "snippet": "SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사' 3종이다. 별도 앱을 깔지 않아도 전화·문자·카카오톡·TV로 쓸 수 있고, KTX 예매나 공공 증명서 발급 같은 일을 대신 처리한다. 고령층과 디지털 취약계층의 이용 문턱을 낮추는 데 초점을 맞췄다. 범용 챗봇 같은 기본 기능은 비용이나 이용량 제한...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사' 3종이다.",
+      "summary_line": "별도 앱을 깔지 않아도 전화·문자·카카오톡·TV로 쓸 수 있고, KTX 예매나 공공 증명서 발급 같은 일을 대신 처리한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.banronbodo.com/news/articleView.html?idxno=33568",
+      "title": "[주간 기업동향] 최태원 SK그룹 회장, 기업 성장 기준 재정립 제안 外",
+      "press": "반론보도닷컴",
+      "reporter": "",
+      "time_text": "14분 전",
+      "published_ts": 1797548432,
+      "published_at": "2026-12-18 08:00:32",
+      "snippet": "박윤영 KT 대표이사,TV·전화 기반 AI 서비스 확대 박윤영 KT 대표이사는 12월 14일 서울 광진구에서 열린 정부 지원 대국민 인공지능(AI) 사업 '모두의 AI' 출시 행사에서 KT 컨소시엄이 개발한 '이음큐브'를 소개했다. 행사에는 SK텔레콤과 카카오도 함께했다. 15일 정식 출시된 이음큐브는 지니TV와 KT 고객센터...",
+      "is_important": true,
+      "important_sentence": "박윤영 KT 대표이사,TV·전화 기반 AI 서비스 확대 박윤영 KT 대표이사는 12월 14일 서울 광진구에서 열린 정부 지원 대국민 인공지능(AI) 사업 '모두의 AI' 출시 행사에서 KT 컨소시엄이 개발한 '이음큐브'를 소개했다.",
+      "summary_line": "행사에는 SK텔레콤과 카카오도 함께했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144647",
+      "title": "하나증권 \"무선통신장비, 美주파수 경매·피지컬 AI 수혜…케이엠더블유...",
+      "press": "팝콘뉴스",
+      "reporter": "",
+      "time_text": "18분 전",
+      "published_ts": 1797548192,
+      "published_at": "2026-12-18 07:56:32",
+      "snippet": "다음 주 통신서비스 업종의 종목별 투자 매력도는 SK텔레콤, LG유플러스, KT 순으로 제시했다. 통신장비 업종에서는 케이엠더블유(KMW), RFHIC, LIG아큐버를 최선호주로 꼽았다. 오이솔루션과 쏠리드 역시 투자 유망 종목으로 평가했다. 김 연구원은 \"피지컬 AI가 메인 테마가 될 가능성이 높은데 장·단기...",
+      "is_important": false,
+      "summary_line": "다음 주 통신서비스 업종의 종목별 투자 매력도는 SK텔레콤, LG유플러스, KT 순으로 제시했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515377",
+      "title": "[핀포인트 줌인] 가전 판매의 한계를 넘어…롯데하이마트가 찾은 돌파구",
+      "press": "핀포인트뉴스",
+      "reporter": "",
+      "time_text": "22분 전",
+      "published_ts": 1797547952,
+      "published_at": "2026-12-18 07:52:32",
+      "snippet": "지난 7월에는 KT 통신망을 활용한 자체 알뜰폰 요금제를 출시해 전국 매장에서 가입부터 개통까지 지원하고 있다. 지난 9월에는 아이폰18 프로 시리즈 출시에 맞춰 파손과 배터리 관련 서비스에 도난·분실 보장을 추가했다. 도난·분실 보상은 2년간 한 차례 가능하다. 보상이 승인되면 고객이 출고가의...",
+      "is_important": false,
+      "summary_line": "지난 7월에는 KT 통신망을 활용한 자체 알뜰폰 요금제를 출시해 전국 매장에서 가입부터 개통까지 지원하고 있다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515507",
+      "title": "외국인 주식 팔고 국채 샀다…코스피 반등 열쇠는 자금 귀환",
+      "press": "핀포인트뉴스",
+      "reporter": "",
+      "time_text": "26분 전",
+      "published_ts": 1797547712,
+      "published_at": "2026-12-18 07:48:32",
+      "snippet": "통신 분야의 SK텔레콤과 KT, 소비재 분야의 KT&G, 금융 분야의 KB금융과 신한지주 등은 배당과 현금흐름 측면에서 시장 변동성이 커질 때 상대적인 관심을 받을 수 있는 종목들이다. 다만 외국인 순매도 자체가 이들 기업의 실적 개선을 의미하는 것은 아니며, 실제 수혜 여부는 배당 여력과 기업 실적에 따라...",
+      "is_important": false,
+      "summary_line": "통신 분야의 SK텔레콤과 KT, 소비재 분야의 KT&G, 금융 분야의 KB금융과 신한지주 등은 배당과 현금흐름 측면에서 시장 변동성이 커질 때 상대적인 관심을 받을 수 있는 종목들이다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.maniareport.com/view.php?ud=20261218072251711791b55a0d56_19",
