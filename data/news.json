@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 21:22:31",
+  "updated_at": "2026-12-17 21:28:49",
   "cutoff_at": "2026-12-17 19:20:00",
   "keywords": [
     "KT",
@@ -21,6 +21,114 @@
     "공시"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.wikitree.co.kr/articles/1184218",
+      "title": "페이커, 올해 성적 아닌 누적 공헌도로 10년 만의 하이원 e스포츠 대상 ...",
+      "press": "위키트리",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797510466,
+      "published_at": "2026-12-17 21:27:46",
+      "snippet": "‘무릎’ 배재민(키움 DRX), ‘닭고기’ 연제길(kt 롤스터), ‘매드코프’ 이광노(키움 DRX)다. 평균 나이 41.7세인 세 선수는 결승에서 개최국 일본을 5-2로... FC 온라인에서는 최호석이 '호석'이라는 이름으로 올해의 선수상을, 이지환(kt 롤스터)이 '우타'라는 이름으로 최고득점상을, 고원재(GEN CITY)가 '원더공팔...",
+      "is_important": false
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032588",
+      "title": "KT, AI 위험 요소 592개로 세분화…에이전틱·피지컬 AI까지 안전성 검증",
+      "press": "매일일보",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797510406,
+      "published_at": "2026-12-17 21:26:46",
+      "snippet": "매일일보 = 권소윤 기자 | KT가 인공지능(AI) 기술의 발전에 맞춰 위험 요소를 세분화하고 서비스 기획부터 개발·운영까지 전 과정의 안전성 검증 체계를 담은 보고서를 냈다. KT는 AI 안전성과 신뢰성 확보를 위한 기술 개발 및 실천 활동을 담은 '2026 KT 책임감 있는 AI 리포트'를 발간했다고 17일...",
+      "is_important": false
+    },
+    {
+      "keyword": "삼성전자",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029023",
+      "title": "이상일 용인시장 \"새 경강선 연장안 제외 이유 밝혀야\"…신규사업 반영...",
+      "press": "CNB뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797510287,
+      "published_at": "2026-12-17 21:24:47",
+      "snippet": "신규 노선은 삼성전자의 첨단시스템반도체 국가산업단지와 이동읍 반도체 특화신도시 조성 계획을 반영하고, 수도권내륙선과 중복되는 구간을 제외해 경제성을 개선한 것이 특징이다. 특히 국토교통부는 지난 2024년 12월 용인 반도체 국가산단 특화 조성계획을 발표하면서 근로자와 주민들의 출퇴근...",
+      "is_important": false
+    },
+    {
+      "keyword": "삼성전자",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029022",
+      "title": "이상일 용인시장 \"교통난 해소 최우선…철도기금 최대 1조 원 조성\"",
+      "press": "CNB뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797510287,
+      "published_at": "2026-12-17 21:24:47",
+      "snippet": "삼성전자가 반도체 생산시설 6기를 건설하는 이동·남사읍 첨단시스템반도체 국가산단은 지난 10월 28일 제1공구 부지 조성 공사에 착수했다. 인근에는 69만평 규모의 반도체 특화신도시가 들어서 약 2만 가구, 4만6000여 명이 거주하게 될 전망이다. SK하이닉스가 원삼면 용인반도체클러스터 일반산단에 건설...",
+      "is_important": false
+    },
+    {
+      "keyword": "모두의 AI",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43291",
+      "title": "전남광주통합특별시, 4557억원 규모 'AX실증밸리' 본격 추진…도시·모빌...",
+      "press": "인공지능신문",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797510287,
+      "published_at": "2026-12-17 21:24:47",
+      "snippet": "48개 연구개발 과제는 모두의 AI 및 도시·생활 혁신 AX 기술개발, 미래모빌리티 AX 기술개발, 에너지 AX 기술개발, AI 연구개발 및 실증 인프라 구축 등 4개 분야로 구성된다. 올해는 26개 과제를 시작으로 헬스케어·안전 등 생활밀착형 AI 서비스 개발과 실증, 미래모빌리티·에너지 산업의 AI 전환을 추진한다....",
+      "is_important": false
+    },
+    {
+      "keyword": "모두의 AI",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337256",
+      "title": "[기업 in] 미래형 친환경 기술회사로 도약하는 가스기술공사",
+      "press": "이투뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797510287,
+      "published_at": "2026-12-17 21:24:47",
+      "snippet": "정부는 2035년까지 청정에너지 터미널 11선석을 확보하고, 친환경 선박 연료·CCUS 인프라와 LNG 냉열 기반 AI 데이터센터 냉각 등 신산업을 육성한다는... 8조원 외화 창출에 기여했으며, 국내 75기와 해외 33기 등 모두 108기의 LNG·암모니아·에틸렌·프로필렌·LPG저장탱크 기본설계 및 상세설계를 수행하며...",
+      "is_important": false
+    },
+    {
+      "keyword": "삼성전자",
+      "url": "https://n.news.naver.com/mnews/article/448/0000658113?sid=101",
+      "title": "'삼성 지분 요구' 보도에 韓美장관 \"가짜뉴스\"…같은 날, 삼성 '130조 추...",
+      "press": "TV조선",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797510146,
+      "published_at": "2026-12-17 21:22:26",
+      "snippet": "미국 정부가 관세합의 대가로 삼성전자 지분 15%를 요구했다는 미국 언론 보도가 나왔습니다. 한미 양국 모두 '가짜 뉴스'라며 반발했는데요, 그런데 공교롭게도 같은날 삼성전자가 미국내 반도체 투자를 대폭 확대하겠다고 발표했습니다. 한미 정상회담을 앞두고 미국의 투자 압박에 부응했다는 분석이...",
+      "is_important": false
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
+      "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
+      "press": "이데일리",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797510135,
+      "published_at": "2026-12-17 21:22:15",
+      "snippet": "든다 -KT스튜디오지니, 구글과 맞손 생성형 AI로 콘텐츠 제작 확대 -HK이노엔 ‘케이캡’, 유럽도 뚫었다…7600억 기술수출 -한미약품도 R&D 수장 전면에…최인영 신임 대표 선임 △화폭역정 -한 점 팔아 한 점 그리는 삶…가난한 은둔이 빚은 ‘국민화가’ △부동산 -광진·중구도 꺾였다…서울 집값 하락...",
+      "is_important": false
+    },
+    {
+      "keyword": "삼성전자",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427283?sid=105",
+      "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동",
+      "press": "이데일리",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797510135,
+      "published_at": "2026-12-17 21:22:15",
+      "snippet": "원해” △삼성전자, TSMC 美독주 제동 -HBM 핵심부품 美생산, 첨단 패키징 투자…빅테크 고객 확보에 ‘올인’ -삼성전자·TSMC ‘텍사스 대전’에 쏠린 눈 -애플도 미국산 메모리 쓴다…속도 내는 ‘칩스 포 아메리카’ △‘IFRS 18’이 가른 지주사 희비(5면) -35조원 흑자가 적자로…SK스퀘어·LG·GS 영업이익...",
+      "is_important": false
+    },
     {
       "keyword": "모두의 AI",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889643",
