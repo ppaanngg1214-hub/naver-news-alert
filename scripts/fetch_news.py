@@ -44,8 +44,10 @@ SENTENCE_BOUNDARY = re.compile(r"(?<=[.!?。？！][\"'”’)\]])\s+|(?<=[.!?�
 # 일부 언론사가 쓰는 "표지.ㅣ본문" 형태의 구분자
 SENTENCE_BOUNDARY_PIPE = re.compile(r"(?<=[.!?。？！][\"'”’)\]])\s*[ㅣ｜]\s*|(?<=[.!?。？！])\s*[ㅣ｜]\s*")
 CAPTION_HINTS = ("사진=", "자료=", "제공=", "ⓒ", "그래픽=", "이미지입니다", "자료사진", "표지")
+# 본문중간 사진설명을 잘라내지 않도록, 캐프션 접두 제거는 문장 앞쪽에 있을 때만 한다.
+CAPTION_PREFIX_HINTS = (("이미지입니다", 100), ("사진=", 8), ("자료=", 8), ("제공=", 8), ("그래픽=", 8), ("ⓒ", 8))
 QUOTE_CHARS = "\"'“”‘’"
-LEAD_TAG = re.compile(r"^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]]\s*)+")
+LEAD_TAG = re.compile(r"^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]\s*)+")
 BYLINE_PREFIX = re.compile(r"^.{0,40}?(?:기자|특파원|앵커)\s*[=|｜]\s*")
 
 
@@ -80,9 +82,9 @@ def clean_sentence(sent):
     s = (sent or "").strip()
     s = LEAD_TAG.sub("", s).strip()
     s = BYLINE_PREFIX.sub("", s).strip()
-    for hint in ("이미지입니다", "사진=", "자료=", "제공=", "그래픽=", "ⓒ", "표지"):
+    for hint, limit in CAPTION_PREFIX_HINTS:
         idx = s.find(hint)
-        if 0 <= idx <= 100:
+        if 0 <= idx <= limit:
             rest = s[idx + len(hint):].lstrip(" .·,|ㅣ\"'”’")
             if len(rest) >= 20:
                 s = rest

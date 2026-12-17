@@ -191,11 +191,11 @@ function splitSentences(text) {
 
 function cleanSentence(raw) {
   let t = String(raw || "").trim();
-  t = t.replace(/^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]]\s*)+/, "").trim();
+  t = t.replace(/^(?:\[(?:앵커|리포트|자막|인터뷰|영상)\]\s*)+/, "").trim();
   t = t.replace(/^.{0,40}?(?:기자|특파원|앵커)\s*[=|｜]\s*/, "").trim();
-  for (const hint of ["이미지입니다", "사진=", "자료=", "제공=", "그래픽=", "ⓒ", "표지"]) {
+  for (const [hint, limit] of [["이미지입니다", 100], ["사진=", 8], ["자료=", 8], ["제공=", 8], ["그래픽=", 8], ["ⓒ", 8]]) {
     const idx = t.indexOf(hint);
-    if (idx >= 0 && idx <= 100) {
+    if (idx >= 0 && idx <= limit) {
       const rest = t.slice(idx + hint.length).replace(/^[ .·,|ㅣ\"'”’]+/, "");
       if (rest.length >= 20) { t = rest; break; }
     }
