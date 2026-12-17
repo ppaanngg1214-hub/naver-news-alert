@@ -162,6 +162,17 @@ def fetch_kw(keyword):
     return items
 
 
+def send_telegram_text(token, chat_id, text):
+    try:
+        requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            json={"chat_id": chat_id, "text": text, "disable_web_page_preview": True},
+            timeout=6,
+        )
+    except Exception:
+        pass
+
+
 def send_telegram(token, chat_id, item):
     star = "⭐ " if item.get("is_important") else ""
     rep = item["reporter"] if item["reporter"] else "기자 미표기"
@@ -181,19 +192,131 @@ def send_telegram(token, chat_id, item):
         pass
 
 
+def process_telegram_commands(token, chat_id, last_offset, keywords, excludes, importants):
+    if not token or not chat_id:
+        return last_offset, keywords, excludes, importants, False
+    try:
+        params = {"timeout": 0}
+        if last_offset:
+            params["offset"] = last_offset + 1
+        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", params=params, timeout=6)
+        if r.status_code != 200:
+            return last_offset, keywords, excludes, importants, False
+        updates = r.json().get("result", [])
+    except Exception:
+        return last_offset, keywords, excludes, importants, False
+
+    admin_raw = os.environ.get("TELEGRAM_ADMIN_IDS", "").strip()
+    admin_ids = {x.strip() for x in admin_raw.split(",") if x.strip()}
+    changed = False
+    max_uid = last_offset
+
+    for u in updates:
+        uid = u.get("update_id", 0)
+        if uid > max_uid:
+            max_uid = uid
+        msg = u.get("message") or u.get("edited_message")
+        if not msg:
+            continue
+        if str(msg.get("chat", {}).get("id", "")) != str(chat_id):
+            continue
+        text = (msg.get("text") or "").strip()
+        if not text.startswith("/"):
+            continue
+        if admin_ids:
+            sender_id = str(msg.get("from", {}).get("id", ""))
+            if sender_id not in admin_ids:
+                send_telegram_text(token, chat_id, "⛔ 관리자만 설정 명령어를 사용할 수 있습니다.")
+                continue
+
+        parts = text.split(None, 1)
+        cmd = parts[0].split("@")[0].lower()
+        arg = parts[1].strip() if len(parts) > 1 else ""
+        words = [w.strip() for w in arg.split(",") if w.strip()]
+
+        if cmd in ("/목록", "/설정", "/list"):
+            reply = (
+                "⚙️ 현재 봇 설정\n"
+                f"• 검색 키워드: {', '.join(keywords) or '(없음)'}\n"
+                f"• 제외어: {', '.join(excludes) or '(없음)'}\n"
+                f"• 중요 키워드: {', '.join(importants) or '(없음)'}"
+            )
+            send_telegram_text(token, chat_id, reply)
+        elif cmd in ("/도움말", "/help"):
+            reply = (
+                "📌 텔레그램 봇 명령어 안내\n"
+                "• /목록 : 현재 키워드·제외어·중요 키워드 확인\n"
+                "• /키워드추가 단어1, 단어2\n"
+                "• /키워드삭제 단어1\n"
+                "• /제외어추가 단어1, 단어2\n"
+                "• /제외어삭제 단어1\n"
+                "• /중요추가 단어1, 단어2\n"
+                "• /중요삭제 단어1"
+            )
+            send_telegram_text(token, chat_id, reply)
+        elif cmd == "/키워드추가" and words:
+            added = [w for w in words if w not in keywords]
+            keywords.extend(added)
+            changed = changed or bool(added)
+            send_telegram_text(token, chat_id, f"✅ 검색 키워드 추가: {', '.join(added) if added else '이미 등록됨'}\n현재: {', '.join(keywords)}")
+        elif cmd == "/키워드삭제" and words:
+            if len([k for k in keywords if k not in words]) == 0:
+                send_telegram_text(token, chat_id, "⚠️ 검색 키워드는 최소 1개 이상 있어야 합니다.")
+            else:
+                keywords = [k for k in keywords if k not in words]
+                changed = True
+                send_telegram_text(token, chat_id, f"🗑️ 검색 키워드 삭제 완료\n현재: {', '.join(keywords)}")
+        elif cmd == "/제외어추가" and words:
+            added = [w for w in words if w not in excludes]
+            excludes.extend(added)
+            changed = changed or bool(added)
+            send_telegram_text(token, chat_id, f"✅ 제외어 추가: {', '.join(added) if added else '이미 등록됨'}\n현재: {', '.join(excludes)}")
+        elif cmd == "/제외어삭제" and words:
+            excludes = [e for e in excludes if e not in words]
+            changed = True
+            send_telegram_text(token, chat_id, f"🗑️ 제외어 삭제 완료\n현재: {', '.join(excludes) or '(없음)'}")
+        elif cmd == "/중요추가" and words:
+            added = [w for w in words if w not in importants]
+            importants.extend(added)
+            changed = changed or bool(added)
+            send_telegram_text(token, chat_id, f"⭐ 중요 키워드 추가: {', '.join(added) if added else '이미 등록됨'}\n현재: {', '.join(importants)}")
+        elif cmd == "/중요삭제" and words:
+            importants = [i for i in importants if i not in words]
+            changed = True
+            send_telegram_text(token, chat_id, f"🗑️ 중요 키워드 삭제 완료\n현재: {', '.join(importants) or '(없음)'}")
+
+    return max_uid, keywords, excludes, importants, changed
+
+
 def main():
     cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     cutoff_dt = datetime.strptime(cfg["cutoff_at"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=KST)
     cutoff_ts = int(cutoff_dt.timestamp())
-    keywords = cfg.get("keywords", [])
-    excludes = [w.strip() for w in cfg.get("excludes", []) if w.strip()]
-    importants = [w.strip() for w in cfg.get("importants", []) if w.strip()]
+    cfg_kw = list(cfg.get("keywords", []))
+    cfg_ex = [w.strip() for w in cfg.get("excludes", []) if w.strip()]
+    cfg_im = [w.strip() for w in cfg.get("importants", []) if w.strip()]
 
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     if DATA_PATH.exists():
         existing = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     else:
         existing = {"articles": []}
+
+    prev_snap = existing.get("config_snapshot")
+    cur_snap = {"keywords": cfg_kw, "excludes": cfg_ex, "importants": cfg_im}
+    if prev_snap is None or cur_snap != prev_snap:
+        keywords, excludes, importants = cfg_kw, cfg_ex, cfg_im
+    else:
+        keywords = list(existing.get("keywords", cfg_kw))
+        excludes = list(existing.get("excludes", cfg_ex))
+        importants = list(existing.get("importants", cfg_im))
+
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    last_offset = int(existing.get("tg_update_offset") or 0)
+    last_offset, keywords, excludes, importants, _ = process_telegram_commands(
+        tg_token, tg_chat, last_offset, keywords, excludes, importants
+    )
 
     # Keep only articles belonging to currently configured keywords
     kw_set = set(keywords)
@@ -246,6 +369,8 @@ def main():
     payload = {
         "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S"),
         "cutoff_at": cfg["cutoff_at"],
+        "tg_update_offset": last_offset,
+        "config_snapshot": cur_snap,
         "keywords": keywords,
         "excludes": excludes,
         "importants": importants,
@@ -253,8 +378,6 @@ def main():
     }
     DATA_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if tg_token and tg_chat and new_articles:
         for it in reversed(new_articles):
             send_telegram(tg_token, tg_chat, it)
