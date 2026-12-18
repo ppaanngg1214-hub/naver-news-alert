@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:06:35",
+  "updated_at": "2026-12-18 13:12:33",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025753",
+      "title": "[오피셜] KBO, 2027년 정규시즌 일정 발표…3월 20일 대장정 스타트, 프리...",
+      "press": "스포티비뉴스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797566972,
+      "published_at": "2026-12-18 13:09:32",
+      "snippet": "(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 구장에서 2연전으로 대장정의 막을 올린다. 5위 두산은 4위 LG와 잠실 구장을 함께 사용함에 따라 6위 SSG가 홈 개막전을 치른다. 어린이날 경기는 격년제 편성 원칙에 따라 잠실(LG-두산), 고척(SSG-키움), 대전(KT-한화), 사직(삼성-롯데), 창원(KIA...",
+      "is_important": false,
+      "summary_line": "(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 구장에서 2연전으로 대장정의 막을 올린다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723621",
+      "title": "(발제) \"AI 해킹은 AI로 막는다\"…정부, 사이버보안 '상시 예방' 체계로...",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797566912,
+      "published_at": "2026-12-18 13:08:32",
+      "snippet": "다크웹과 텔레그램 등을 통한 유출정보 불법유통을 모니터링하고 신속한 탐지와 삭제를 추진한다. 유출된 개인정보를 불법으로 구매·판매·유포하는 행위에 대해서는 5년 이하의 징역 또는 5000만원 이하의 벌금 등 처벌 근거를 신설한다. 개인정보 유출 시에는 명의도용 방지와 금융거래 안심차단 등 필요한...",
+      "is_important": false,
+      "summary_line": "다크웹과 텔레그램 등을 통한 유출정보 불법유통을 모니터링하고 신속한 탐지와 삭제를 추진한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.sportschosun.com/baseball/2026-12-18/202612180100107850008263",
+      "title": "[공식발표]'굿바이 문학' 롯데-SSG 개막전 확정…잠실 임시구장 첫 경기...",
+      "press": "스포츠조선",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797566792,
+      "published_at": "2026-12-18 13:06:32",
+      "snippet": "(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 구장에서 2연전으로 대장정의 막을 올린다. 5위 두산은 4위 LG와 잠실 구장을 함께 사용함에 따라 6위 SSG가 홈 개막전을 치른다. 어린이날 경기는 격년제 편성 원칙에 따라 잠실(LG-두산), 고척(SSG-키움), 대전(KT-한화), 사직(삼성-롯데), 창원(KIA...",
+      "is_important": false,
+      "summary_line": "(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 구장에서 2연전으로 대장정의 막을 올린다."
+    },
     {
       "keyword": "다크웹",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43304",
