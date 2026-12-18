@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:52:22",
+  "updated_at": "2026-12-18 10:57:19",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "다크웹",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450303",
+      "title": "보안특화 AI 내년 1월부터 활용…'해커 무력화 협의체' 구성(종합)",
+      "press": "연합인포맥스",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797558979,
+      "published_at": "2026-12-18 10:56:19",
+      "snippet": "다크웹이나 텔레그램 등에서 거래되는 개인정보를 신속히 찾아내 차단하고, 개인정보를 불법으로 사고팔거나 퍼뜨리는 행위에 대한 처벌도 강화한다. 정부는 이번 대책으로 선제적이고 능동적인 국가 보호 역량을 확보한다는 구상이다. 관계부처별 이행계획을 수립하고 추진 상황을 계속 점검해 나갈...",
+      "is_important": false,
+      "summary_line": "다크웹이나 텔레그램 등에서 거래되는 개인정보를 신속히 찾아내 차단하고, 개인정보를 불법으로 사고팔거나 퍼뜨리는 행위에 대한 처벌도 강화한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144737",
+      "title": "원, 원스토어 100% 완전자회사 편입…장현국 대표 겸직",
+      "press": "팝콘뉴스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797558859,
+      "published_at": "2026-12-18 10:54:19",
+      "snippet": "국내에서는 SK텔레콤·KT·LG유플러스 통신사 결제를 지원하고, 해외에서는 스테이블코인 USDC와 USDT를 활용할 수 있는 결제 플랫폼 '원페이'를 운영한다. 글로벌 숏드라마 서비스 '원드라마' 등 콘텐츠 사업도 함께 전개하고 있다. 블록체인 생태계 확장도 추진 중이다. 원스토어는 블록체인 네트워크 '원체인...",
+      "is_important": false,
+      "summary_line": "국내에서는 SK텔레콤·KT·LG유플러스 통신사 결제를 지원하고, 해외에서는 스테이블코인 USDC와 USDT를 활용할 수 있는 결제 플랫폼 '원페이'를 운영한다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148082",
+      "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디...",
+      "press": "보안뉴스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797558859,
+      "published_at": "2026-12-18 10:54:19",
+      "snippet": "다크웹이나 텔레그램 등을 통해 불법유통되는 개인정보를 신속하게 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다. 유출 시 재발급이 불가능해 '온라인 주민등록번호'로 여겨졌던 연계정보(CI)도 재발급이 가능하도록 제도를 개선한다. 공인신고장려금, 개인정보...",
+      "is_important": false,
+      "summary_line": "다크웹이나 텔레그램 등을 통해 불법유통되는 개인정보를 신속하게 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276727",
