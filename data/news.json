@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 12:27:28",
+  "updated_at": "2026-12-18 12:37:36",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108954",
+      "title": "MG신용정보, 과기부 공인전자문서센터 지정...새마을금고 전자문서 보관",
+      "press": "우먼타임스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797564876,
+      "published_at": "2026-12-18 12:34:36",
+      "snippet": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다. MG신용정보는 중앙회 자회사 MG데이터시스템이 구축한 전산 시스템을 바탕으로, 계열사와 전국 1239개 새마을금고에 보안성을 높인 전자문서 보관·증명 서비스를 제공할...",
+      "is_important": false,
+      "summary_line": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087613",
