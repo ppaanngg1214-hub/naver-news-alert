@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 05:12:32",
+  "updated_at": "2026-12-19 05:27:32",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853080",
+      "title": "'이정현 30점' 고양 소노, 서울 삼성 79-71 제압…2연패 탈출·삼성 5연패",
+      "press": "제민일보",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797625472,
+      "published_at": "2026-12-19 05:24:32",
+      "snippet": "소노는 2연패에서 벗어나 시즌 9승 11패를 마크하며 수원 KT와 함께 공동 8위로 올라섰다. 삼성은 13승 8패로 5연패 늪에 빠졌다. 2위 자리는 지켰으나 안양 정관장(15승 7패)이 버티는 선두와 1.5경기 차로 멀어졌다. 두 번 모두 삼성에 졌던 소노는 세 번째 대결에서 설욕에 성공했다. 그 중심에 에이스...",
+      "is_important": false,
+      "summary_line": "소노는 2연패에서 벗어나 시즌 9승 11패를 마크하며 수원 KT와 함께 공동 8위로 올라섰다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307588",
@@ -4103,19 +4116,6 @@
       "snippet": "국내 이용자는 SKT와 KT, LG유플러스 통신사 결제를 쓴다. 해외 이용자는 스테이블코인 USDC·USDT로 낼 수 있다. 글로벌 숏드라마 서비스 ‘원드라마’도 운영 중이다. 블록체인 쪽에선 ‘원체인’의 검증인으로 참여하고 있다. 원체인은 원스토어와 서틱, 카이아 랩스, 마브렉스, DSRV 등이 블록 생성과 거래...",
       "is_important": false,
       "summary_line": "국내 이용자는 SKT와 KT, LG유플러스 통신사 결제를 쓴다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.koit.co.kr/news/articleView.html?idxno=210530",
-      "title": "KPS 신호 규격 단계적 공개…산업계 활용 기반 넓힌다",
-      "press": "정보통신신문",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797558332,
-      "published_at": "2026-12-18 10:45:32",
-      "snippet": "이번 간담회에는 삼성전자, 현대자동차, 한화에어로스페이스, KT, LIG 디펜스&에어로스페이스 등 위성항법 관련 기업 21개사가 참석했다. 참석자들은 KPS 개발 현황과 기업의 장비·서비스 개발에 필요한 신호 규격 설계 현황을 공유하고 산업계 지원 방안을 논의했다. 핵심은 KPS 신호 규격의 단계적 공개다....",
-      "is_important": false,
-      "summary_line": "이번 간담회에는 삼성전자, 현대자동차, 한화에어로스페이스, KT, LIG 디펜스&에어로스페이스 등 위성항법 관련 기업 21개사가 참석했다."
     }
   ]
 }
