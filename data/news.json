@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:02:32",
+  "updated_at": "2026-12-18 13:06:35",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "다크웹",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43304",
+      "title": "AI 공격에 AI로 맞선다…정부, 국가 사이버보안·개인정보 보호체계 전...",
+      "press": "인공지능신문",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797566674,
+      "published_at": "2026-12-18 13:04:34",
+      "snippet": "다크웹과 텔레그램 등을 통한 개인정보 불법거래와 딥페이크 등 합성·변조 콘텐츠 유통에 대한 대응도 강화한다. 내년부터 개인정보 침해 상담과 신고, 권리행사, 피해구제 신청을 한 곳에서 처리할 수 있는 '개인정보 침해 종합지원 서비스'를 구축한다. 공익신고장려기금으로 확보한 157억원을 활용해...",
+      "is_important": false,
+      "summary_line": "다크웹과 텔레그램 등을 통한 개인정보 불법거래와 딥페이크 등 합성·변조 콘텐츠 유통에 대한 대응도 강화한다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.naeil.com/news/read/612935?ref=naver",
+      "title": "해킹범죄 법정형 2배로 높인다",
+      "press": "내일신문",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797566674,
+      "published_at": "2026-12-18 13:04:34",
+      "snippet": "다크웹과 텔레그램 등에서 불법 유통되는 개인정보를 신속히 탐지·차단하고 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌도 강화한다. 개인정보 유출에 따른 2차 피해를 막기 위해 연계정보(CI)를 재발급받을 수 있도록 제도를 개선하고, 내년부터 상담과 신고, 피해 구제 신청 등을 한 곳에서...",
+      "is_important": false,
+      "summary_line": "다크웹과 텔레그램 등에서 불법 유통되는 개인정보를 신속히 탐지·차단하고 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌도 강화한다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895990",
