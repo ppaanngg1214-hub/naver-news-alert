@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:48:49",
+  "updated_at": "2026-12-18 15:52:48",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307433",
+      "title": "[단독] 케이뱅크, 계열사 영업에 결혼여부·거래내역까지...인뱅 3사 중...",
+      "press": "뉴스퀘스트",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797576526,
+      "published_at": "2026-12-18 15:48:46",
+      "snippet": "케이뱅크가 최대주주인 BC카드와 모회사 KT의 상품 영업을 위해 고객의 사생활 정보는 물론 민감한 은행 거래내역까지 통째로 넘길 수 있는 구조를... 18일 <뉴스퀘스트>가 케이뱅크·카카오뱅크·토스뱅크 등 인터넷은행 3사의 개인정보 제3자 제공 현황을 비교 분석한 결과, 케이뱅크는 KT와 BC카드에 고객...",
+      "is_important": false,
+      "summary_line": "케이뱅크가 최대주주인 BC카드와 모회사 KT의 상품 영업을 위해 고객의 사생활 정보는 물론 민감한 은행 거래내역까지 통째로 넘길 수 있는 구조를..."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307433",
+      "title": "[단독] 케이뱅크, 계열사 영업에 결혼여부·거래내역까지...인뱅 3사 중...",
+      "press": "뉴스퀘스트",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797576526,
+      "published_at": "2026-12-18 15:48:46",
+      "snippet": "케이뱅크의 개인정보 제3자 제공 현황 개정 이력을 보면, KT와 BC카드의 상품 안내 및 이용 권유 항목은 2021년 8월 25일 개정분에 처음 등장했다. 당시 제공 항목은 21개였다. 성명과 생년월일, 주소, 전화번호 등 기본적인 인적 사항 외에 직장명과 부서명, 직위, 급여일자가 포함됐다. 거주형태와 결혼 여부...",
+      "is_important": false,
+      "summary_line": "케이뱅크의 개인정보 제3자 제공 현황 개정 이력을 보면, KT와 BC카드의 상품 안내 및 이용 권유 항목은 2021년 8월 25일 개정분에 처음 등장했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.mediapen.com/news/view/1145785",
