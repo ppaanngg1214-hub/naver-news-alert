@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:42:37",
+  "updated_at": "2026-12-18 15:48:49",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.mediapen.com/news/view/1145785",
+      "title": "설비투자 부담 낮춘다… 삼성전자, 글로벌 통신장비 시장 공략",
+      "press": "미디어펜",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797576167,
+      "published_at": "2026-12-18 15:42:47",
+      "snippet": "삼성전자는 최근 SK텔레콤(SKT) 및 KT와 각각 석유화학시설과 조선소에 AI 기반 통신망을 구축하고 자율주행 순찰로봇과 용접로봇을 활용한 현장 실증을 마쳤다고 발표했다. 로봇 제어와 실시간 영상 전송 등 산업 현장에서 요구하는 통신 성능을 검증하기 위한 사업이다. 한편 향후 6G 전환 과정에서 통신사들이...",
+      "is_important": false,
+      "summary_line": "삼성전자는 최근 SK텔레콤(SKT) 및 KT와 각각 석유화학시설과 조선소에 AI 기반 통신망을 구축하고 자율주행 순찰로봇과 용접로봇을 활용한 현장 실증을 마쳤다고 발표했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.edaily.co.kr/News/Read?newsId=03339046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
