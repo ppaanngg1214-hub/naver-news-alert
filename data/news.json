@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:07:40",
+  "updated_at": "2026-12-18 11:12:42",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087541",
+      "title": "[솔트룩스 리스크] 이경일, 정책펀드 탈락·투자 스팩 상장폐지",
+      "press": "뉴스클레임",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797559902,
+      "published_at": "2026-12-18 11:11:42",
+      "snippet": "정부 주도의 독자 AI 파운데이션 모델 개발 사업에서는 지난해 KT 컨소시엄에 참여했으나 정예팀에 선정되지 못했다. 과학기술정보통신부가 지난해 8월 4일 선정한 곳은 LG AI연구원과 SK텔레콤, 업스테이지, 네이버클라우드, NC AI 등 5곳이다. 이후 솔트룩스는 지난 15일 KT 컨소시엄이 출시한 대국민 AI...",
+      "is_important": false,
+      "summary_line": "정부 주도의 독자 AI 파운데이션 모델 개발 사업에서는 지난해 KT 컨소시엄에 참여했으나 정예팀에 선정되지 못했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89518",
+      "title": "[지역읽기] 부산 영도구, '영도노믹스' 첫 단추 끼웠다···새해 결실에...",
+      "press": "포인트경제",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797559902,
+      "published_at": "2026-12-18 11:11:42",
+      "snippet": "김 구청장은 범구민추진위원회를 꾸리고 옛 부산남고와 KT동삼빌딩을 입지로 내세웠다. 동삼혁신도시의 해양기관과 한국해양대학교를 하나의 해양 행정·연구 벨트로 엮으면 영도는 해양수도 부산의 두뇌 역할을 맡을 수 있다. 산하기관 이전이 정부의 공공기관 2차 이전 논의와 맞물린 만큼 꾸준한 유치...",
+      "is_important": false,
+      "summary_line": "김 구청장은 범구민추진위원회를 꾸리고 옛 부산남고와 KT동삼빌딩을 입지로 내세웠다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24684",
+      "title": "KT, 국가유공자 어르신 '보이스피싱 예방·AI 활용' 교육",
+      "press": "뉴스웰",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797559782,
+      "published_at": "2026-12-18 11:09:42",
+      "snippet": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있는 모습. /사진=KT KT가 국가유공자를 대상으로 보이스피싱 예방과 인공지능(AI) 서비스 '이음큐브'의 활용 교육을 실시했다. KT는 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자...",
+      "is_important": true,
+      "important_sentence": "/사진=KT KT가 국가유공자를 대상으로 보이스피싱 예방과 인공지능(AI) 서비스 '이음큐브'의 활용 교육을 실시했다.",
+      "summary_line": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있는 모습."
+    },
     {
       "keyword": "KT",
       "url": "http://www.4th.kr/news/articleView.html?idxno=2124448",
