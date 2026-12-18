@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:17:42",
+  "updated_at": "2026-12-18 13:22:42",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427613?sid=101",
+      "title": "'김부장 이야기' 등 우수 방송프로그램 8편, 무료로 본다",
+      "press": "이데일리",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797567457,
+      "published_at": "2026-12-18 13:17:37",
+      "snippet": "이번 특별관은 KT(030200), SK브로드밴드, LG유플러스, KT스카이라이프, 스튜디오초이스 등 5개 사업자가 운영한다. 방송대상은 지난 한 해 국내에서 제작·방송된 우수 프로그램과 방송문화 발전에 기여한 개인 및 단체를 선정해 시상하는 행사다. 방미통위는 지난달 30일 시상식을 개최했으며, 이번...",
+      "is_important": false,
+      "summary_line": "이번 특별관은 KT(030200), SK브로드밴드, LG유플러스, KT스카이라이프, 스튜디오초이스 등 5개 사업자가 운영한다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.newstnt.com/news/articleView.html?idxno=734895",
