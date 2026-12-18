@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:37:23",
+  "updated_at": "2026-12-18 10:42:30",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.datanews.co.kr/news/article.html?no=148253",
+      "title": "KT, 국가유공자 디지털 교육…금융사기 대응부터 AI 활용까지",
+      "press": "데이터뉴스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797558030,
+      "published_at": "2026-12-18 10:40:30",
+      "snippet": "KT는 지난 17일 대구 달성군 대한민국상이군경회 달성군지회를 찾아 국가유공자 어르신 30명을 대상으로 금융사기 피해 예방과 인공지능(AI) 활용 교육을 실시했다고 밝혔다. KT IT서포터즈 강사들은 실제 보이스피싱 피해 사례를 활용해 금융사기범들의 주요 범행 수법과 상황별 대처 방법을 소개했다....",
+      "is_important": false,
+      "summary_line": "KT는 지난 17일 대구 달성군 대한민국상이군경회 달성군지회를 찾아 국가유공자 어르신 30명을 대상으로 금융사기 피해 예방과 인공지능(AI) 활용 교육을 실시했다고 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/092/0002450159?sid=105",
