@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 07:47:28",
+  "updated_at": "2026-12-19 07:57:44",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94482",
+      "title": "김현 의원, 민주당 국정감사 우수의원 3년 연속 선정",
+      "press": "더리포트",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797634364,
+      "published_at": "2026-12-19 07:52:44",
+      "snippet": "KT의 통일TV 송출 중단과 관련해서는 의사결정 과정의 절차적 정당성과 피해구제 문제를 집중적으로 다뤘다. 김 의원의 국정감사 질의에 박현진 KT 부사장은 통일TV 사업자와 시청자에게 공식 사과하고 재발 방지 대책을 마련하겠다고 밝혔다. mediatoday.co.kr 2023년 1월 방송 송출이 중단된 통일TV는 3년 11개월...",
+      "is_important": false,
+      "summary_line": "KT의 통일TV 송출 중단과 관련해서는 의사결정 과정의 절차적 정당성과 피해구제 문제를 집중적으로 다뤘다."
+    },
     {
       "keyword": "KT",
       "url": "https://basketkorea.com/news/newsview.php?ncode=1065566279818597",
@@ -4105,19 +4118,6 @@
       "snippet": "유출정보 불법유통 차단하고 국민 피해회복까지 지원 다크웹이나 텔레그램 등을 통해 불법유통되는 개인정보를 신속하게 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다. 특히, 해킹 범죄의 법정형을 현행 5년에서 10년, 주요정보통신기반시설 대상 해킹은 10년에서...",
       "is_important": false,
       "summary_line": "유출정보 불법유통 차단하고 국민 피해회복까지 지원 다크웹이나 텔레그램 등을 통해 불법유통되는 개인정보를 신속하게 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003708",
-      "title": "[단독] KT클라우드 내부 시스템 뚫렸다",
-      "press": "IT조선",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797559085,
-      "published_at": "2026-12-18 10:58:05",
-      "snippet": "KT의 클라우드·데이터센터 전문 계열사인 KT클라우드의 내부 정보가 무단으로 조회된 정황이 포착됐다. 구체적인 정보 조회 범위와 외부 유출 여부는 아직 확인되지 않았다. 18일 IT조선 취재에 따르면 최근 KT클라우드가 운영하는 내부 시스템에서 접근 권한이 없는 이용자가 목록 등 내부 정보를 조회한...",
-      "is_important": false,
-      "summary_line": "KT의 클라우드·데이터센터 전문 계열사인 KT클라우드의 내부 정보가 무단으로 조회된 정황이 포착됐다."
     }
   ]
 }
