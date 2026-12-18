@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:55:15",
+  "updated_at": "2026-12-18 13:57:35",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907298",
+      "title": "NC AI·과기정통부 \"에이전틱 AI 첫해, 현장 연결 기반 다졌다\"",
+      "press": "뉴스웍스",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797569794,
+      "published_at": "2026-12-18 13:56:34",
+      "snippet": "배 부총리는 15일 SK텔레콤·KT·카카오와 정부가 함께 내놓은 '모두의 AI' 서비스도 언급했다. 참여 기업의 절반 이상이 중소기업과 스타트업이라고 소개하며, 아직 초기 단계인 만큼 국민이 더 많이 쓸 수 있도록 발전시키겠다고 했다. 그는 \"AI 플랫폼 사업자는 서비스를 열고, 도메인·서비스 사업자는 에이전틱...",
+      "is_important": true,
+      "important_sentence": "배 부총리는 15일 SK텔레콤·KT·카카오와 정부가 함께 내놓은 '모두의 AI' 서비스도 언급했다.",
+      "summary_line": "참여 기업의 절반 이상이 중소기업과 스타트업이라고 소개하며, 아직 초기 단계인 만큼 국민이 더 많이 쓸 수 있도록 발전시키겠다고 했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://hbnpress.com/news/view/1065587584795335",
+      "title": "쓰리아이 김켄 공동대표 \"피지컬 AI 시장 공략 가속화…2028년 상장 목표...",
+      "press": "HBN뉴스",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797569794,
+      "published_at": "2026-12-18 13:56:34",
+      "snippet": "국내에서는 KT와 함께 기업간거래(B2B)와 공공(B2G) 사업을 공략하고 있다. 현재까지 누적 매출은 약 900억원으로, 이 가운데 90%가 해외에서 발생했다. 주력 매출 시장은 미국과 유럽이다. 김 대표는 \"오는 2027년에는 회사가 폭발적으로 성장할 수 있을 것으로 기대하고 있으며, 2028년 상장을 목표로 하고...",
+      "is_important": false,
+      "summary_line": "국내에서는 KT와 함께 기업간거래(B2B)와 공공(B2G) 사업을 공략하고 있다."
+    },
     {
       "keyword": "다크웹",
       "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301440",
