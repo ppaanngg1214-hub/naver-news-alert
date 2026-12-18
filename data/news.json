@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:03:09",
+  "updated_at": "2026-12-18 14:08:04",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.socialvalue.kr/news/view/1065588856612414",
+      "title": "김켄 쓰리아이 공동대표 \"2028년 상장 추진…피지컬 AI 시장 본격 공략\"",
+      "press": "소셜밸류",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797570243,
+      "published_at": "2026-12-18 14:04:03",
+      "snippet": "국내에서는 KT와 함께 기업간거래(B2B)와 공공(B2G) 사업을 공략하고 있다. 현재까지 누적 매출은 약 900억원으로, 이 가운데 90%가 해외에서 발생했다. 주력 매출 시장은 미국과 유럽이다. 김 대표는 \"오는 2027년에는 회사가 폭발적으로 성장할 수 있을 것으로 기대하고 있으며, 2028년 상장을 목표로 하고 있다...",
+      "is_important": false,
+      "summary_line": "국내에서는 KT와 함께 기업간거래(B2B)와 공공(B2G) 사업을 공략하고 있다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
+      "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, \"보안 ...",
+      "press": "보안뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797570243,
+      "published_at": "2026-12-18 14:04:03",
+      "snippet": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다. 이용자 부주의나 악성 앱 설치 없이도 통신망과 인증 체계의 허점으로 피해가 발생할 수 있다는 사실이 확인됐다. 정책도 보호 범위를 넓히고 있다. 개인정보보호위원회는 지난 6월...",
+      "is_important": false,
+      "summary_line": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
+      "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, \"보안 ...",
+      "press": "보안뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797570243,
+      "published_at": "2026-12-18 14:04:03",
+      "snippet": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다. 이용자 부주의나 악성 앱 설치 없이도 통신망과 인증 체계의 허점으로 피해가 발생할 수 있다는 사실이 확인됐다. 정책도 보호 범위를 넓히고 있다. 개인정보보호위원회는 지난 6월...",
+      "is_important": false,
+      "summary_line": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/119/0003168067?sid=105",
