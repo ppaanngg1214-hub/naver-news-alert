@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 07:32:30",
+  "updated_at": "2026-12-19 07:42:31",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://basketkorea.com/news/newsview.php?ncode=1065566279818597",
+      "title": "[BK 프리뷰] 주중 승리 챙긴 KT-LG, 승리 흐름을 이어가라",
+      "press": "바스켓코리아",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797633631,
+      "published_at": "2026-12-19 07:40:31",
+      "snippet": "주중 승리를 챙긴 KT와 LG가 만난다. KT는 시즌 초반 기복이 심했다. 패리스 배스(200cm, F)의 원맨쇼 외에 나머지 다른 자원들의 활약이 부족했고 턴오버로 인해 승리를 내준 경기가 많았다. KT는 12월 들어 반전을 준비하고 있다. 건강을 회복한 김선형(187cm, G)과 루키 이동근(197cm, F)이...",
+      "is_important": false,
+      "summary_line": "주중 승리를 챙긴 KT와 LG가 만난다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094181",
@@ -4105,19 +4118,6 @@
       "snippet": "KT의 클라우드·데이터센터 전문 계열사인 KT클라우드의 내부 정보가 무단으로 조회된 정황이 포착됐다. 구체적인 정보 조회 범위와 외부 유출 여부는 아직 확인되지 않았다. 18일 IT조선 취재에 따르면 최근 KT클라우드가 운영하는 내부 시스템에서 접근 권한이 없는 이용자가 목록 등 내부 정보를 조회한...",
       "is_important": false,
       "summary_line": "KT의 클라우드·데이터센터 전문 계열사인 KT클라우드의 내부 정보가 무단으로 조회된 정황이 포착됐다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637404",
-      "title": "건강보험 환급금 226만명에 3조760억…1인당 평균 136만원, 연말 전에 조...",
-      "press": "CBC뉴스",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797559085,
-      "published_at": "2026-12-18 10:58:05",
-      "snippet": "올해부터는 네이버, KT(PASS 앱), 카카오톡 순으로 전자문서를 우선 발송하고, 열람하지 않은 대상자에게는 우편으로 보낸다. 안내문을 받은 대상자는 공단 누리집, 건강보험25시 모바일 앱, 팩스, 전화(1577-1000), 우편, 방문으로 본인 명의 계좌로 지급 신청할 수 있다. ■ 같은 500만원에도...",
-      "is_important": false,
-      "summary_line": "올해부터는 네이버, KT(PASS 앱), 카카오톡 순으로 전자문서를 우선 발송하고, 열람하지 않은 대상자에게는 우편으로 보낸다."
     }
   ]
 }
