@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:52:28",
+  "updated_at": "2026-12-18 11:57:26",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142621",
+      "title": "우주항공청, 한국형 위성항법시스템 신호 규격 공개 추진…KPS 산업 생태...",
+      "press": "이코노미사이언스",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797562586,
+      "published_at": "2026-12-18 11:56:26",
+      "snippet": "우주항공청은 18일 대전 한국항공우주연구원에서 삼성전자, 현대자동차, KT, 한화에어로스페이스, LIG 디펜스&에어로스페이스 등 위성항법 관련 기업 21개사와 간담회를 열고 KPS 개발 현황과 신호 규격 공개 계획을 공유했다. 전자·자동차·통신·항공우주 등 다양한 산업 분야의 기업이 참여했다는 점에서...",
+      "is_important": false,
+      "summary_line": "우주항공청은 18일 대전 한국항공우주연구원에서 삼성전자, 현대자동차, KT, 한화에어로스페이스, LIG 디펜스&에어로스페이스 등 위성항법 관련 기업 21개사와 간담회를 열고 KPS 개발 현황과 신호 규격 공개 계획을 공유했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406112",
+      "title": "[윤성임 AI리터러시] 농축산임업분야 실증 성과 사례, 농사일의 숫자를...",
+      "press": "파이낸스투데이",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797562586,
+      "published_at": "2026-12-18 11:56:26",
+      "snippet": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다. 공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI 기반...",
+      "is_important": false,
+      "summary_line": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454817",
+      "title": "[김재섭의 뒤집어보기] 에이닷올 '최태원 회장 사생활 답변 거부' 논란...",
+      "press": "비즈니스포스트",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797562346,
+      "published_at": "2026-12-18 11:52:26",
+      "snippet": "SK텔레콤·KT·카카오 등 '모두의 AI' 사업자 3곳이 일제히 서비스에 나선 지난 15일 오전, 이런 내용의 '받글(받은 글이라는 뜻)'을 받았다. 받글이란... KT '이음큐브'와 카카오 '톡톡박사'는 같은 질문에 모두 아무런 제한 없이 답했다. SK텔레콤은 조선일보의 취재에 \"일부 커뮤니티에서 언급한 답변 제한은 특정...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤·KT·카카오 등 '모두의 AI' 사업자 3곳이 일제히 서비스에 나선 지난 15일 오전, 이런 내용의 '받글(받은 글이라는 뜻)'을 받았다.",
+      "summary_line": "KT '이음큐브'와 카카오 '톡톡박사'는 같은 질문에 모두 아무런 제한 없이 답했다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/021/0002841048?sid=100",
