@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 12:37:36",
+  "updated_at": "2026-12-18 12:42:43",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181236599340938",
+      "title": "[텔코 NOW] KT",
+      "press": "대한경제",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797565243,
+      "published_at": "2026-12-18 12:40:43",
+      "snippet": "▲KT, 국가유공자 어르신 대상 보이스피싱 예방 및 AI 활용 실습 교육KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 인공지능(AI) 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다. 이번 교육은 어르신들이 금융사기에 대비하고 디지털...",
+      "is_important": false,
+      "summary_line": "▲KT, 국가유공자 어르신 대상 보이스피싱 예방 및 AI 활용 실습 교육KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 인공지능(AI) 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108954",
