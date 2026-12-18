@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:08:01",
+  "updated_at": "2026-12-18 17:12:42",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670335",
+      "title": "KT, 국가유공자 보이스피싱 예방 교육",
+      "press": "한국금융경제신문",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797581442,
+      "published_at": "2026-12-18 17:10:42",
+      "snippet": "사진=KT 한국금융경제신문=박형준 기자 | KT가 대구 달성군에서 국가유공자 어르신을 대상으로 보이스피싱 예방 교육을 했다. 18일 KT에 따르면 지난 17일 대한민국상이군경회 달성군지회에서 열린 교육에는 국가유공자 30명이 참여했다. 이날 강의를 맡은 IT서포터즈 강사들은 실제 피해 사례를 들어...",
+      "is_important": false,
+      "summary_line": "KT가 대구 달성군에서 국가유공자 어르신을 대상으로 보이스피싱 예방 교육을 했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.newstree.kr/article/view/ntr202612180017",
+      "title": "‘모두의AI’ 하루 203만명 접속…실제 활성이용자는 31%",
+      "press": "뉴스트리코리아",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797581322,
+      "published_at": "2026-12-18 17:08:42",
+      "snippet": "‘모두의 AI’는 SK텔레콤과 카카오, KT를 통해 서비스되고 있다. SKT는 ‘에이닷올’, 카카오는 ‘톡톡박사’, KT는 ‘이음큐브’이 서비스 명칭이다. 17일 기준 에이닷올과 이음큐브는 누적 애플리케이션(앱) 다운로드 수가 120만1000건을 기록했다. 별도의 앱 설치 없이 카카오톡에서 이용할 수 있는...",
+      "is_important": true,
+      "important_sentence": "‘모두의 AI’는 SK텔레콤과 카카오, KT를 통해 서비스되고 있다.",
+      "summary_line": "SKT는 ‘에이닷올’, 카카오는 ‘톡톡박사’, KT는 ‘이음큐브’이 서비스 명칭이다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/421/0009353567?sid=105",
@@ -4097,32 +4124,6 @@
       "snippet": "지난 7월에는 KT 통신망을 활용한 자체 알뜰폰 요금제를 출시해 전국 매장에서 가입부터 개통까지 지원하고 있다. 지난 9월에는 아이폰18 프로 시리즈 출시에 맞춰 파손과 배터리 관련 서비스에 도난·분실 보장을 추가했다. 도난·분실 보상은 2년간 한 차례 가능하다. 보상이 승인되면 고객이 출고가의...",
       "is_important": false,
       "summary_line": "지난 7월에는 KT 통신망을 활용한 자체 알뜰폰 요금제를 출시해 전국 매장에서 가입부터 개통까지 지원하고 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515507",
-      "title": "외국인 주식 팔고 국채 샀다…코스피 반등 열쇠는 자금 귀환",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "26분 전",
-      "published_ts": 1797547712,
-      "published_at": "2026-12-18 07:48:32",
-      "snippet": "통신 분야의 SK텔레콤과 KT, 소비재 분야의 KT&G, 금융 분야의 KB금융과 신한지주 등은 배당과 현금흐름 측면에서 시장 변동성이 커질 때 상대적인 관심을 받을 수 있는 종목들이다. 다만 외국인 순매도 자체가 이들 기업의 실적 개선을 의미하는 것은 아니며, 실제 수혜 여부는 배당 여력과 기업 실적에 따라...",
-      "is_important": false,
-      "summary_line": "통신 분야의 SK텔레콤과 KT, 소비재 분야의 KT&G, 금융 분야의 KB금융과 신한지주 등은 배당과 현금흐름 측면에서 시장 변동성이 커질 때 상대적인 관심을 받을 수 있는 종목들이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.maniareport.com/view.php?ud=20261218072251711791b55a0d56_19",
-      "title": "'아니 벌써?' 구자욱·원태인 '태풍의 눈' 소멸되자 FA 시장도 개점휴업...",
-      "press": "마니아타임즈",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797547174,
-      "published_at": "2026-12-18 07:39:34",
-      "snippet": "삼성, LG, KT, 두산, 한화, NC, 롯데 등 나머지 7개 구단은 외부 FA 영입 '제로'를 기록 중이다. 구단들이 지갑을 닫은 데는 냉정한 계산이 깔려 있다. 현재 시장에 남은 미계약 FA 11명은 대부분 주전급 기량을 갖췄지만, 30대 중후반의 나이나 B등급 이상 보상 규정(보호선수 25인 외 1명 및 보상금)이 걸림돌로...",
-      "is_important": false,
-      "summary_line": "삼성, LG, KT, 두산, 한화, NC, 롯데 등 나머지 7개 구단은 외부 FA 영입 '제로'를 기록 중이다."
     }
   ]
 }
