@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:17:26",
+  "updated_at": "2026-12-18 17:22:33",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.donga.com/news/Sports/article/all/20261218/135225623/1",
+      "title": "FA 4년 계약 정수빈, ‘불혹’까지 두산에서 뛴다",
+      "press": "동아일보",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797582087,
+      "published_at": "2026-12-18 17:21:27",
+      "snippet": "2021 시즌을 마치고 박건우가 NC로 이적했고 2024시즌을 마친 뒤에는 허경민도 KT로 이적했다. 두 번째 FA 계약을 마친 정수빈은 “협상 기간 동안 정말 많은 팬분들께 잔류를 바라는 응원 메시지를 받았다. 그 소중한 응원을 계속 듣고 싶은 마음이 컸다”며 “내일(19일) 딸이 태어날 예정이다. 출산에...",
+      "is_important": false,
+      "summary_line": "2021 시즌을 마치고 박건우가 NC로 이적했고 2024시즌을 마친 뒤에는 허경민도 KT로 이적했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739060?sid=105",
+      "title": "‘모두의 AI’ 일단 수백만명 관심은 끌었다…어엿한 ‘국민 비서’ 될...",
+      "press": "헤럴드경제",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797581847,
+      "published_at": "2026-12-18 17:17:27",
+      "snippet": "모두의 AI사업에는 SK텔레콤과 KT, 카카오가 주도한 3개의 컨소시엄이 참여했다. 이들은 정부 지원을 받아 ‘에이닷올’, ‘이음큐브’, ‘톡톡박사’ 3개의 서비스를 개발해 내놨다. 정부는 세 서비스에 공히 ‘모두 아이’란 별칭을 붙였다. 모두의 AI는 일단 모두의 관심을 얻는 데는 성공했다....",
+      "is_important": true,
+      "important_sentence": "모두의 AI사업에는 SK텔레콤과 KT, 카카오가 주도한 3개의 컨소시엄이 참여했다.",
+      "summary_line": "이들은 정부 지원을 받아 ‘에이닷올’, ‘이음큐브’, ‘톡톡박사’ 3개의 서비스를 개발해 내놨다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.g-enews.com/view.php?ud=2026121809020096593d7a510102_1",
@@ -4097,33 +4124,6 @@
       "snippet": "KT가 인공지능(AI) 서비스의 안전성 평가 범위를 에이전틱 AI와 피지컬 AI까지 확대하고 위험 관리 체계를 정비했다. AI가 단순 정보 제공을 넘어 스스로 판단하고 현실 세계에서 행동하는 방향으로 발전하면서 서비스 출시 전후의 위험을 점검하는 관리 체계 구축에 나선 것이다. 17일 KT에 따르면...",
       "is_important": false,
       "summary_line": "KT가 인공지능(AI) 서비스의 안전성 평가 범위를 에이전틱 AI와 피지컬 AI까지 확대하고 위험 관리 체계를 정비했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.bntnews.co.kr/article/view/bnt202612180095",
-      "title": "크래시2 몇부작? 결말 D-2",
-      "press": "bnt뉴스",
-      "reporter": "",
-      "time_text": "31분 전",
-      "published_ts": 1797549520,
-      "published_at": "2026-12-18 08:18:40",
-      "snippet": "총 12부작으로 구성된 이 작품은 오는 22일 종영하며 디즈니+와 KT 지니TV에서 감상할 수 있다. ENA 월화드라마 '크래시2 : 분노의 도로'의 출연진 이민기... 분노의 도로'는 오는 21일 11회, 22일 최종회를 방송한다. 방송 시간은 오후 9시 55분이며 OTT 디즈니+(디즈니플러스)와 KT 지니TV에서도 감상할 수 있다.",
-      "is_important": false,
-      "summary_line": "총 12부작으로 구성된 이 작품은 오는 22일 종영하며 디즈니+와 KT 지니TV에서 감상할 수 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906741",
-      "title": "[2026 결산-과기·IT] AI가 키운 기회와 위협…'모두의 AI' 출시·금융권...",
-      "press": "뉴스웍스",
-      "reporter": "",
-      "time_text": "14분 전",
-      "published_ts": 1797548432,
-      "published_at": "2026-12-18 08:00:32",
-      "snippet": "SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사' 3종이다. 별도 앱을 깔지 않아도 전화·문자·카카오톡·TV로 쓸 수 있고, KTX 예매나 공공 증명서 발급 같은 일을 대신 처리한다. 고령층과 디지털 취약계층의 이용 문턱을 낮추는 데 초점을 맞췄다. 범용 챗봇 같은 기본 기능은 비용이나 이용량 제한...",
-      "is_important": true,
-      "important_sentence": "SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사' 3종이다.",
-      "summary_line": "별도 앱을 깔지 않아도 전화·문자·카카오톡·TV로 쓸 수 있고, KTX 예매나 공공 증명서 발급 같은 일을 대신 처리한다."
     }
   ]
 }
