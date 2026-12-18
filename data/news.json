@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:33:03",
+  "updated_at": "2026-12-18 13:37:32",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.incheontoday.com/news/articleView.html?idxno=328013",
+      "title": "SSG랜더스, 내년 3월 20일 문학서 롯데와 개막 2연전",
+      "press": "인천투데이",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797568592,
+      "published_at": "2026-12-18 13:36:32",
+      "snippet": "대구(NC-삼성), 수원(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 5개 구장이다. 5위 두산이 4위 LG와 잠실구장을 함께 쓰는 관계로 6위... 어린이날엔 고척 원정···5월엔 원정 17경기 어린이날 경기는 격년제 편성 원칙에 따라 잠실(LG-두산), 고척(SSG-키움), 대전(KT-한화), 사직(삼성-롯데)...",
+      "is_important": false,
+      "summary_line": "대구(NC-삼성), 수원(두산-KT), 광주(키움-KIA), 잠실(한화-LG), 문학(롯데-SSG) 5개 구장이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.kbmaeil.com/article/20261218500122",
+      "title": "국내 데이터센터 5개사 온실가스 배출량 24.7% 급증",
+      "press": "경북매일신문",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797568472,
+      "published_at": "2026-12-18 13:34:32",
+      "snippet": "국내에서 가장 많은 데이터센터를 운영하는 KT클라우드는 지속가능성 보고서를 발간하지 않아 온실가스 배출량과 전력·물 사용량 등 주요 환경정보를 확인할 수 없었다. 특히, AI 산업 확산으로 데이터센터 구축 규모가 기존 MW 단위에서 GW 단위로 급격히 확대되면서 전력 수급과 온실가스 배출, 물...",
+      "is_important": false,
+      "summary_line": "국내에서 가장 많은 데이터센터를 운영하는 KT클라우드는 지속가능성 보고서를 발간하지 않아 온실가스 배출량과 전력·물 사용량 등 주요 환경정보를 확인할 수 없었다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733710",
