@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:37:35",
+  "updated_at": "2026-12-18 16:42:48",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,62 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105955",
+      "title": "전화·쇼핑·업무까지 대신하는 AI…비서 시장 선점 경쟁 본격화",
+      "press": "데일리팝",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797579708,
+      "published_at": "2026-12-18 16:41:48",
+      "snippet": "앞서 정부도 지난 15일 SK텔레콤·KT·카카오가 참여한 대국민 무료 AI 서비스 '모두의 AI' 3종을 정식 출시했다. AI에 주문·결제 어디까지 맡기나…플랫폼 업계 온도차 AI 비서의 활용 범위가 넓어지면서 유통·결제업계에서도 외부 AI와의 제휴가 잇따르고 있다. 오픈AI는 올리브영·무신사·G마켓·컬리·요기요 등...",
+      "is_important": true,
+      "important_sentence": "앞서 정부도 지난 15일 SK텔레콤·KT·카카오가 참여한 대국민 무료 AI 서비스 '모두의 AI' 3종을 정식 출시했다.",
+      "summary_line": "AI에 주문·결제 어디까지 맡기나…플랫폼 업계 온도차 AI 비서의 활용 범위가 넓어지면서 유통·결제업계에서도 외부 AI와의 제휴가 잇따르고 있다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105955",
+      "title": "전화·쇼핑·업무까지 대신하는 AI…비서 시장 선점 경쟁 본격화",
+      "press": "데일리팝",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797579648,
+      "published_at": "2026-12-18 16:40:48",
+      "snippet": "글로벌 빅테크는 기존 서비스에 축적된 이용자 정보를 활용해 개인화 기능을 강화하고 있다. 지난 10일 국내 출시 첫날 일간 이용자 27만명을 확보한... 앞서 정부도 지난 15일 SK텔레콤·KT·카카오가 참여한 대국민 무료 AI 서비스 '모두의 AI' 3종을 정식 출시했다. AI에 주문·결제 어디까지 맡기나…플랫폼 업계...",
+      "is_important": true,
+      "important_sentence": "앞서 정부도 지난 15일 SK텔레콤·KT·카카오가 참여한 대국민 무료 AI 서비스 '모두의 AI' 3종을 정식 출시했다.",
+      "summary_line": "글로벌 빅테크는 기존 서비스에 축적된 이용자 정보를 활용해 개인화 기능을 강화하고 있다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515852",
+      "title": "[코스피 지수선물 옵션] 조선·자동차로 쏠린 매수세…반도체·배터리주...",
+      "press": "핀포인트뉴스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797579588,
+      "published_at": "2026-12-18 16:39:48",
+      "snippet": "통신주인 SK텔레콤과 KT도 오름세를 기록했고 LG유플러스는 보합이었다. IT 서비스 분야에서는 LG전자와 삼성SDS가 엇갈렸다. LG전자는 상승했지만 삼성SDS와 LG씨엔에스는 하락했다. 소비재와 화장품 업종은 약세 종목이 상대적으로 많았다. 에이피알과 아모레퍼시픽, 오리온, 삼양식품이 하락했다. 반면 KT&G와...",
+      "is_important": false,
+      "summary_line": "통신주인 SK텔레콤과 KT도 오름세를 기록했고 LG유플러스는 보합이었다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212652?sid=105",
+      "title": "‘모두의 AI’, 하루 203만명 접속… 프롬프트 입력한 활성 이용자는 63...",
+      "press": "조선비즈",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797579489,
+      "published_at": "2026-12-18 16:38:09",
+      "snippet": "정부에 따르면 SK텔레콤 에이닷올에서 에이전트가 1분 이상의 긴 답변을 들려줄 때 통화가 간헐적으로 끊어지는 현상, KT 이음큐브에서 iOS로 패스(PASS) 본인 인증을 할 때 앱 실행 오류가 나타나는 현상 등 오류가 현재는 고쳐졌다. 카카오 톡톡박사는 PC에서 화면 드래그를 통해 파일을 첨부하는 기능을...",
+      "is_important": true,
+      "body_preview": "과학기술정보통신부는 지난 15일 출시된 ‘모두의 인공지능(AI)’의 일평균 전체 이용자와 활성 이용자 수가 각각 203만3000명, 63만1000명으로 집계됐다고 18일 밝혔다. 지난 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사에서 방문객들이 부스를 둘러보고 있다. /뉴스1 전체 이용자는 접속 기준, 활성 이용자는 프롬프트를 입력한 이용자 기준으로 집계한 수치다.누적 앱 다운로드 수는 120만1000건이었다.공공 서비스의 일일 평균 이용 횟수는 증명서 발급이 1만5032건, KTX 예매가 2659건이었다.과기정통부는 각 기업이 오류와 이용 불편을 신속히 개선하고 있다고 밝혔다. 정부에 따르면 SK텔레콤 에이닷올에서 에이전트가 1분 이상의 긴 답변을 들려줄 때 통화가 간헐적으로 끊어지는 현상, KT 이음큐브에서 iOS로 패스(PASS) 본인 인증을 할 때 앱 실행 오류가 나타나는 현상 등 오류가 현재는 고쳐졌다. 카카오 톡톡박사는 PC에서 화면 드래그를 통해 파일을 첨부하는 기능을 추가했다.과기정통부는 AI가 이용자를 대신해 예약·결제 등 실제 업무를 수행하는 과정에서 이용자의 의사가 충분히 반영되고, 서비스 이용 중 발생할 수 있는 피해에 대한 책임 소재와 구제 절차가 보다 명확해지도록 관계 부처 및 참여 기업과 함께 재보완 방안을 검토해 나갈 예정이다.배경훈 부총리 겸 과기정통부 장관은 “부족한 점은 빠르게 고치고 잘하는 부분은 더욱 발전시켜 나가겠다”며 “기업들이 국민의 선택을 받기 위한 선의의 경쟁을 펼치고, 그 성과를 국민 누구나 누릴 수 있도록 정부도 최선을 다하겠다”고 말했다.",
+      "important_sentence": "정부에 따르면 SK텔레콤 에이닷올에서 에이전트가 1분 이상의 긴 답변을 들려줄 때 통화가 간헐적으로 끊어지는 현상, KT 이음큐브에서 iOS로 패스(PASS) 본인 인증을 할 때 앱 실행 오류가 나타나는 현상 등 오류가 현재는 고쳐졌다.",
+      "summary_line": "과학기술정보통신부는 지난 15일 출시된 ‘모두의 인공지능(AI)’의 일평균 전체 이용자와 활성 이용자 수가 각각 203만3000명, 63만1000명으로 집계됐다고 18일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/056/0012316178?sid=105",
@@ -4062,63 +4118,6 @@
       "body_preview": "SKT·KT·카카오 각각 MAU 500만명 목표…첫날 합산 이용 100만 돌파정부 인프라 지원비 1700억 성과별 배분…서비스 품질 경쟁 본격화 대국민 인공지능(AI) 서비스 '모두의 AI' 서비스 공개 행사에서 유용하 카카오 모두의 AI 프로덕트 총괄이 '톡톡박사'를 소개하고 있다. ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이민주 기자 = 정부가 추진하는 대국민 인공지능(AI) 서비스 '모두의 AI'에 참여한 SK텔레콤(017670)·KT(030200)·카카오(035720)가 각각 연내 월간 활성 이용자 수(MAU) 500만 명 확보를 목표로 경쟁에 나섰다.내년 정부가 투입하는 인프라 지원비 1700억 원도 이용 실적과 서비스 만족도 등에 따라 차등 배분된다. 3사는 기존 플랫폼의 이용자 기반을 활용해 초기 이용자를 확보하는 한편 서비스 품질과 편의성을 높여 이용자 확대에 나설 계획이다.18일 과학기술정보통신부와 업계에 따르면 모두의 AI는 출시 첫날인 15일 3개 서비스의 합산 이용자 수가 100만 명을 넘어섰다. 과기정통부는 지난 17일 열린 '디지털플랫폼 정책포럼·자율기구 최종보고회'에서 이 같은 실적을 공개했다.데이터플랫폼 기업 아이지에이웍스의 모바일인덱스에 따르면 SK텔레콤의 '에이닷올' 정식 출시일인 15일 일간 활성 이용자 수(DAU)는 34만 2895명으로 집계됐다. 서비스 개편 전날(14만 592명) 대비 143.9% 증가했다.에이닷올은 SK텔레콤이 기존 에이닷을 개편해 선보인 AI 에이전트다. 모바일인덱스의 15일 이용자 수는 에이닷올과 업데이트 이전 버전의 에이닷 앱 이용자를 합산한 수치다.",
       "important_sentence": "SKT·KT·카카오 각각 MAU 500만명 목표…첫날 합산 이용 100만 돌파정부 인프라 지원비 1700억 성과별 배분…서비스 품질 경쟁 본격화 대국민 인공지능(AI) 서비스 '모두의 AI' 서비스 공개 행사에서 유용하 카카오 모두의 AI 프로덕트 총괄이 '톡톡박사'를 소개하고 있다.",
       "summary_line": "정부가 추진하는 대국민 인공지능(AI) 서비스 '모두의 AI'에 참여한 SK텔레콤(017670)·KT(030200)·카카오(035720)가 각각 연내 월간 활성 이용자 수(MAU) 500만 명 확보를 목표로 경쟁에 나섰다.내년 정부가 투입하는 인프라 지원비 1700억 원도 이용 실적과 서비스 만족도 등에 따라 차등 배분된다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/044/0000293569?sid=104",
-      "title": "[Editorial] Free isn’t enough",
-      "press": "코리아헤럴드",
-      "reporter": "",
-      "time_text": "11면 1단",
-      "published_ts": 1797539472,
-      "published_at": "2026-12-18 05:31:12",
-      "snippet": "The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search...",
-      "is_important": false,
-      "body_preview": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacyA free service can still carry a hefty price. In artificial intelligence, the bill may arrive through public subsidies or lost confidence in a tool that has yet to earn users’ trust. That is the test facing South Korea’s “AI for all” initiative.The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV.Yet the launch brought access failures, slow answers and search problems. Most glitches eased later in the day, and Science and ICT Minister Bae Kyung-hoon apologized Wednesday. But doubts about the usefulness of public AI will take longer to dispel.President Lee Ja",
-      "summary_line": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacyA free service can still carry a hefty price."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/421/0009352054?sid=105",
-      "title": "모두의AI가 예약·결제 실수하면 누가 책임지나…약관 제각각",
-      "press": "뉴스1",
-      "reporter": "",
-      "time_text": "18분 전",
-      "published_ts": 1797539400,
-      "published_at": "2026-12-18 05:30:00",
-      "snippet": "18일 뉴스1 취재에 따르면 모두의AI 서비스를 운영 중인 SK텔레콤(017670)과 KT(030200), 카카오(035720)는 각각 다른 기준의 책임 범위를 서비스 약관에 명시하고... KT '이음큐브'는 이용자 요청에 따라 AI가 정보 검색이나 외부 서비스 호출 등을 수행하는 행위를 '실행'으로 정의한다. 이용약관 제8조는 AI가 기술적...",
-      "is_important": true,
-      "body_preview": "이용자 승인·AI 오작동·외부 서비스 오류…상황별 책임 기준 달라\"책임 소재와 피해보상 기준이 명확하게 정립돼야\" 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사에서 방문객들이 부스를 둘러보고 있다. 2026.12.14 ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이기범 신민경 기자 = 인공지능(AI)에게 KTX 승차권 예약을 맡겼는데 날짜를 잘못 지정하거나 이용자가 승인하지 않은 예약을 진행했다면 누가 책임져야 할까.대국민 AI 서비스 '모두의AI'가 전화를 대신 걸거나 KTX 예매를 처리하는 등 이용자의 일상 업무를 수행하는 기능을 선보였지만, AI가 업무를 잘못 처리했을 때의 책임 기준은 업체마다 다르게 규정돼 있다. 이용자의 지시와 승인 여부, 외부 서비스의 오류 등 사고가 발생한 상황에 따라 책임 소재를 가리는 문제도 복잡해질 수 있다.18일 뉴스1 취재에 따르면 모두의AI 서비스를 운영 중인 SK텔레콤(017670)과 KT(030200), 카카오(035720)는 각각 다른 기준의 책임 범위를 서비스 약관에 명시하고 있는 것으로 확인됐다.우선 AI가 이용자의 요청대로 업무를 수행하는 경우다. 세 서비스 중 AI 에이전트의 대리 업무와 관련한 사항을 비교적 구체적으로 명시한 건 SK텔레콤의 '에이닷올'이다. SK텔레콤은 이용자의 요청이나 사전 설정에 따라 AI가 조회, 예약, 주문, 일정관리 등을 대신 수행하는 행위를 '대리수행업무'로 정의한다.에이닷올 이용약관 제16조는 이용자가 업무 대상과 조건을 명확히 입력하도록 하고, AI가 위임 범위를 벗어나는 행동을 하려면 이용자 확인을 거치도록 ",
-      "important_sentence": "2026.12.14 ⓒ 뉴스1 오대일 기자(서울=뉴스1) 이기범 신민경 기자 = 인공지능(AI)에게 KTX 승차권 예약을 맡겼는데 날짜를 잘못 지정하거나 이용자가 승인하지 않은 예약을 진행했다면 누가 책임져야 할까.대국민 AI 서비스 '모두의AI'가 전화를 대신 걸거나 KTX 예매를 처리하는 등 이용자의 일상 업무를 수행하는 기능을 선보였지만, AI가 업무를 잘못 처리했을 때의 책임 기준은 업체마다 다르게 규정돼 있다.",
-      "summary_line": "이용자 승인·AI 오작동·외부 서비스 오류…상황별 책임 기준 달라\"책임 소재와 피해보상 기준이 명확하게 정립돼야\" 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사에서 방문객들이 부스를 둘러보고 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/020/0003770681?sid=102",
-      "title": "[단독]돈벌이 수단 된 ‘폭발물 협박’… SNS에 요령 올리고 “팝니다”",
-      "press": "동아일보",
-      "reporter": "",
-      "time_text": "A12면 TOP",
-      "published_ts": 1797535937,
-      "published_at": "2026-12-18 04:32:17",
-      "snippet": "지난해 말부터 KT와 카카오 사옥 등의 폭파 협박을 한 10대의 공범은 “5만 원을 주겠다”며 또 다른 협박범에게 범행을 의뢰했다. 경찰이 형사처벌에... 지난해 12월부터 올해 1월까지 KT와 카카오 사옥 등을 폭파하겠다고 협박한 10대 일당의 판결문에 따르면, 일당 중 1명은 또 다른 폭파 협박범에게 “스와팅...",
-      "is_important": false,
-      "body_preview": "익명 메신저 ‘디스코드’에 단체방‘누명 씌우고 추적 피하는 법’ 글“5만원 주겠다” 범행 하청 사례도14~20세 검거, 작년 20→올해 40명 “플랫폼 영향력 커… 책임 강화를” 지난해 8월 5일 서울 중구 명동 신세계백화점 본점에 폭발물을 설치했다는 협박 글이 온라인 커뮤니티에 올라와 출동한 경찰특공대가 탐지견과 함께 수색 작업에 나서고 있다. 경찰이 특공대를 투입해 수색했지만 폭발물은 발견되지 않았다. 홍진환 기자 jean@donga.com지난달 22일 신세계백화점에 폭발물을 설치했다는 팩스를 경찰에 보낸 중학생이 익명의 메신저에서 폭탄 제조법을 공유하고 협박 요령 등을 판매하려 한 정황이 드러났다. 지난해 말부터 KT와 카카오 사옥 등의 폭파 협박을 한 10대의 공범은 “5만 원을 주겠다”며 또 다른 협박범에게 범행을 의뢰했다. 경찰이 형사처벌에 손해배상 청구까지 더해 강경 대응하고 있지만, 일부 젊은 층을 중심으로 스와팅(허위 신고로 경찰 등을 출동시키는 범죄)이 돈벌이 수단으로 번지고 있는 것.● “스와팅 기법 판매” “사례비 5만 원” 17일 경찰과 익명 메신저 ‘디스코드’ 이용자들에 따르면 신세계백화점 폭파 협박 혐의로 지난달 23일 검거된 중학생과 같은 활동명을 쓰는 이용자는 디스코드에 스와팅 기법을 “판매한다”는 글을 올렸다. 그가 작성했다는 ‘스와팅 기법’에는 여러 단계를 거쳐 자신의 신원을 숨기는 방법과 함께 협박문에 표적의 이름과 연락처 등을 적으라는 내용이 담겼다. 남에게 누명을 씌우고 자신은 추적을 피하는 요령인 셈이다. 그는 시중에서 구할 수 있는 재료로 폭탄을 만드는 방법까지 공유",
-      "summary_line": "익명 메신저 ‘디스코드’에 단체방‘누명 씌우고 추적 피하는 법’ 글“5만원 주겠다” 범행 하청 사례도14~20세 검거, 작년 20→올해 40명 “플랫폼 영향력 커… 책임 강화를” 지난해 8월 5일 서울 중구 명동 신세계백화점 본점에 폭발물을 설치했다는 협박 글이 온라인 커뮤니티에 올라와 출동한 경찰특공대가 탐지견과 함께 수색 작업에 나서고 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsverse.kr/news/articleView.html?idxno=12276",
-      "title": "모두의 AI 써보니 아쉬운 '고객 경험'...결국 '나만의 AI'가 돼야 하는 ...",
-      "press": "뉴스버스",
-      "reporter": "",
-      "time_text": "11분 전",
-      "published_ts": 1797535080,
-      "published_at": "2026-12-18 04:18:00",
-      "snippet": "SKT·카카오·KT가 만든 모두의 AI 써보니... 12월 15일, 정부가 지원하는 대국민 무료 AI 서비스 '모두의 AI'가 출시됐다. SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'라는 세 개의 서비스가 하나의 공동 브랜드 아래 출범했다. 지난 15일 서울 종로구 KT플라자 광화문온맞이점에서 시연되는 모두의 AI...",
-      "is_important": true,
-      "important_sentence": "SKT·카카오·KT가 만든 모두의 AI 써보니...",
-      "summary_line": "12월 15일, 정부가 지원하는 대국민 무료 AI 서비스 '모두의 AI'가 출시됐다."
     }
   ]
 }
