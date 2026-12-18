@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:17:31",
+  "updated_at": "2026-12-18 14:25:17",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,71 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://magazine.hankyung.com/money/article/202612188845c",
+      "title": "쓰리아이, 2027년 피지컬 AI 사업화 추진...2028년 상장 목표",
+      "press": "한경머니",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797571457,
+      "published_at": "2026-12-18 14:24:17",
+      "snippet": "국내에서는 KT와 기업·공공 부문 사업을 진행 중이다. 쓰리아이의 공간 디지털화 솔루션 ‘비모(Beamo)’는 360도 카메라와 스캐너로 촬영한 데이터를 바탕으로 산업시설 내부를 3D로 재구성한다. 반도체 공장과 데이터센터, 통신시설, 조선소처럼 구조가 복잡한 시설에 적용할 수 있다. 같은 장소를...",
+      "is_important": false,
+      "summary_line": "국내에서는 KT와 기업·공공 부문 사업을 진행 중이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=759855",
+      "title": "\"없다\"던 KT 해킹자료, 위약금 면제 대상 해지기한 17일 뒤 제출",
+      "press": "프라임경제",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797571457,
+      "published_at": "2026-12-18 14:24:17",
+      "snippet": "KT(030200)가 '없다'고 밝혔던 해킹 관련 자료를 일반 고객의 위약금 면제 대상 해지기한이 끝난 지 17일 뒤에 제출한 사실이 확인됐다. 이에 소비자 보호 조치와 행정제재를 재점검해야 한다는 지적이 나온다. 18일 개인정보보호위원회(이하 개인정보위)의 공개 의결서와 KT 공시자료를 대조·분석한 결과, KT는...",
+      "is_important": false,
+      "summary_line": "KT(030200)가 '없다'고 밝혔던 해킹 관련 자료를 일반 고객의 위약금 면제 대상 해지기한이 끝난 지 17일 뒤에 제출한 사실이 확인됐다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=759855",
+      "title": "\"없다\"던 KT 해킹자료, 위약금 면제 대상 해지기한 17일 뒤 제출",
+      "press": "프라임경제",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797571457,
+      "published_at": "2026-12-18 14:24:17",
+      "snippet": "한편 개인정보위는 KT가 법 위반사항을 은폐하거나 축소할 목적으로 자료 제출을 거부하거나 거짓 자료를 제출했다고 판단했다. 이에 지난 7월29일 개인정보 보호법상 자료 제출 요구 위반을 이유로 KT에 대한 고발을 의결했다. 업계 관계자는 \"KT는 위약금 면제 대상 해지기한 뒤 자료를 제출했을 뿐 아니라...",
+      "is_important": false,
+      "summary_line": "한편 개인정보위는 KT가 법 위반사항을 은폐하거나 축소할 목적으로 자료 제출을 거부하거나 거짓 자료를 제출했다고 판단했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://mhnse.com/news/articleView.html?idxno=1741714",
+      "title": "[오피셜]'구자욱 더비' 대구 개막 시리즈 불발…KBO 일정 발표 4월16일 문...",
+      "press": "MHN스포츠",
+      "reporter": "",
+      "time_text": "7분 전",
+      "published_ts": 1797571097,
+      "published_at": "2026-12-18 14:18:17",
+      "snippet": "개막전은 대구 NC-삼성전을 비롯해 수원 두산-KT전, 광주 키움-KIA전, 잠실 한화-LG전, 문학 롯데-SSG전으로 구성됐다. 어린이날에는 잠실 LG-두산전과 고척 SSG-키움전, 대전 KT-한화전, 사직 삼성-롯데전, 창원 KIA-NC전이 펼쳐진다. 올스타전은 7월3일 개최되며 7월2일부터 7일까지 6일간의 휴식기를 가진 뒤...",
+      "is_important": false,
+      "summary_line": "개막전은 대구 NC-삼성전을 비롯해 수원 두산-KT전, 광주 키움-KIA전, 잠실 한화-LG전, 문학 롯데-SSG전으로 구성됐다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324735&inflow=N",
+      "title": "사이버보안 상시 예방체계로…핵심 인프라 해킹 징역 10→20년 추진",
+      "press": "뉴스토마토",
+      "reporter": "",
+      "time_text": "7분 전",
+      "published_ts": 1797571097,
+      "published_at": "2026-12-18 14:18:17",
+      "snippet": "다크웹과 텔레그램 등을 통한 개인정보 불법 거래를 차단하고, 본인확인에 활용되는 연계정보(CI)가 유출되면 재발급받을 수 있도록 제도를 개선합니다. 내년부터 개인정보 침해 상담과 신고, 피해구제 신청 등을 한 곳에서 처리할 수 있는 종합지원 서비스를 구축합니다. 공익신고장려기금으로 확보한...",
+      "is_important": false,
+      "summary_line": "다크웹과 텔레그램 등을 통한 개인정보 불법 거래를 차단하고, 본인확인에 활용되는 연계정보(CI)가 유출되면 재발급받을 수 있도록 제도를 개선합니다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515723",
