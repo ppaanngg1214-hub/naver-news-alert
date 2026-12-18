@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:27:58",
+  "updated_at": "2026-12-18 15:33:06",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,87 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207102",
+      "title": "성능은 후순위?…AI 에이전트 승자 가를 '3가지 변수'",
+      "press": "시사오늘",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797575405,
+      "published_at": "2026-12-18 15:30:05",
+      "snippet": "메타 '뮤즈'(10일)를 시작으로 정부의 전 국민 AI 서비스 '모두의 AI' 3종인 SK텔레콤 '에이닷올'·카카오 '톡톡박사'·KT '이음큐브'(15일), 구글 '제미나이 에이전트'(15일), 네이버 '버드'(16일)가 차례로 출시됐다. 카카오는 이르면 이달 말 자체 AI 에이전트 '하츠'(카나나 스페이스의 새 브랜드명)의 시범 서비스를...",
+      "is_important": true,
+      "important_sentence": "메타 '뮤즈'(10일)를 시작으로 정부의 전 국민 AI 서비스 '모두의 AI' 3종인 SK텔레콤 '에이닷올'·카카오 '톡톡박사'·KT '이음큐브'(15일), 구글 '제미나이 에이전트'(15일), 네이버 '버드'(16일)가 차례로 출시됐다.",
+      "summary_line": "카카오는 이르면 이달 말 자체 AI 에이전트 '하츠'(카나나 스페이스의 새 브랜드명)의 시범 서비스를..."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207102",
+      "title": "성능은 후순위?…AI 에이전트 승자 가를 '3가지 변수'",
+      "press": "시사오늘",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797575405,
+      "published_at": "2026-12-18 15:30:05",
+      "snippet": "다만 외부 서비스 연동과 수익 모델 충돌, 개인정보 보호 등 시장 안착까지 풀어야 할 과제도 적지 않다는 평가다. 스타트업부터 정부까지 참전…관건은... 메타 '뮤즈'(10일)를 시작으로 정부의 전 국민 AI 서비스 '모두의 AI' 3종인 SK텔레콤 '에이닷올'·카카오 '톡톡박사'·KT '이음큐브'(15일), 구글 '제미나이...",
+      "is_important": true,
+      "important_sentence": "메타 '뮤즈'(10일)를 시작으로 정부의 전 국민 AI 서비스 '모두의 AI' 3종인 SK텔레콤 '에이닷올'·카카오 '톡톡박사'·KT '이음큐브'(15일), 구글 '제미나이...",
+      "summary_line": "다만 외부 서비스 연동과 수익 모델 충돌, 개인정보 보호 등 시장 안착까지 풀어야 할 과제도 적지 않다는 평가다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.banronbodo.com/news/articleView.html?idxno=33581",
+      "title": "오픈AI, 성수동에 '챗GPT 팝업' 오픈... AI 비서 '닷츠'와 새해 목표 세운...",
+      "press": "반론보도닷컴",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797575285,
+      "published_at": "2026-12-18 15:28:05",
+      "snippet": "메타는 10일 개인용 AI 에이전트 '뮤즈'를 국내에 정식 출시했고, 15일에는 SK텔레콤·KT·카카오가 참여한 '모두의 AI' 서비스가 시작됐다. 네이버도 16일 개인형 AI 에이전트 '버드'를 내놨다. 이들 서비스는 기능과 운영 방식에 차이가 있지만 질문에 답하는 것을 넘어 예약이나 일정 관리 등 이용자의 일상적인...",
+      "is_important": true,
+      "important_sentence": "메타는 10일 개인용 AI 에이전트 '뮤즈'를 국내에 정식 출시했고, 15일에는 SK텔레콤·KT·카카오가 참여한 '모두의 AI' 서비스가 시작됐다.",
+      "summary_line": "네이버도 16일 개인형 AI 에이전트 '버드'를 내놨다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=157575",
+      "title": "KT, 국가유공자 대상 보이스피싱 예방·AI 실습 교육",
+      "press": "직썰",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797575285,
+      "published_at": "2026-12-18 15:28:05",
+      "snippet": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있는 모습. [KT] KT가 대구 달성군 국가유공자 어르신들을 대상으로 보이스피싱 예방과 인공지능(AI) 서비스 활용 실습 교육을 진행했다. 실제 금융사기 사례로 예방법을 익히고 신규 국민 AI 앱 '이음큐브'로...",
+      "is_important": true,
+      "summary_line": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있는 모습."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032934",
+      "title": "KTis, 외국인 맞춤 서비스 시범 운영…AI 통역부터 환전까지",
+      "press": "매일일보",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797575285,
+      "published_at": "2026-12-18 15:28:05",
+      "snippet": "KTis는 자사가 운영하는 KT플라자 70개소 중 신촌·안산·용산·혜화·수원 등 5개 매장에서 외국인 고객 편의 서비스를 시범 운영한다고 18일 밝혔다. 회사는 각 매장에는 외국인 전용 상담석을 마련하고 AI 기반 통역 솔루션을 적용했다. 이를 통해 고객과 직원은 각자의 언어로 실시간 소통할 수 있다는...",
+      "is_important": false,
+      "summary_line": "KTis는 자사가 운영하는 KT플라자 70개소 중 신촌·안산·용산·혜화·수원 등 5개 매장에서 외국인 고객 편의 서비스를 시범 운영한다고 18일 밝혔다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.ajunews.com/view/20261218151236198",
+      "title": "점검·TF 쏟아낸 당국 vs \"실전 방어선 안 보여\"…증권가 보안 해법 엇갈...",
+      "press": "아주경제",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797575285,
+      "published_at": "2026-12-18 15:28:05",
+      "snippet": "공동 해킹 관제 고도화와 중소형사 대상 인공지능(AI) 방어서비스, 다크웹 모니터링·의심거래 판단지수 등 2차 피해 차단 장치도 함께 묶였다. 금감원도 긴급점검반과 보안 전담 조직과 인력 확충을 언급하면서 자율보안과 경영진 책임을 묻고 있고 망분리 규제 전면해제 TF는 2027년 1분기 방안 마련을 목표로...",
+      "is_important": false,
+      "summary_line": "공동 해킹 관제 고도화와 중소형사 대상 인공지능(AI) 방어서비스, 다크웹 모니터링·의심거래 판단지수 등 2차 피해 차단 장치도 함께 묶였다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/020/0003770834?sid=101",
