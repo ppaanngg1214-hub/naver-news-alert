@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 05:35:36",
+  "updated_at": "2026-12-19 05:57:54",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378473",
+      "title": "'해결사 이정현, 팀 구했다' 소노, 삼성에 79-71 승리...연패 탈출하며 ...",
+      "press": "스포츠타임스",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797627174,
+      "published_at": "2026-12-19 05:52:54",
+      "snippet": "소노는 9승 11패로 수원 kt와 함께 공동 8위가 됐다. 5연패를 당한 2위 삼성은 13승 8패가 돼 1위 안양 정관장(15승 7패)과의 승차가 1.5경기로 벌어졌다. 삼성은 1쿼터에 저스틴 구탕(21점)과 케림 칸터(12점)가 6점씩을 넣으며 공격을 이끌었다. 소노는 이정현이 3점슛 2개를 포함해 야투 3개를 던져 모두 넣는...",
+      "is_important": false,
+      "summary_line": "소노는 9승 11패로 수원 kt와 함께 공동 8위가 됐다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.jemin.com/news/articleView.html?idxno=853080",
@@ -4103,19 +4116,6 @@
       "snippet": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 인공지능(AI) 서비스 활용 교육을 진행했다고 18일 밝혔다. KT에 따르면 이번 교육은 고령층의 금융사기 피해를 예방하고 디지털 서비스 활용 능력을 높이기 위해 마련됐다. KT...",
       "is_important": false,
       "summary_line": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 인공지능(AI) 서비스 활용 교육을 진행했다고 18일 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://kpenews.com/View.aspx?No=4364790",
-      "title": "원스토어 지휘봉 직접 잡은 장현국..원, 100% 자회사 편입 완료",
-      "press": "한국정경신문",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797558392,
-      "published_at": "2026-12-18 10:46:32",
-      "snippet": "국내 이용자는 SKT와 KT, LG유플러스 통신사 결제를 쓴다. 해외 이용자는 스테이블코인 USDC·USDT로 낼 수 있다. 글로벌 숏드라마 서비스 ‘원드라마’도 운영 중이다. 블록체인 쪽에선 ‘원체인’의 검증인으로 참여하고 있다. 원체인은 원스토어와 서틱, 카이아 랩스, 마브렉스, DSRV 등이 블록 생성과 거래...",
-      "is_important": false,
-      "summary_line": "국내 이용자는 SKT와 KT, LG유플러스 통신사 결제를 쓴다."
     }
   ]
 }
