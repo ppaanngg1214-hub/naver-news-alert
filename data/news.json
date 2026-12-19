@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:57:30",
+  "updated_at": "2026-12-20 08:07:26",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://m.sports.naver.com/basketball/article/065/0000306515",
+      "title": "집중 견제에 3점슛까지, 고찬유 향한 전희철 감독의 진심…“부딪히고...",
+      "press": "점프볼",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797721466,
+      "published_at": "2026-12-20 08:04:26",
+      "snippet": "경기 전 SK 전희철 감독은 신인 고찬유를 이야기하던 도중 직전 경기였던 15일 수원 KT전을 돌아봤다. 프로 데뷔 후 꾸준히 출전 기회를 받고 있는 고찬유는 KT전에서 상대의 집중 견제에 고전했다. KT는 볼을 잡은 고찬유에게 적극적으로 하드 헤지(상대 빅맨이 앞으로 나와 볼 핸들러를 압박하는 수비)를...",
+      "is_important": false,
+      "summary_line": "경기 전 SK 전희철 감독은 신인 고찬유를 이야기하던 도중 직전 경기였던 15일 수원 KT전을 돌아봤다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850111.html",
+      "title": "“AI 해킹은 AI로 막는다” … 해킹 범죄 최대 20년 징역 등 정부대응 강...",
+      "press": "뉴데일리",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797721346,
+      "published_at": "2026-12-20 08:02:26",
+      "snippet": "다크웹이나 텔레그램 등을 통해 불법 유통되는 개인정보를 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다. 해킹 범죄의 법정형은 현행 5년에서 10년, 주요정보통신기반시설 대상 해킹은 10년에서 20년으로 높인다. 연계정보(CI) 재발급이 가능하도록 제도를 개선하고...",
+      "is_important": false,
+      "summary_line": "다크웹이나 텔레그램 등을 통해 불법 유통되는 개인정보를 탐지·차단하고, 개인정보를 불법으로 구매·판매·유포하는 행위에 대한 처벌을 강화한다."
+    },
     {
       "keyword": "KT",
       "url": "https://basketkorea.com/news/newsview.php?ncode=1065596259549919",
@@ -4097,33 +4123,6 @@
       "snippet": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다. MG신용정보는 중앙회 자회사 MG데이터시스템이 구축한 전산 시스템을 바탕으로, 계열사와 전국 1239개 새마을금고에 보안성을 높인 전자문서 보관·증명 서비스를 제공할...",
       "is_important": false,
       "summary_line": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087613",
-      "title": "[기자수첩]'모두의 AI' 2500억 들여 ARS 만들었나",
-      "press": "뉴스클레임",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797564268,
-      "published_at": "2026-12-18 12:24:28",
-      "snippet": "SK텔레콤 에이닷올, KT 이음큐브, 카카오 톡톡박사 세 서비스를 국민 누구나 공짜로 쓰게 했고, AI 엔진은 국산 모델을 절반 넘게 쓰도록 못 박았다. 정부는 내년 이 사업에 2500억 원을 새로 넣는다. 올해 사업자들에게 엔비디아 B200 GPU 512장을 대 줬고, 내년에는 2000장가량을 빌려 하루 1000만 명을 받겠다고...",
-      "is_important": true,
-      "important_sentence": "SK텔레콤 에이닷올, KT 이음큐브, 카카오 톡톡박사 세 서비스를 국민 누구나 공짜로 쓰게 했고, AI 엔진은 국산 모델을 절반 넘게 쓰도록 못 박았다.",
-      "summary_line": "정부는 내년 이 사업에 2500억 원을 새로 넣는다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160307",
-      "title": "KT, 고령층 보이스피싱 예방 나선다… AI 활용 교육까지 지원",
-      "press": "Korea IT Times",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797564148,
-      "published_at": "2026-12-18 12:22:28",
-      "snippet": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있다/ KT 제공 보이스피싱 수법이 갈수록 다양해지고 인공지능(AI) 기반 디지털 서비스가 일상에 빠르게 확산되면서 디지털 취약계층을 위한 교육의 중요성이 커지고 있다. 이에 KT가 고령층의 금융사기 피해를...",
-      "is_important": false,
-      "summary_line": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있다/ KT 제공 보이스피싱 수법이 갈수록 다양해지고 인공지능(AI) 기반 디지털 서비스가 일상에 빠르게 확산되면서 디지털 취약계층을 위한 교육의 중요성이 커지고 있다."
     }
   ]
 }
