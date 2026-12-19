@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 21:47:32",
+  "updated_at": "2026-12-19 22:27:19",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,20 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://platum.kr/archives/301678",
+      "title": "'모두의 AI' 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다",
+      "press": "플래텀",
+      "reporter": "",
+      "time_text": "27분 전",
+      "published_ts": 1797685218,
+      "published_at": "2026-12-19 22:00:18",
+      "snippet": "모두의 AI는 SK텔레콤·KT·카카오가 각각 이끄는 3개 컨소시엄이 국내 AI 모델로 만든 서비스를 하나의 공동 브랜드로 묶은 것이다. SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'가 각각 전화·문자, 카카오톡, TV와 포털 같은 접점으로 서비스한다. 정부는 앱을 따로 깔지 않아도 이미 쓰던...",
+      "is_important": true,
+      "important_sentence": "모두의 AI는 SK텔레콤·KT·카카오가 각각 이끄는 3개 컨소시엄이 국내 AI 모델로 만든 서비스를 하나의 공동 브랜드로 묶은 것이다.",
+      "summary_line": "SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'가 각각 전화·문자, 카카오톡, TV와 포털 같은 접점으로 서비스한다."
+    },
     {
       "keyword": "KT",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900916&plink=ORI&cooper=NAVER",
@@ -4113,19 +4127,6 @@
       "snippet": "국내 SKT, KT, LGU+ 통신사 결제와 해외 이용자 대상 스테이블코인(USDC·USDT) 결제를 지원하는 '원페이(ONEpay)', 글로벌 숏드라마 서비스 '원드라마(ONEdrama)' 등도 운영하고 있다. 또한 원스토어는 '원체인(ONEchain)' 밸리데이터로 참여하고 있다. '원체인'은 원스토어를 비롯해 서틱, 카이아 랩스, 마브렉스...",
       "is_important": false,
       "summary_line": "국내 SKT, KT, LGU+ 통신사 결제와 해외 이용자 대상 스테이블코인(USDC·USDT) 결제를 지원하는 '원페이(ONEpay)', 글로벌 숏드라마 서비스 '원드라마(ONEdrama)' 등도 운영하고 있다."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124463",
-      "title": "사이버보험에 보안 기술 접목…위험 관리체계 고도화",
-      "press": "포쓰저널",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797561266,
-      "published_at": "2026-12-18 11:34:26",
-      "snippet": "2025년 9월 업무협약을 체결한 양사는 사이버보험 사업 개발 및 운영에 필요한 전문지식을 교류하고 다크웹에서 발생하는 정보 유출 현황 등 사이버 위협 관련 정보를 공유하기로 했다. 에스투더블유의 다크웹 모니터링 기술을 활용해 정보 유출 진단과 평판 위험 관리 서비스를 결합한 기업용 사이버보험을...",
-      "is_important": false,
-      "summary_line": "2025년 9월 업무협약을 체결한 양사는 사이버보험 사업 개발 및 운영에 필요한 전문지식을 교류하고 다크웹에서 발생하는 정보 유출 현황 등 사이버 위협 관련 정보를 공유하기로 했다."
     }
   ]
 }
