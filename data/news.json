@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 11:00:08",
+  "updated_at": "2026-12-19 11:02:53",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437139",
+      "title": "[박준영의 靑春노트] '22점' AI도 키우자는 李…청년은 누가 키우나",
+      "press": "데일리한국",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797645653,
+      "published_at": "2026-12-19 11:00:53",
+      "snippet": "2026.12.14 사진=연합뉴스 ◆ 22점짜리 AI에 필요한 것 이번 주 출시된 모두아이는 정부가 지원하고 SK텔레콤, KT, 카카오가 각각 주도하는 세 개 컨소시엄이 서비스를 제공하는 사업입니다. 국산 AI 모델을 기반으로 전화와 문자, 메신저, TV 등 익숙한 수단을 통해 국민이 일상의 여러 업무를 처리할 수 있도록...",
+      "is_important": false,
+      "summary_line": "국산 AI 모델을 기반으로 전화와 문자, 메신저, TV 등 익숙한 수단을 통해 국민이 일상의 여러 업무를 처리할 수 있도록..."
+    },
     {
       "keyword": "KT",
       "url": "https://basketkorea.com/news/newsview.php?ncode=1065616113535397",
@@ -4111,19 +4124,6 @@
       "snippet": "정부 주도의 독자 AI 파운데이션 모델 개발 사업에서는 지난해 KT 컨소시엄에 참여했으나 정예팀에 선정되지 못했다. 과학기술정보통신부가 지난해 8월 4일 선정한 곳은 LG AI연구원과 SK텔레콤, 업스테이지, 네이버클라우드, NC AI 등 5곳이다. 이후 솔트룩스는 지난 15일 KT 컨소시엄이 출시한 대국민 AI...",
       "is_important": false,
       "summary_line": "정부 주도의 독자 AI 파운데이션 모델 개발 사업에서는 지난해 KT 컨소시엄에 참여했으나 정예팀에 선정되지 못했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89518",
-      "title": "[지역읽기] 부산 영도구, '영도노믹스' 첫 단추 끼웠다···새해 결실에...",
-      "press": "포인트경제",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797559902,
-      "published_at": "2026-12-18 11:11:42",
-      "snippet": "김 구청장은 범구민추진위원회를 꾸리고 옛 부산남고와 KT동삼빌딩을 입지로 내세웠다. 동삼혁신도시의 해양기관과 한국해양대학교를 하나의 해양 행정·연구 벨트로 엮으면 영도는 해양수도 부산의 두뇌 역할을 맡을 수 있다. 산하기관 이전이 정부의 공공기관 2차 이전 논의와 맞물린 만큼 꾸준한 유치...",
-      "is_important": false,
-      "summary_line": "김 구청장은 범구민추진위원회를 꾸리고 옛 부산남고와 KT동삼빌딩을 입지로 내세웠다."
     }
   ]
 }
