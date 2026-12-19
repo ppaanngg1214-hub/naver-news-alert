@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 08:22:31",
+  "updated_at": "2026-12-20 08:27:31",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=332265",
+      "title": "KT, 국가유공자 어르신에 보이스피싱 예방 및 '모두의 AI' 활용 교육",
+      "press": "더퍼블릭",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797722671,
+      "published_at": "2026-12-20 08:24:31",
+      "snippet": "KT는 지난 17일 KT IT서포터즈가 대한민국상이군경회 달성군지회를 방문해 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 AI 서비스 활용 실습 교육을 진행했다고 밝혔다. KT IT서포터즈는 2007년 출범한 KT의 대표 사회공헌 사업으로, 디지털 정보 격차 해소를 목표로 한다. 현재 퇴직 임직원·대학생...",
+      "is_important": true,
+      "summary_line": "KT는 지난 17일 KT IT서포터즈가 대한민국상이군경회 달성군지회를 방문해 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 AI 서비스 활용 실습 교육을 진행했다고 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://m.sports.naver.com/basketball/article/065/0000306515",
@@ -4110,19 +4123,6 @@
       "snippet": "▲KT, 국가유공자 어르신 대상 보이스피싱 예방 및 AI 활용 실습 교육KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 인공지능(AI) 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다. 이번 교육은 어르신들이 금융사기에 대비하고 디지털...",
       "is_important": false,
       "summary_line": "▲KT, 국가유공자 어르신 대상 보이스피싱 예방 및 AI 활용 실습 교육KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 인공지능(AI) 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108954",
-      "title": "MG신용정보, 과기부 공인전자문서센터 지정...새마을금고 전자문서 보관",
-      "press": "우먼타임스",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797564876,
-      "published_at": "2026-12-18 12:34:36",
-      "snippet": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다. MG신용정보는 중앙회 자회사 MG데이터시스템이 구축한 전산 시스템을 바탕으로, 계열사와 전국 1239개 새마을금고에 보안성을 높인 전자문서 보관·증명 서비스를 제공할...",
-      "is_important": false,
-      "summary_line": "현재 국내 공인전자문서센터는 MG신용정보를 포함해 한국무역정보통신(KTNET), LG CNS, 하나금융티아이, KT, KB신용정보 6곳뿐이다."
     }
   ]
 }
