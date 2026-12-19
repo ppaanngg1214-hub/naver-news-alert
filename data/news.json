@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:08:43",
+  "updated_at": "2026-12-19 09:13:04",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853141",
+      "title": "FA 총액 879억 원…사상 첫 '1,000억 시대' 눈앞",
+      "press": "제민일보",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797639004,
+      "published_at": "2026-12-19 09:10:04",
+      "snippet": "한화는 27억 원, KT는 18억 원을 썼다. 반대로 아직 한 푼도 쓰지 못한 구단도 있다. LG는 홍창기가 KIA로 떠났고, 포수 박동원도 계약을 마치지 못한... 지난겨울 큰손이었던 KT는 내부 FA가 6명으로 가장 많으면서도 김상수(2+1년 18억 원) 한 명만 잡았다. 외야수 김민혁·배정대(A등급)와 오윤석...",
+      "is_important": false,
+      "summary_line": "한화는 27억 원, KT는 18억 원을 썼다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/011/0004694536?sid=105",
@@ -4106,19 +4119,6 @@
       "snippet": "원주 DB전(14.5점)에 이어 KT전과 함께 두 번째로 낮은 득점이다. 특히 경기당 8.5개의 3점슛을 시도했으나 성공률은 23.5%에 불과했다. 9개 상대 팀 가운데 가장 낮은 수치다. 복귀전에서 건재함을 알린 이정현이 유독 고전했던 삼성과 다시 만난다. 앞선 두 경기에서의 부진을 털어내고 소노의 연패...",
       "is_important": false,
       "summary_line": "원주 DB전(14.5점)에 이어 KT전과 함께 두 번째로 낮은 득점이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515663",
-      "title": "\"가짜 붐 아니었다\"...CJ ENM 콘텐츠 날개 단 메타버스주 기세등등",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797559359,
-      "published_at": "2026-12-18 11:02:39",
-      "snippet": "통신·네트워크와 소프트웨어 분야에서는 KT와 LG유플러스가 주목된다. 메타버스 서비스의 안정적인 운영에 필요한 통신 인프라와 플랫폼 사업을 추진하고 있기 때문이다. 웨이버스와 위세아이텍은 공간정보 및 데이터 활용 기술을, 핑거와 버넥트는 금융 플랫폼과 산업용 확장현실 솔루션을 각각 사업...",
-      "is_important": false,
-      "summary_line": "통신·네트워크와 소프트웨어 분야에서는 KT와 LG유플러스가 주목된다."
     }
   ]
 }
