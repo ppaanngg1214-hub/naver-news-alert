@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 06:37:38",
+  "updated_at": "2026-12-20 06:52:31",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.sportsseoul.com/news/read/1657655?ref=naver",
+      "title": "‘구자욱 쇼크’ 삼성, 왕조 재건에 빨간불? ‘美도 주목’ 후라도·디...",
+      "press": "스포츠서울",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797716911,
+      "published_at": "2026-12-20 06:48:31",
+      "snippet": "KIA와 플레이오프(PO)에서 2승을 거두며 최우수선수(MVP)를 거머쥐었고, KT와 KS 3차전에서도 승리투수가 됐다. MLBTR은 “KBO리그 통산 721.1이닝 동안 평균자책점 3.01, 삼진율 18.7%를 기록했다. 볼넷 허용률은 불과 4.7%”라며 “2023년 한국 입성 이후 리그에서 가장 많은 이닝을 책임진 투수”라고 강조했다....",
+      "is_important": false,
+      "summary_line": "KIA와 플레이오프(PO)에서 2승을 거두며 최우수선수(MVP)를 거머쥐었고, KT와 KS 3차전에서도 승리투수가 됐다."
+    },
     {
       "keyword": "다크웹",
       "url": "https://n.news.naver.com/mnews/article/421/0009354592?sid=101",
@@ -4112,20 +4125,6 @@
       "snippet": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다. 공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI 기반...",
       "is_important": false,
       "summary_line": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454817",
-      "title": "[김재섭의 뒤집어보기] 에이닷올 '최태원 회장 사생활 답변 거부' 논란...",
-      "press": "비즈니스포스트",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797562346,
-      "published_at": "2026-12-18 11:52:26",
-      "snippet": "SK텔레콤·KT·카카오 등 '모두의 AI' 사업자 3곳이 일제히 서비스에 나선 지난 15일 오전, 이런 내용의 '받글(받은 글이라는 뜻)'을 받았다. 받글이란... KT '이음큐브'와 카카오 '톡톡박사'는 같은 질문에 모두 아무런 제한 없이 답했다. SK텔레콤은 조선일보의 취재에 \"일부 커뮤니티에서 언급한 답변 제한은 특정...",
-      "is_important": true,
-      "important_sentence": "SK텔레콤·KT·카카오 등 '모두의 AI' 사업자 3곳이 일제히 서비스에 나선 지난 15일 오전, 이런 내용의 '받글(받은 글이라는 뜻)'을 받았다.",
-      "summary_line": "KT '이음큐브'와 카카오 '톡톡박사'는 같은 질문에 모두 아무런 제한 없이 답했다."
     }
   ]
 }
