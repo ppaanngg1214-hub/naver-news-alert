@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 12:32:29",
+  "updated_at": "2026-12-20 13:00:43",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550385?sid=101",
+      "title": "한국 통신 속도, 일본 4배·미국 2배…품질 안정성은 10위",
+      "press": "SBS Biz",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797739058,
+      "published_at": "2026-12-20 12:57:38",
+      "snippet": "앞서 지난 9월 오픈시그널이 발표한 글로벌 5G 평가에서도 SK텔레콤과 KT, LG유플러스가 소규모 시장 다운로드 속도 부문에서 1~3위를 석권한 바 있습니다. 정부의 올해 국내 통신 서비스 품질 평가 결과는 이달 말 발표될 예정입니다.",
+      "is_important": false,
+      "summary_line": "앞서 지난 9월 오픈시그널이 발표한 글로벌 5G 평가에서도 SK텔레콤과 KT, LG유플러스가 소규모 시장 다운로드 속도 부문에서 1~3위를 석권한 바 있습니다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896325",
@@ -4115,19 +4128,6 @@
       "snippet": "기존에는 KT와 비즈플레이가 각각 카드형과 모바일형을 운영했다. 조폐공사가 지난해 디지털 온누리상품권 사업에서 거둔 매출은 491억원에 달한다. 모바일 신분증도 지난해 7월 민간 개방을 통해 네이버와 토스, 카카오뱅크 등으로 이용 범위를 넓혔다. 조폐공사에 따르면 디지털 온누리상품권과 지역화폐...",
       "is_important": false,
       "summary_line": "기존에는 KT와 비즈플레이가 각각 카드형과 모바일형을 운영했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547592",
-      "title": "방미통위, 올해 방송대상 수상작 무료 공개",
-      "press": "OBS",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797568258,
-      "published_at": "2026-12-18 13:30:58",
-      "snippet": "방송미디어통신위원회는 올해 방송대상 수상작을 주요 유료방송 플랫폼 등(KT, SK브로드밴드, LG유플러스, KT스카이라이프, 스튜디오초이스)이 운영하는 '2026 방송대상 특별관'에서 오늘(18일) 부터 27일까지 무료로 시청할 수 있다고 밝혔습니다. 이번에 무료로 공개되는 방송대상 특별관 상영작은 JTBC...",
-      "is_important": false,
-      "summary_line": "방송미디어통신위원회는 올해 방송대상 수상작을 주요 유료방송 플랫폼 등(KT, SK브로드밴드, LG유플러스, KT스카이라이프, 스튜디오초이스)이 운영하는 '2026 방송대상 특별관'에서 오늘(18일) 부터 27일까지 무료로 시청할 수 있다고 밝혔습니다."
     }
   ]
 }
