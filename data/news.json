@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:41:16",
+  "updated_at": "2026-12-21 08:42:32",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97527",
+      "title": "[Special] 2026 기업형사 분야 리그테이블",
+      "press": "리걸타임즈",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797810032,
+      "published_at": "2026-12-21 08:40:32",
+      "snippet": "화우는 대표이사 내정자이던 2019년 말 KT 퇴직 예정 임원이 KT빌딩 FM 용역 수급사업자인 KSmate의 차기 대표이사로 취임하기를 희망한다는 보고를 받고 이를 승인함으로써, 수급사업자인 KSmate의 경영에 간섭하였다는 하도급거래 공정화에 관한 법률 위반죄로 기소된 구현모 전 KT 대표이사도 변호하여 지난 8월...",
+      "is_important": false,
+      "summary_line": "화우는 대표이사 내정자이던 2019년 말 KT 퇴직 예정 임원이 KT빌딩 FM 용역 수급사업자인 KSmate의 차기 대표이사로 취임하기를 희망한다는 보고를 받고 이를 승인함으로써, 수급사업자인 KSmate의 경영에 간섭하였다는 하도급거래 공정화에 관한 법률 위반죄로 기소된 구현모 전 KT 대표이사도 변호하여 지난 8월..."
+    },
     {
       "keyword": "kt개인정보",
       "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97527",
@@ -4106,19 +4119,6 @@
       "snippet": "제이슨뮤직랩은 KT AI P.A.N 공모전 최우수상과 중소벤처기업부 산업혁신상을 수상했으며, 정부 GPU 지원사업과 중기부 글로벌 디딤돌 R&D 과제, 스파크랩스 배치 프로그램에 선정됐다. 이번 투자 유치 자금은 자체 AI 엔진의 성능 개선과 국내외 마케팅에 활용한다. 국내에서는 매장음악 구독과 방송·커머스...",
       "is_important": false,
       "summary_line": "제이슨뮤직랩은 KT AI P.A.N 공모전 최우수상과 중소벤처기업부 산업혁신상을 수상했으며, 정부 GPU 지원사업과 중기부 글로벌 디딤돌 R&D 과제, 스파크랩스 배치 프로그램에 선정됐다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.techholic.co.kr/news/articleView.html?idxno=224137",
-      "title": "KT, 국가유공자 어르신에 보이스피싱 예방 교육",
-      "press": "테크홀릭",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797577766,
-      "published_at": "2026-12-18 16:09:26",
-      "snippet": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 전화금융사기(보이스피싱) 피해를 막기 위한... KT IT서포터즈 강사들이 실제 피해 사례를 토대로 대표적인 보이스피싱 수법을 알기 쉽게 소개했다. 교육에 참여한 어르신들은 사례별 주의사항과...",
-      "is_important": false,
-      "summary_line": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 전화금융사기(보이스피싱) 피해를 막기 위한..."
     }
   ]
 }
