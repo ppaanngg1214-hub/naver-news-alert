@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 16:17:30",
+  "updated_at": "2026-12-20 16:22:29",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://news.mtn.co.kr/article/2026122016154212491",
+      "title": "커머스·AI 키우는 네이버…주가는 여전히 '찬바람'",
+      "press": "머니투데이방송",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797751109,
+      "published_at": "2026-12-20 16:18:29",
+      "snippet": "이준호 하나증권 연구원은 \"SK텔레콤과 카카오, KT 등이 관련 서비스를 선보이는 등 B2C AI 에이전트 시장의 대중화가 본격화되고 있다\"며 \"에이전트는 사용자와의 접점에서 트래픽을 흡수하는 '플랫폼 위의 플랫폼'인 만큼 초기 시장 점유율 확보가 중요하다\"고 분석했다. 하지만 사업 확장에도 주가...",
+      "is_important": false,
+      "summary_line": "이준호 하나증권 연구원은 \"SK텔레콤과 카카오, KT 등이 관련 서비스를 선보이는 등 B2C AI 에이전트 시장의 대중화가 본격화되고 있다\"며 \"에이전트는 사용자와의 접점에서 트래픽을 흡수하는 '플랫폼 위의 플랫폼'인 만큼 초기 시장 점유율 확보가 중요하다\"고 분석했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339806",
@@ -4108,19 +4121,6 @@
     },
     {
       "keyword": "KT",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
-      "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, \"보안 ...",
-      "press": "보안뉴스",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797570243,
-      "published_at": "2026-12-18 14:04:03",
-      "snippet": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다. 이용자 부주의나 악성 앱 설치 없이도 통신망과 인증 체계의 허점으로 피해가 발생할 수 있다는 사실이 확인됐다. 정책도 보호 범위를 넓히고 있다. 개인정보보호위원회는 지난 6월...",
-      "is_important": false,
-      "summary_line": "지난해 SK텔레콤 유심정보 유출과 KT 불법 초소형 기지국을 이용한 무단 소액결제 사고는 이러한 환경의 위험을 드러냈다."
-    },
-    {
-      "keyword": "kt개인정보",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
       "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, \"보안 ...",
       "press": "보안뉴스",
