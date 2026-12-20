@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 07:21:50",
+  "updated_at": "2026-12-21 07:32:26",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,58 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723165",
+      "title": "[2026결산②/통신] 5G '단독모드' 시대...수익모델 고도화 숙제로",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797805826,
+      "published_at": "2026-12-21 07:30:26",
+      "snippet": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다. 2019년 우리나라가 세계 최초로 5G를 상용화한... KT도 기업 전용 보안 서비스 등 기업간거래(B2B) 영역에서 SA 활용도를 높이고 있다. 정부도 기존 망 중립성 원칙을 유지하면서 별도의 품질 보장이...",
+      "is_important": false,
+      "summary_line": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121769",
+      "title": "[2026 통신사 성적표/①]SKT, 해킹 수습 넘어 AI 성과 입증해야…정재헌...",
+      "press": "비즈니스플러스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797805826,
+      "published_at": "2026-12-21 07:30:26",
+      "snippet": "오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할 서비스 안정성은 지속적으로 검증해야 할 부분이다. 결국 AI 사업의 평가는 투자 규모나 서비스 출시 숫자가 아니라 실제 매출과 이익으로 결정된다....",
+      "is_important": false,
+      "summary_line": "오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할 서비스 안정성은 지속적으로 검증해야 할 부분이다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121769",
+      "title": "[2026 통신사 성적표/①]SKT, 해킹 수습 넘어 AI 성과 입증해야…정재헌...",
+      "press": "비즈니스플러스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797805826,
+      "published_at": "2026-12-21 07:30:26",
+      "snippet": "[편집자주] SK텔레콤(SKT)이 대규모 해킹 사고 이후 통신 본업의 실적 회복에 성공했지만, 개인정보 유출로 훼손된 고객 신뢰를 완전히 회복하지 못한... 오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할...",
+      "is_important": false,
+      "summary_line": "[편집자주] SK텔레콤(SKT)이 대규모 해킹 사고 이후 통신 본업의 실적 회복에 성공했지만, 개인정보 유출로 훼손된 고객 신뢰를 완전히 회복하지 못한..."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723165",
+      "title": "[2026결산②/통신] 5G '단독모드' 시대...수익모델 고도화 숙제로",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797805826,
+      "published_at": "2026-12-21 07:30:26",
+      "snippet": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다. 2019년 우리나라가 세계 최초로 5G를 상용화한... 과기정통분,ㄴ 개인정보 유출과 신분증 위·변조 등을 통한 명의도용 및 대포폰 개통을 막기 위해 본인확인 절차를 강화했다. 생체정보 활용에 대한...",
+      "is_important": false,
+      "summary_line": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.wikitree.co.kr/articles/1184893",
@@ -4073,58 +4125,6 @@
       "snippet": "케이뱅크가 최대주주인 BC카드와 모회사 KT의 상품 영업을 위해 고객의 사생활 정보는 물론 민감한 은행 거래내역까지 통째로 넘길 수 있는 구조를... 18일 <뉴스퀘스트>가 케이뱅크·카카오뱅크·토스뱅크 등 인터넷은행 3사의 개인정보 제3자 제공 현황을 비교 분석한 결과, 케이뱅크는 KT와 BC카드에 고객...",
       "is_important": false,
       "summary_line": "케이뱅크가 최대주주인 BC카드와 모회사 KT의 상품 영업을 위해 고객의 사생활 정보는 물론 민감한 은행 거래내역까지 통째로 넘길 수 있는 구조를..."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307433",
-      "title": "[단독] 케이뱅크, 계열사 영업에 결혼여부·거래내역까지...인뱅 3사 중...",
-      "press": "뉴스퀘스트",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797576526,
-      "published_at": "2026-12-18 15:48:46",
-      "snippet": "케이뱅크의 개인정보 제3자 제공 현황 개정 이력을 보면, KT와 BC카드의 상품 안내 및 이용 권유 항목은 2021년 8월 25일 개정분에 처음 등장했다. 당시 제공 항목은 21개였다. 성명과 생년월일, 주소, 전화번호 등 기본적인 인적 사항 외에 직장명과 부서명, 직위, 급여일자가 포함됐다. 거주형태와 결혼 여부...",
-      "is_important": false,
-      "summary_line": "케이뱅크의 개인정보 제3자 제공 현황 개정 이력을 보면, KT와 BC카드의 상품 안내 및 이용 권유 항목은 2021년 8월 25일 개정분에 처음 등장했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.mediapen.com/news/view/1145785",
-      "title": "설비투자 부담 낮춘다… 삼성전자, 글로벌 통신장비 시장 공략",
-      "press": "미디어펜",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1797576167,
-      "published_at": "2026-12-18 15:42:47",
-      "snippet": "삼성전자는 최근 SK텔레콤(SKT) 및 KT와 각각 석유화학시설과 조선소에 AI 기반 통신망을 구축하고 자율주행 순찰로봇과 용접로봇을 활용한 현장 실증을 마쳤다고 발표했다. 로봇 제어와 실시간 영상 전송 등 산업 현장에서 요구하는 통신 성능을 검증하기 위한 사업이다. 한편 향후 6G 전환 과정에서 통신사들이...",
-      "is_important": false,
-      "summary_line": "삼성전자는 최근 SK텔레콤(SKT) 및 KT와 각각 석유화학시설과 조선소에 AI 기반 통신망을 구축하고 자율주행 순찰로봇과 용접로봇을 활용한 현장 실증을 마쳤다고 발표했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03339046645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "title": "세븐틴 정한·아일릿도 동참…활기 띠는 韓日 음악 협업",
-      "press": "이데일리",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797576036,
-      "published_at": "2026-12-18 15:40:36",
-      "snippet": "KT지니뮤직에 따르면 올해 상반기(1월 1일~6월 17일) J팝 스트리밍 횟수는 전년 동기 대비 29.5%, 2024년 동기 대비 57.5% 증가했다. K팝 가수들이 일본 시장 공략 차원을 넘어 국내 음악 팬들의 호응까지 기대하며 일본 아티스트들과 협업에 나설 만한 여건이 조성되고 있는 것이다. 심 평론가는 “일본 가수들 역시...",
-      "is_important": false,
-      "summary_line": "KT지니뮤직에 따르면 올해 상반기(1월 1일~6월 17일) J팝 스트리밍 횟수는 전년 동기 대비 29.5%, 2024년 동기 대비 57.5% 증가했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896006",
-      "title": "KT, 고령층 디지털 격차 해소…보이스피싱 예방·AI 교육 확대",
-      "press": "한스경제",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797576036,
-      "published_at": "2026-12-18 15:40:36",
-      "snippet": "KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방 및 AI 서비스 활용 교육을 진행했다. KT 제공 | 서울=한스경제 김진영 기자 | KT가 고령층을 대상으로 금융사기 예방과 인공지능(AI) 활용 교육을 확대한다. 전국 단위의 디지털 교육 인프라를...",
-      "is_important": false,
-      "summary_line": "KT가 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방 및 AI 서비스 활용 교육을 진행했다."
     }
   ]
 }
