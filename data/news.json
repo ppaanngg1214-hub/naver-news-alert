@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:22:33",
+  "updated_at": "2026-12-21 08:41:16",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,71 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "kt개인정보",
+      "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97527",
+      "title": "[Special] 2026 기업형사 분야 리그테이블",
+      "press": "리걸타임즈",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797810016,
+      "published_at": "2026-12-21 08:40:16",
+      "snippet": "최근 빈발하는 개인정보유출 및 해킹 사고에 대해선 Privacy & CIR(Cyber Incident Response) 팀의 선제적인 대응이 돋보이고, 2008년부터 가동 중인 포렌식 전문팀... 화우는 대표이사 내정자이던 2019년 말 KT 퇴직 예정 임원이 KT빌딩 FM 용역 수급사업자인 KSmate의 차기 대표이사로 취임하기를 희망한다는 보고를 받고 이를...",
+      "is_important": false,
+      "summary_line": "최근 빈발하는 개인정보유출 및 해킹 사고에 대해선 Privacy & CIR(Cyber Incident Response) 팀의 선제적인 대응이 돋보이고, 2008년부터 가동 중인 포렌식 전문팀..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://mhnse.com/news/articleView.html?idxno=1743576",
+      "title": "오연아, T.C.I 팀 방문해 차연호와 재회…교통사고 의심 실마리 ('크래시...",
+      "press": "MHN스포츠",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797809956,
+      "published_at": "2026-12-21 08:39:16",
+      "snippet": "무대 위에서도 역량을 발휘한 오연아는 연극 '나의 아저씨'에 출연해 첫 연극 무대에 도전하며 밀도 높은 감정 연기를 선보인 바 있다. 종영까지 단 2회만을 남겨둔 '크래시 2 : 분노의 도로' 11, 12회는 21일과 오는 22일 오후 9시 55분 ENA에서 방송되며, KT 지니 TV와 디즈니+에서도 확인할 수 있다.",
+      "is_important": false,
+      "summary_line": "무대 위에서도 역량을 발휘한 오연아는 연극 '나의 아저씨'에 출연해 첫 연극 무대에 도전하며 밀도 높은 감정 연기를 선보인 바 있다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
+      "title": "CTI 업계, 모의해킹 속속 출시 왜?... \"노이즈 거른 알맹이 보안\"",
+      "press": "보안뉴스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797809896,
+      "published_at": "2026-12-21 08:38:16",
+      "snippet": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도... 한다\"며 \"또 다크웹에서 공유되는 해킹기법 분석해온 S2W의 경험을 바탕으로 공격자 관점에서 시나리오를 설계하고 침투를 시도한다\"고 설명했다....",
+      "is_important": false,
+      "summary_line": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.bntnews.co.kr/article/view/bnt202612210105",
+      "title": "크래시2, 종영 D-1 오연아 깜짝 등장",
+      "press": "bnt뉴스",
+      "reporter": "",
+      "time_text": "7분 전",
+      "published_ts": 1797809656,
+      "published_at": "2026-12-21 08:34:16",
+      "snippet": "총 12부작으로 OTT KT 지니TV와 디즈니+에서도 공개되는 이번 작품은 종영을 앞두고 오연아의 등장으로 새로운 사건의 실마리를 예고했다. ENA... 11회와 최종회인 12회는 각각 21일과 22일 오후 9시 55분 방송된다. KT 지니TV와 디즈니+에서도 감상할 수 있다. 사진제공=ENA '크래시2 : 분노의 도로' 영상 캡처, 프레인TPC",
+      "is_important": false,
+      "summary_line": "총 12부작으로 OTT KT 지니TV와 디즈니+에서도 공개되는 이번 작품은 종영을 앞두고 오연아의 등장으로 새로운 사건의 실마리를 예고했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.kjdaily.com/article.php?aid=1797809411695976255",
+      "title": "KIA 김도영·나성범 76홈런 합작…홍창기 효과는",
+      "press": "광주매일신문",
+      "reporter": "",
+      "time_text": "9분 전",
+      "published_ts": 1797809536,
+      "published_at": "2026-12-21 08:32:16",
+      "snippet": "KT 힐리어드(30.6%), SSG 김재환(30.3%), LG 오스틴(28.7%)이 뒤를 잇는다. 이들 10명 중 득점권 타율은 김도영(0.377)이 오스틴(0.385)에 이어 2위다. 나성범은 0.353으로 5위다. 두 선수의 득점권 성적을 합하면 19홈런 139타점이다. 솔로홈런 비중도 높다. 나성범은 31홈런 중 18개(58.1%)를 주자 없는...",
+      "is_important": false,
+      "summary_line": "KT 힐리어드(30.6%), SSG 김재환(30.3%), LG 오스틴(28.7%)이 뒤를 잇는다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307821",
@@ -4054,72 +4119,6 @@
       "snippet": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 전화금융사기(보이스피싱) 피해를 막기 위한... KT IT서포터즈 강사들이 실제 피해 사례를 토대로 대표적인 보이스피싱 수법을 알기 쉽게 소개했다. 교육에 참여한 어르신들은 사례별 주의사항과...",
       "is_important": false,
       "summary_line": "KT가 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 전화금융사기(보이스피싱) 피해를 막기 위한..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053642?sid=105",
-      "title": "'모두의 AI' 하루 평균 203만명 찾았다",
-      "press": "비즈워치",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797577766,
-      "published_at": "2026-12-18 16:09:26",
-      "snippet": "모두의 AI는 '에이닷올(SK텔레콤)'과 '톡톡박사(카카오)', '이음큐브(KT)' 등 3개 서비스로 운영된다. 누적 앱 다운로드는 120만1000건이다. 별도 앱 없이 카카오톡에서 쓸 수 있는 톡톡박사의 누적 가입자는 123만5000명으로 집계됐다. 공공 서비스 이용은 하루 평균 증명서 발급 1만5032건, KTX 예매는...",
-      "is_important": true,
-      "important_sentence": "모두의 AI는 '에이닷올(SK텔레콤)'과 '톡톡박사(카카오)', '이음큐브(KT)' 등 3개 서비스로 운영된다.",
-      "summary_line": "누적 앱 다운로드는 120만1000건이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.todayeconomic.com/news/article.html?no=33343",
-      "title": "KT, 국가유공자 어르신 대상 보이스피싱 예방·AI 활용 교육 실시",
-      "press": "투데이e코노믹",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797577473,
-      "published_at": "2026-12-18 16:04:33",
-      "snippet": "유서진 기자 | KT가 국가유공자 어르신을 대상으로 보이스피싱 예방과 인공지능(AI) 활용 교육을 실시하며 고령층의 금융사기 피해 예방과 디지털 역량 강화에 나섰다. KT는 지난 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방 및 AI 서비스 활용...",
-      "is_important": false,
-      "summary_line": "KT가 국가유공자 어르신을 대상으로 보이스피싱 예방과 인공지능(AI) 활용 교육을 실시하며 고령층의 금융사기 피해 예방과 디지털 역량 강화에 나섰다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://newscham.net/130327/",
-      "title": "[멈춰라 3대 메가] 아파트 옆 녹지 깎아 80MW 데이터센터…“우리가 반...",
-      "press": "참세상",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797577353,
-      "published_at": "2026-12-18 16:02:33",
-      "snippet": "시행사 쪽이나 일부 찬성하는 사람들이 ‘상암동을 가든 목동을 가든 KT, SK 데이터센터가 많은데 왜 난리냐. 왜 유독 우리 동네에서만 반대하느냐’고 했다. 그때 내 첫 일성이 ‘AI 데이터센터와 일반 데이터센터는 다른 시설이다’였다. 전력도 다르고 에너지 소모도, 거기서 나는 열도 차원이 다르니까 그만한...",
-      "is_important": false,
-      "summary_line": "시행사 쪽이나 일부 찬성하는 사람들이 ‘상암동을 가든 목동을 가든 KT, SK 데이터센터가 많은데 왜 난리냐."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372410",
-      "title": "KT, 국가유공자 어르신 대상 보이스피싱 예방·AI 활용 교육 진행",
-      "press": "파이낸셜투데이",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797577353,
-      "published_at": "2026-12-18 16:02:33",
-      "snippet": "KT가 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 AI 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다. 이번 교육은 어르신들이 금융사기에 대비하고 디지털 서비스를 안전하게 쓸 수 있도록 보이스피싱 예방을 중심으로 진행됐다. KT IT서포터즈...",
-      "is_important": false,
-      "summary_line": "KT가 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명과 함께 보이스피싱 예방과 AI 서비스 활용에 대한 실습 교육을 진행했다고 18일 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425871",
-      "title": "KT노조 위원장 선거 다시 한다···전임 위원장은 사임",
-      "press": "시사저널이코노미",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797577353,
-      "published_at": "2026-12-18 16:02:33",
-      "snippet": "KT노동조합(노조)이 법원의 가처분 결정에 따라 중단된 제16대 중앙위원장 선거를 다시 진행하기로 했다. 법원이 김인관 위원장이 대표하는 KT노조의 이의신청을 받아들이지 않고 선거절차를 중단시킨 기존 가처분 결정을 유지한 지 13일 만이다. 18일 통신업계에 따르면 KT노조는 전날 각 선거대책본부에 선거...",
-      "is_important": false,
-      "summary_line": "KT노동조합(노조)이 법원의 가처분 결정에 따라 중단된 제16대 중앙위원장 선거를 다시 진행하기로 했다."
     }
   ]
 }
