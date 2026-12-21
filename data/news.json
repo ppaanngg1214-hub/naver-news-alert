@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 05:42:50",
+  "updated_at": "2026-12-22 05:47:57",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378556",
+      "title": "'마레이 2경기 연속 트리플더블' LG, KCC에 90-86 승리...5연승 4위 점프",
+      "press": "스포츠타임스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797885837,
+      "published_at": "2026-12-22 05:43:57",
+      "snippet": "마레이는 마지막 득점을 포함해 24점 20리바운드 11어시스트를 기록, 19일 수원 kt와의 경기(17점 23리바운드 10어시스트)에 이어 2경기 연속 트리플 더블(개인 통산 6호)을 달성하며 승리에 앞장섰다. LG의 아치 굿윈이 17점, 양준석이 3점 슛 4개를 포함해 16점 5어시스트, 최형찬이 14점을 보탰다....",
+      "is_important": false,
+      "summary_line": "마레이는 마지막 득점을 포함해 24점 20리바운드 11어시스트를 기록, 19일 수원 kt와의 경기(17점 23리바운드 10어시스트)에 이어 2경기 연속 트리플 더블(개인 통산 6호)을 달성하며 승리에 앞장섰다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.osen.co.kr/article/G1112925951",
@@ -4047,19 +4060,6 @@
       "is_important": true,
       "important_sentence": "21일 적정마케팅연구소가 발표한 ‘모두의 AI 비교 조사’에 따르면 SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 공통으로 추천한...",
       "summary_line": "이음큐브는 KT 컨소시엄에 참여한 포털 다음의 장소 정보를 인용했고, 에이닷올은 네이버 블로그와 맛집 전문 사이트 등을 활용했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448965",
-      "title": "KT, 장기고객 가족 초청 겨울 스키캠프 개최",
-      "press": "이코노뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797817281,
-      "published_at": "2026-12-21 10:41:21",
-      "snippet": "지난 18일부터 20일까지 강원도 모나용평에서 열린 KT '12월 초대드림'에 참여한 장기고객 가족들이 겨울 스포츠 체험을 즐기고 있는 모습 (사진=KT 제공) KT는 지난 18일부터 20일까지 강원도 모나용평에서 장기고객 100가족, 총 300명을 초청해 '12월 초대드림 스키캠프'를 진행했다고 21일 밝혔다. KT는 참가 가족의...",
-      "is_important": false,
-      "summary_line": "KT는 참가 가족의..."
     }
   ]
 }
