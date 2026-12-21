@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:02:59",
+  "updated_at": "2026-12-21 15:08:16",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=109026",
+      "title": "소버린 AI 상용화 위한 독자 AI 파운데이션 모델 구축 어떻게 진행되나",
+      "press": "우먼타임스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797833175,
+      "published_at": "2026-12-21 15:06:15",
+      "snippet": "카카오·KT는 '톡톡박사'와 '이음큐브' 모델을 각각 내세우고 있는데 카카오톡 및 IPTV 사업을 통해 확보한 강력한 플랫폼 접점을 기반으로 역량을 강화하고 있다. 지난 15일 공식 오픈한 공공서비스 연계 대국민 AI 서비스를 중심으로 소버린 AI 생태계 구축에 박차를 가하고 있다. 네이버클라우드는 국가...",
+      "is_important": true,
+      "important_sentence": "카카오·KT는 '톡톡박사'와 '이음큐브' 모델을 각각 내세우고 있는데 카카오톡 및 IPTV 사업을 통해 확보한 강력한 플랫폼 접점을 기반으로 역량을 강화하고 있다.",
+      "summary_line": "지난 15일 공식 오픈한 공공서비스 연계 대국민 AI 서비스를 중심으로 소버린 AI 생태계 구축에 박차를 가하고 있다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211423539600214",
+      "title": "제조업판 모두의 AI 가속…“2030년 피지컬 AI 1강 도약”",
+      "press": "대한경제",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797832935,
+      "published_at": "2026-12-21 15:02:15",
+      "snippet": "KT가 산업 확산 분과를, SK텔레콤이 제조 액션그룹을 이끈다. 참여 기업·기관은 1기 120여곳에서 490곳으로 늘었다. 2기의 대표 성과가 모두의 AI... 장 교수는 KT와 함께 이 솔루션을 중소기업에 무료로 제공하겠다며 “모든 중소기업에 AI 공장장 한 명을 배치한다는 목표로 정진하겠다”고 했다. 총회에서는...",
+      "is_important": true,
+      "summary_line": "KT가 산업 확산 분과를, SK텔레콤이 제조 액션그룹을 이끈다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.jbnews.com/news/articleView.html?idxno=1518693",
@@ -4032,32 +4059,6 @@
       "snippet": "삼성은 이날 서울 잠실학생체육관에서 KT와 안방경기를 치러 82-76으로 승리하며 5연패에서 벗어났다. 외국인 선수 케렘 칸터(31·튀르키예·22점 14리바운드)와 크리스 맥컬러(31·미국·19점 11리바운드)가 나란히 더블더블을 작성했다. SK는 고양 방문경기에서 소노를 72-69로 꺾고 이번 시즌 소노전 첫...",
       "is_important": false,
       "summary_line": "삼성은 이날 서울 잠실학생체육관에서 KT와 안방경기를 치러 82-76으로 승리하며 5연패에서 벗어났다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3459060",
-      "title": "속도는 1위, 안정성은 10위… 韓 모바일망 '반쪽 1위'",
-      "press": "천지일보",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797768049,
-      "published_at": "2026-12-20 21:00:49",
-      "snippet": "9월 '5G 글로벌 어워드 2026' 면적 20만㎢ 미만 소규모 시장 부문에서 SK텔레콤이 다운로드 495.1Mbps로 1위, KT(484.2Mbps)와 LG유플러스(453.3Mbps)가 2·3위를 차지했다. SK텔레콤 기록은 대규모 시장 1위 브라질 비보(324.3Mbps)보다 높다. KT는 5G 음성 앱 경험에서 85.8점으로 대규모 시장 1위 일본 au(85.4점)를...",
-      "is_important": false,
-      "summary_line": "9월 '5G 글로벌 어워드 2026' 면적 20만㎢ 미만 소규모 시장 부문에서 SK텔레콤이 다운로드 495.1Mbps로 1위, KT(484.2Mbps)와 LG유플러스(453.3Mbps)가 2·3위를 차지했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901702&plink=ORI&cooper=NAVER",
-      "title": "오늘도 펄펄 '슈퍼루키' 이주영…가스공사 5연승",
-      "press": "SBS",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797766644,
-      "published_at": "2026-12-20 20:37:24",
-      "snippet": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다. SK는 이 한 방으로 소노의 거센 추격을 뿌리치고 72대 69로 이겨 2연승을 달렸습니다. 칸터가 22점에 리바운드 14개로 더블-더블을 기록한 삼성은 KT를 82대 76으로 꺾고 5연패에서 벗어났습니다. (영상편집 : 황지영)",
-      "is_important": false,
-      "summary_line": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다."
     }
   ]
 }
