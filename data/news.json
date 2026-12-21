@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 19:38:05",
+  "updated_at": "2026-12-21 19:42:32",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3459361",
+      "title": "일주일 새 100만명 늘었다… 피클 'AI 에이전트 전쟁' 선두 질주",
+      "press": "천지일보",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797849571,
+      "published_at": "2026-12-21 19:39:31",
+      "snippet": "정부가 지원하는 '모두의 AI'에서는 SK텔레콤 '에이닷올'이 전주 대비 188.3% 늘어난 114만 428명을 기록했고 KT '이음큐브'는 30만 5261명이었다. 카카오... SK텔레콤은 앱 설치 없이 전화와 문자로, KT는 분야별 전문 에이전트와 IPTV로, 카카오는 카카오톡에서 복지 혜택을 먼저 알려주는 방식으로...",
+      "is_important": true,
+      "important_sentence": "정부가 지원하는 '모두의 AI'에서는 SK텔레콤 '에이닷올'이 전주 대비 188.3% 늘어난 114만 428명을 기록했고 KT '이음큐브'는 30만 5261명이었다.",
+      "summary_line": "SK텔레콤은 앱 설치 없이 전화와 문자로, KT는 분야별 전문 에이전트와 IPTV로, 카카오는 카카오톡에서 복지 혜택을 먼저 알려주는 방식으로..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04008166645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "title": "신곡보다 강한 역주행곡… 우즈 ‘드라우닝’, 지니 연간차트 2년 연속...",
+      "press": "이데일리",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797849571,
+      "published_at": "2026-12-21 19:39:31",
+      "snippet": "왼쪽부터 우즈, 한로로, 화사.(사진=각 소속사·이데일리DB) 우즈·화사·한로로… 솔로 3인방이 휩쓸었다 21일 KT지니뮤직이 공개한 2026년 지니... KT지니뮤직 관계자는 “우즈의 역주행송 ‘드라우닝’이 2년 연속 지니 연간차트 1위를 차지하며 계속되는 인기를 보여줬다”며 “뿐만 아니라 화사, 한로로...",
+      "is_important": false,
+      "summary_line": "KT지니뮤직 관계자는 “우즈의 역주행송 ‘드라우닝’이 2년 연속 지니 연간차트 1위를 차지하며 계속되는 인기를 보여줬다”며 “뿐만 아니라 화사, 한로로..."
+    },
     {
       "keyword": "KT",
       "url": "https://www.wikitree.co.kr/articles/1185144",
@@ -4034,32 +4061,6 @@
       "snippet": "단, 감상 기록 등 개인 데이터 기반 정보를 조회하려면 플로 계정 연결이 필요하다. ◇ 지니, 연말결산 개인화 음악기록서비스 ‘2026 re:genie’ 오픈 KT지니뮤직은 음악 플랫폼 지니에 연말결산 개인화 음악기록서비스 ‘2026 re:genie’와 지니DJ 선정, 11가지 테마별 ‘REPLAY 2026’ 플레이리스트를 공개한다....",
       "is_important": false,
       "summary_line": "단, 감상 기록 등 개인 데이터 기반 정보를 조회하려면 플로 계정 연결이 필요하다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/421/0009355897?sid=105",
-      "title": "KT·연세의료원, '개방형 의료 AI 생태계' 구축 본격화",
-      "press": "뉴스1",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797814542,
-      "published_at": "2026-12-21 09:55:42",
-      "snippet": "= KT는 연세의료원과 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을... 열린 'AI-레디-플랫폼'(AI-Ready Platform) 구축사업 공동 출범식에서 참석자들이 기념촬영을 하고 있다. (KT 제공. 재판매 및 DB 금지) 2026.12.21/뉴스1",
-      "is_important": false,
-      "summary_line": "= KT는 연세의료원과 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163001",
-      "title": "KT·연세의료원, 의료 AI 플랫폼 구축 착수 '맞손'",
-      "press": "스마트비즈",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797814482,
-      "published_at": "2026-12-21 09:54:42",
-      "snippet": "| 스마트비즈 = 신동현 기자 | KT와 연세의료원이 진료기록과 검사 결과를 인공지능(AI) 서비스에 연결하는 'AI-Ready Platform' 구축에 착수했다. 21일... KT는 지난 10월 진료행정과 수술실 일정 관리 등 병원별로 필요한 기능을 선택해 도입하는 의료 AI 표준화 모델을 공개했다. 한국보건의료정보원도 최근 FHIR...",
-      "is_important": false,
-      "summary_line": "KT와 연세의료원이 진료기록과 검사 결과를 인공지능(AI) 서비스에 연결하는 'AI-Ready Platform' 구축에 착수했다."
     }
   ]
 }
