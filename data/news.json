@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:42:50",
+  "updated_at": "2026-12-21 12:47:30",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://platum.kr/archives/301717",
+      "title": "연세의료원 AI용 의료데이터 플랫폼 구축, 아크릴이 국제 표준 변환 맡...",
+      "press": "플래텀",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797824605,
+      "published_at": "2026-12-21 12:43:25",
+      "snippet": "AI 인프라 기업 아크릴은 KT와 함께 연세의료원 ‘AI-Ready Health Data Platform’ 구축사업에 참여해 국제 의료데이터 교환 표준 FHIR(Fast Healthcare Interoperability Resources) 기반의 데이터 표준화와 연계 기술 영역을 수행한다고 21일 밝혔다. 이 사업은 KT와 연세의료원이 8월 맺은 의료데이터 협약에서 출발했다....",
+      "is_important": false,
+      "summary_line": "AI 인프라 기업 아크릴은 KT와 함께 연세의료원 ‘AI-Ready Health Data Platform’ 구축사업에 참여해 국제 의료데이터 교환 표준 FHIR(Fast Healthcare Interoperability Resources) 기반의 데이터 표준화와 연계 기술 영역을 수행한다고 21일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.ytn.co.kr/_ln/0134_202612211224305359",
@@ -4058,19 +4071,6 @@
       "snippet": "수원 KT는 최근 3경기에서 평균 40.7점을 몰아친 패리스 배스와 부상에서 돌아온 김선형을 앞세워 삼성전 첫 승에 도전한다. 두 팀은 20일 오후 4시... [사진=KBL] 2026.12.18 iaspire@newspim.com 19일 경기 종료 기준 삼성은 13승 8패, KT는 9승 12패를 기록 중이다. 이번 시즌 상대 전적에서는 삼성이 2승으로...",
       "is_important": false,
       "summary_line": "수원 KT는 최근 3경기에서 평균 40.7점을 몰아친 패리스 배스와 부상에서 돌아온 김선형을 앞세워 삼성전 첫 승에 도전한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054392",
-      "title": "KT, '국가유공자 어르신' 디지털 교육…피싱 막고 AI 활용 돕는다",
-      "press": "AP신문",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797677129,
-      "published_at": "2026-12-19 19:45:29",
-      "snippet": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있다. [사진 = KT] KT가 국가유공자 어르신들의 안전한 디지털 생활을 지원한다. 보이스피싱 등 금융사기에 대한 대응력을 높이는 동시에 인공지능(AI)을 활용해 생활정보와 복지 혜택을 스스로 찾아볼 수 있도록...",
-      "is_important": false,
-      "summary_line": "KT IT서포터즈 강사가 국가유공자 어르신들과 보이스피싱 예방법과 AI 서비스 활용법을 실습하고 있다."
     }
   ]
 }
