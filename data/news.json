@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:15:06",
+  "updated_at": "2026-12-21 17:17:46",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,20 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646398",
+      "title": "AI 에이전트 초반 성적표 나왔다···피클 선두, 뮤즈·에이닷올 추격",
+      "press": "서울파이낸스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797840946,
+      "published_at": "2026-12-21 17:15:46",
+      "snippet": "지난주 주간 이용자 수는 114만428명으로 전주(39만5539명)의 약 2.9배에 달했다. 이 밖에 앤트로픽의 '클로드 듀엣'은 34만8745명, 네이버의 '버드'는 34만1610명, KT의 '이음큐브'는 30만5261명의 주간 이용자를 확보한 것으로 집계됐다.",
+      "is_important": true,
+      "important_sentence": "이 밖에 앤트로픽의 '클로드 듀엣'은 34만8745명, 네이버의 '버드'는 34만1610명, KT의 '이음큐브'는 30만5261명의 주간 이용자를 확보한 것으로 집계됐다.",
+      "summary_line": "지난주 주간 이용자 수는 114만428명으로 전주(39만5539명)의 약 2.9배에 달했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43343",
@@ -4038,19 +4052,6 @@
       "snippet": "이투데이=김연진 기자 | KT와 연세의료원이 개방형 의료 AI 생태계 구축을 본격화한다. 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 'AI-레디 플랫폼(Ready Platform)'을 함께 만들고 AI 에이전트를 시범 적용한다. KT와 연세의료원은 18일 서울 서대문구 연세의료원...",
       "is_important": false,
       "summary_line": "KT와 연세의료원이 개방형 의료 AI 생태계 구축을 본격화한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89565",
-      "title": "초등 코딩·AI부터 중고등 자립교육까지…케이뱅크, 삼동보이스타운 청...",
-      "press": "포인트경제",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797811461,
-      "published_at": "2026-12-21 09:04:21",
-      "snippet": "케이뱅크는 KT그룹희망나눔재단과 함께 아동양육시설 거주 아동·청소년의 건강한 성장을 돕는 '미래준비 프로그램'을 운영했다고 21일 밝혔다. 이번 활동은 참여 학생들의 연령과 성장 단계에 맞춘 교육 및 체험을 통해 정서적 안정과 관계 형성을 뒷받침하고, 진로 탐색 및 자립 준비 역량을 끌어올리는 데...",
-      "is_important": false,
-      "summary_line": "케이뱅크는 KT그룹희망나눔재단과 함께 아동양육시설 거주 아동·청소년의 건강한 성장을 돕는 '미래준비 프로그램'을 운영했다고 21일 밝혔다."
     }
   ]
 }
