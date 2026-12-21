@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:32:34",
+  "updated_at": "2026-12-21 15:37:38",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105902",
+      "title": "1인가구 늘어도 가입자는 줄었다…성장 공식 깨진 유료방송",
+      "press": "데일리팝",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797834997,
+      "published_at": "2026-12-21 15:36:37",
+      "snippet": "SK브로드밴드는 2020년 티브로드를 흡수합병했고 KT스카이라이프는 2021년 5151억원에 현대HCN을 인수했다. 가입자 확보와 방송·통신 결합상품... KT스카이라이프는 위성방송 가입자 감소에 대응해 추진했던 인공지능(AI) 스포츠 중계 사업을 축소하고 신규 IPTV 상품 '아이핏TV' 등 기존 방송 서비스...",
+      "is_important": false,
+      "summary_line": "SK브로드밴드는 2020년 티브로드를 흡수합병했고 KT스카이라이프는 2021년 5151억원에 현대HCN을 인수했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=162944",
@@ -4045,19 +4058,6 @@
       "snippet": "이미 6개 구단이 4명의 외인 퍼즐을 모두 맞췄고, NC와 KT도 타자 계약을 끝낸 채 투수 한 자리만 남겨뒀다. 공식 발표만 미뤄진 두산 역시 내부적으로는 인선을 매듭지은 상태다. 10개 구단 가운데 유일하게 외국인 타자 자리를 비워둔 채 12월 하순까지 해를 넘길 기세인 곳은 한화 이글스뿐이다. 스토브리그...",
       "is_important": false,
       "summary_line": "이미 6개 구단이 4명의 외인 퍼즐을 모두 맞췄고, NC와 KT도 타자 계약을 끝낸 채 투수 한 자리만 남겨뒀다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573917?sid=105",
-      "title": "3사 엇비슷한 모두의 AI…“준비 시간 짧아 급하게 출시”",
-      "press": "중앙일보",
-      "reporter": "",
-      "time_text": "E4면 1단",
-      "published_ts": 1797784100,
-      "published_at": "2026-12-21 01:28:20",
-      "snippet": "정부는 지난 8월 말 SK텔레콤과 KT, 카카오를 사업자로 선정했고, 15일부터 공식 서비스를 시작했다. 출시 후 사흘간 일일 평균 이용자 수는 203만 명으로 관심을 받았지만, 기존 AI 비서와 차별점을 찾기 어렵다는 평가가 많다. 한 온라인 커뮤니티 이용자는 “(모두의 AI에) 피클과 뮤즈랑 비교해서 네가 나은...",
-      "is_important": true,
-      "summary_line": "정부는 지난 8월 말 SK텔레콤과 KT, 카카오를 사업자로 선정했고, 15일부터 공식 서비스를 시작했다."
     }
   ]
 }
