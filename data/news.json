@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:22:24",
+  "updated_at": "2026-12-21 15:27:22",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,58 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806291",
+      "title": "[위클리오늘] 지난해 성탄절 속초 방문객 9만 명 넘어",
+      "press": "위클리오늘",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797834381,
+      "published_at": "2026-12-21 15:26:21",
+      "snippet": "KT플라자 앞에는 대형 크리스마스트리와 기념사진을 찍을 수 있는 공간이 마련된다. 설악로데오거리의 상징인 황소 동상도 루돌프로 변신해... 크리스마스 당일인 25일과 26일에는 KT플라자 앞 무대에서 거리 공연이 펼쳐진다. 25일에는 김나린과 푸른달이, 26일에는 새비와 김재훈이 각각 오후 3시와 4시에...",
+      "is_important": false,
+      "summary_line": "KT플라자 앞에는 대형 크리스마스트리와 기념사진을 찍을 수 있는 공간이 마련된다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409487",
+      "title": "[윤성임 AI리터러시] 앤트로픽 클로드 EFS 공개 베타 - 데이터를 남기지...",
+      "press": "파이낸스투데이",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797834261,
+      "published_at": "2026-12-21 15:24:21",
+      "snippet": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다. 공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI...",
+      "is_important": false,
+      "summary_line": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409452",
+      "title": "[윤성임 AI리터러시] 제미나이 헬륨, 같은 값에 2배 빨라졌다 - 정확성은...",
+      "press": "파이낸스투데이",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797834261,
+      "published_at": "2026-12-21 15:24:21",
+      "snippet": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다. 공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI 기반...",
+      "is_important": false,
+      "summary_line": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261221027297322",
+      "title": "삼성 라이온즈, ‘완전체 불펜’으로 KS 2연패 노린다",
+      "press": "영남일보",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797834141,
+      "published_at": "2026-12-21 15:22:21",
+      "snippet": "지난달 7일 대구삼성라이온즈파크에서 열린 삼성과 KT의 한국시리즈 4차전에 등판한 이승민이 역투하고 있다. 삼성 라이온즈 제공 12년 만에 한국시리즈... 지난달 7일 대구삼성라이온즈파크에서 열린 삼성과 KT의 한국시리즈 4차전에 등판한 배찬승이 역투하고 있다. 삼성 라이온즈 제공 프로 3년 차를 맞는...",
+      "is_important": false,
+      "summary_line": "지난달 7일 대구삼성라이온즈파크에서 열린 삼성과 KT의 한국시리즈 4차전에 등판한 이승민이 역투하고 있다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516343",
@@ -4007,60 +4059,6 @@
       "snippet": "참가 학생들은 케이티(KT)의 인공지능 코딩 실습 도구인 'AI 코디니(Codiny)'를 활용해 음성 인식, 사물인터넷(IoT), 데이터 분석, 기계 학습(머신러닝), 얼굴 인식 등 다양한 인공지능 기술을 실습한다. 또한 스마트홈 제작, 인공지능 비서 만들기, 공공데이터 활용 등 생활 속 문제를 해결하는 과제 수행활동을...",
       "is_important": false,
       "summary_line": "참가 학생들은 케이티(KT)의 인공지능 코딩 실습 도구인 'AI 코디니(Codiny)'를 활용해 음성 인식, 사물인터넷(IoT), 데이터 분석, 기계 학습(머신러닝), 얼굴 인식 등 다양한 인공지능 기술을 실습한다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992",
-      "title": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "7분 전",
-      "published_ts": 1797779454,
-      "published_at": "2026-12-21 00:10:54",
-      "snippet": "지난 15일 관련 사업을 통해 SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 서비스를 시작했다. 통신사와 플랫폼 기업까지 AI 에이전트 시장에... 개인정보 보호와 답변의 정확성, 외부 서비스와의 연동 범위도 시장 확산을 결정할 변수다. 네이버가 AI 에이전트 시장에서 성과를 거둘 경우 플랫폼...",
-      "is_important": true,
-      "important_sentence": "지난 15일 관련 사업을 통해 SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 서비스를 시작했다.",
-      "summary_line": "통신사와 플랫폼 기업까지 AI 에이전트 시장에..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992",
-      "title": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "7분 전",
-      "published_ts": 1797779453,
-      "published_at": "2026-12-21 00:10:53",
-      "snippet": "지난 15일 관련 사업을 통해 SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 서비스를 시작했다. 통신사와 플랫폼 기업까지 AI 에이전트 시장에... 피클과 뮤즈 등 경쟁 서비스가 이미 이용자를 빠르게 늘리고 있고, SK텔레콤과 카카오, KT도 자체 서비스 구축에 나섰다. 글로벌 빅테크 기업들의...",
-      "is_important": true,
-      "important_sentence": "지난 15일 관련 사업을 통해 SK텔레콤의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 서비스를 시작했다.",
-      "summary_line": "통신사와 플랫폼 기업까지 AI 에이전트 시장에..."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://www.wikitree.co.kr/articles/1184871",
-      "title": "Pick n Pay, 고객 34명 정보 접근에 온라인몰 6일 닫았다…침입 경로는 ...",
-      "press": "위키트리",
-      "reporter": "",
-      "time_text": "9분 전",
-      "published_ts": 1797779334,
-      "published_at": "2026-12-21 00:08:54",
-      "snippet": "5월에는 2022년 고객 데이터가 예전 온라인 주문 플랫폼과 연결된 채 다크웹(dark web, 일반 검색으로 접근하기 어려운 암시장 영역)에서 거래되고 있다는 주장이 나왔다. 당시 회사는 현재의 asap!과 스마트 쇼퍼 플랫폼은 별개 시스템이라고 선을 그었다.남아공의 다른 기업들도 비슷한 사고를 겪었다....",
-      "is_important": false,
-      "summary_line": "5월에는 2022년 고객 데이터가 예전 온라인 주문 플랫폼과 연결된 채 다크웹(dark web, 일반 검색으로 접근하기 어려운 암시장 영역)에서 거래되고 있다는 주장이 나왔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515951",
-      "title": "IBK투자증권 \"통신업 넘어 AI 기업으로…SK텔레콤, 일회성 비용 털고 재...",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "11분 전",
-      "published_ts": 1797779213,
-      "published_at": "2026-12-21 00:06:53",
-      "snippet": "통신업종에서는 KT와 LG유플러스가 비교 대상이다. 양사는 유무선 통신 가입자 기반과 기업용 통신 서비스, 데이터센터 사업 등을 운영하고 있어 통신 시장의 경쟁 구도와 AI 인프라 투자 확대에 영향을 받을 수 있다. AI 데이터센터 확산은 관련 장비와 전력 인프라 기업에도 기회가 될 수 있다. 데이터센터...",
-      "is_important": false,
-      "summary_line": "통신업종에서는 KT와 LG유플러스가 비교 대상이다."
     }
   ]
 }
