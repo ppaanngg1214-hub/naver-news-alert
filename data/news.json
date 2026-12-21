@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 19:24:05",
+  "updated_at": "2026-12-21 19:38:05",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.wikitree.co.kr/articles/1185144",
+      "title": "두산, 포수 박동원에 보장 38억 안겼다…연평균 940이닝·20홈런 생산성...",
+      "press": "위키트리",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797849364,
+      "published_at": "2026-12-21 19:36:04",
+      "snippet": "구단이 양의지와 더불어 팀의 중심을 잡아주길 바란다고 밝힌 것도 같은 맥락이다.kt와 사인 앤드 트레이드를 먼저 끝내고 박동원 발표두산은 박동원 계약을 발표하기에 앞서 kt와 사인 앤드 트레이드를 마무리했다. 원소속팀이 FA 선수와 먼저 계약한 뒤 다른 팀으로 보내는 방식이다. 이 거래로 FA...",
+      "is_important": false,
+      "summary_line": "구단이 양의지와 더불어 팀의 중심을 잡아주길 바란다고 밝힌 것도 같은 맥락이다.kt와 사인 앤드 트레이드를 먼저 끝내고 박동원 발표두산은 박동원 계약을 발표하기에 앞서 kt와 사인 앤드 트레이드를 마무리했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.thebigdata.co.kr/view.php?ud=202612211528506142d0a8833aad_23",
@@ -4047,19 +4060,6 @@
       "snippet": "| 스마트비즈 = 신동현 기자 | KT와 연세의료원이 진료기록과 검사 결과를 인공지능(AI) 서비스에 연결하는 'AI-Ready Platform' 구축에 착수했다. 21일... KT는 지난 10월 진료행정과 수술실 일정 관리 등 병원별로 필요한 기능을 선택해 도입하는 의료 AI 표준화 모델을 공개했다. 한국보건의료정보원도 최근 FHIR...",
       "is_important": false,
       "summary_line": "KT와 연세의료원이 진료기록과 검사 결과를 인공지능(AI) 서비스에 연결하는 'AI-Ready Platform' 구축에 착수했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=409415",
-      "title": "[윤성임 AI리터러시] AI기본법 개정 초안, AI가 결정할 때 사람은 알아야...",
-      "press": "파이낸스투데이",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797814482,
-      "published_at": "2026-12-21 09:54:42",
-      "snippet": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다. 공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI 기반...",
-      "is_important": false,
-      "summary_line": "건양사이버대학교 겸임교수와 국립목포대학교 외래교수로 활동하며, KT·KTDS에서 16년간 ICT 시스템 개발·운영과 사용자 교육 현장을 거쳤다."
     }
   ]
 }
