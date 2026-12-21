@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:42:54",
+  "updated_at": "2026-12-21 17:47:33",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891484",
+      "title": "2026년이라 쓰고 'AI 시대'라 읽는다 [연말 결산]",
+      "press": "글로벌경제",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797842792,
+      "published_at": "2026-12-21 17:46:32",
+      "snippet": "또, SK텔레콤과 KT, LG유플러스, 카카오 등 ICT 업계는 최근 '모두의 AI' 사업 진출을 통해 기존 통신 사업과 함께 사업 다각화에 공을 들이고 있다. 이 같은 기업들의 'AI 올인' 양상은 내년 산업계 풍향계 중 하나인 주요 기업 총수들의 '신년사'에도 주요 내용으로 거론될 것으로 전망된다.",
+      "is_important": true,
+      "important_sentence": "또, SK텔레콤과 KT, LG유플러스, 카카오 등 ICT 업계는 최근 '모두의 AI' 사업 진출을 통해 기존 통신 사업과 함께 사업 다각화에 공을 들이고 있다.",
+      "summary_line": "이 같은 기업들의 'AI 올인' 양상은 내년 산업계 풍향계 중 하나인 주요 기업 총수들의 '신년사'에도 주요 내용으로 거론될 것으로 전망된다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612211547045158de3f0aa1be_7",
+      "title": "KT·연세의료원, 의료 AI 생태계 구축 본격화…데이터 표준화 추진",
+      "press": "더파워",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797842792,
+      "published_at": "2026-12-21 17:46:32",
+      "snippet": "KT와 연세의료원이 병원에 축적된 의료 데이터를 인공지능(AI) 서비스와 연계하는 개방형 플랫폼 구축에 착수했다. 의료 데이터의 활용도를 높이는 동시에 특정 기업의 기술에 종속되지 않는 환경을 조성해 의료기관과 AI 기업 간 협력 기반을 확대한다는 구상이다. KT는 지난 18일 서울 서대문구...",
+      "is_important": false,
+      "summary_line": "KT와 연세의료원이 병원에 축적된 의료 데이터를 인공지능(AI) 서비스와 연계하는 개방형 플랫폼 구축에 착수했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.osen.co.kr/article/G1112925797",
+      "title": "'대충격' 양의지+박동원이 한 팀이라니!…'105억+77세' 국대급 안방 결성...",
+      "press": "OSEN",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797842552,
+      "published_at": "2026-12-21 17:42:32",
+      "snippet": "이날 오전, FA 외야수 배정대와 3년 총액 14억 원에 계약하면서 KT와 사인 앤 트레이드를 단행했다. A등급 선수였지만 최근 실적이 충분치 않았던 배정대였기에 FA 계약은 부담이 있었고, 사인 앤 트레이드로 해법을 찾았다. 두산은 배정대를 데려오며 포수 김기연과 외야수 천현재를 내보냈다. 여기서...",
+      "is_important": false,
+      "summary_line": "이날 오전, FA 외야수 배정대와 3년 총액 14억 원에 계약하면서 KT와 사인 앤 트레이드를 단행했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.asiatime.co.kr/article/20261221500446",
@@ -4018,46 +4058,6 @@
       "is_important": true,
       "important_sentence": "KT(대표이사 박윤영)가 장기고객 100가족에게 겨울여행을 선물했다.",
       "summary_line": "KT는 21일 \"지난 18일부터 20일까지 강원도 모나용평에서 장기고객 100가족, 총 300명을 초청해 겨울 스포츠와 가족 여행을 함께 즐기는 '12월 초대드림 스키캠프'를 진행했다\"고 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.viva100.com/article/20261221500217",
-      "title": "[통신업계 소식] KT-연세의료원, ‘AI-레디 플랫폼’ 구축 착수⋯ “개방...",
-      "press": "브릿지경제",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797812914,
-      "published_at": "2026-12-21 09:28:34",
-      "snippet": "KT와 연세의료원이 의료 데이터를 AI가 활용하도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 ‘개방형 의료 AI 생태계’ 구축을 본격화한다. KT와 연세의료원은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 ‘AI-레디 플랫폼’ 구축사업 공동 출범식을 개최했다. 이날 KT는 AI-레디...",
-      "is_important": false,
-      "summary_line": "KT와 연세의료원이 의료 데이터를 AI가 활용하도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 ‘개방형 의료 AI 생태계’ 구축을 본격화한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248790",
-      "title": "[홍수자 칼럼] '모두의 AI'가 낮춘 문턱, 인간이 지켜야 할 경계",
-      "press": "세이프타임즈",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797812793,
-      "published_at": "2026-12-21 09:26:33",
-      "snippet": "SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'를 통해 국민은 별도의 구독료 없이 전화와 문자, 카카오톡, TV 등 익숙한 환경에서 AI를 이용할 수 있다. 고령층과 디지털 취약계층의 기술 접근성을 높이고 AI 활용의 기회를 넓힌다는 점에서 의미 있는 첫걸음이다. 그러나 누구나 AI를 사용할 수...",
-      "is_important": true,
-      "important_sentence": "SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'를 통해 국민은 별도의 구독료 없이 전화와 문자, 카카오톡, TV 등 익숙한 환경에서 AI를 이용할 수 있다.",
-      "summary_line": "고령층과 디지털 취약계층의 기술 접근성을 높이고 AI 활용의 기회를 넓힌다는 점에서 의미 있는 첫걸음이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330681",
-      "title": "케이뱅크, 아동·청소년 자립역량 강화…AI·진로교육 지원",
-      "press": "포인트데일리",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797812793,
-      "published_at": "2026-12-21 09:26:33",
-      "snippet": "지난 19일 서울 마포구 소재 아동양육시설 삼동보이스타운에서 케이뱅크와 KT그룹희망나눔재단이 함께 마련한 '미래준비 프로그램'에 청소년들이 참여하고 있다. 사진=케이뱅크 케이뱅크가 KT그룹희망나눔재단과 아동양육시설 아동·청소년 대상 인공지능(AI)·코딩 교육부터 진로탐색과 경제적 자립 준비까지...",
-      "is_important": false,
-      "summary_line": "지난 19일 서울 마포구 소재 아동양육시설 삼동보이스타운에서 케이뱅크와 KT그룹희망나눔재단이 함께 마련한 '미래준비 프로그램'에 청소년들이 참여하고 있다."
     }
   ]
 }
