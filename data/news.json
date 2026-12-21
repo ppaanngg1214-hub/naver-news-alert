@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 09:04:04",
+  "updated_at": "2026-12-21 09:08:21",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=732701",
+      "title": "KT, 모나용평에 장기고객 300명 초청…숙박·리프트·장비 대여 등 제공...",
+      "press": "컨슈머타임스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797811581,
+      "published_at": "2026-12-21 09:06:21",
+      "snippet": "컨슈머타임스=이정화 기자 | KT가 장기 이용 고객 가족들을 강원도 스키장으로 초청해 겨울 스포츠와 휴식을 결합한 체험형 사은 행사를 마쳤다. KT는 지난 18일부터 20일까지 강원도 모나용평에서 장기고객 100가족, 총 300명을 대상으로 '12월 초대드림 스키캠프'를 진행했다고 21일 밝혔다. 이번 캠프는 오랜...",
+      "is_important": false,
+      "summary_line": "KT가 장기 이용 고객 가족들을 강원도 스키장으로 초청해 겨울 스포츠와 휴식을 결합한 체험형 사은 행사를 마쳤다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.etoday.co.kr/news/view/2663220",
+      "title": "KT, 연세의료원과 'AI-레디 플랫폼' 구축…개방형 의료 AI 생태계 협력",
+      "press": "이투데이",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797811461,
+      "published_at": "2026-12-21 09:04:21",
+      "snippet": "이투데이=김연진 기자 | KT와 연세의료원이 개방형 의료 AI 생태계 구축을 본격화한다. 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 'AI-레디 플랫폼(Ready Platform)'을 함께 만들고 AI 에이전트를 시범 적용한다. KT와 연세의료원은 18일 서울 서대문구 연세의료원...",
+      "is_important": false,
+      "summary_line": "KT와 연세의료원이 개방형 의료 AI 생태계 구축을 본격화한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89565",
+      "title": "초등 코딩·AI부터 중고등 자립교육까지…케이뱅크, 삼동보이스타운 청...",
+      "press": "포인트경제",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797811461,
+      "published_at": "2026-12-21 09:04:21",
+      "snippet": "케이뱅크는 KT그룹희망나눔재단과 함께 아동양육시설 거주 아동·청소년의 건강한 성장을 돕는 '미래준비 프로그램'을 운영했다고 21일 밝혔다. 이번 활동은 참여 학생들의 연령과 성장 단계에 맞춘 교육 및 체험을 통해 정서적 안정과 관계 형성을 뒷받침하고, 진로 탐색 및 자립 준비 역량을 끌어올리는 데...",
+      "is_important": false,
+      "summary_line": "케이뱅크는 KT그룹희망나눔재단과 함께 아동양육시설 거주 아동·청소년의 건강한 성장을 돕는 '미래준비 프로그램'을 운영했다고 21일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.newsdream.kr/news/articleView.html?idxno=124810",
@@ -4078,46 +4117,6 @@
       "is_important": true,
       "important_sentence": "‘에이닷올’과 KT의 ‘이음큐브’ 등 앱 누적 다운로드 수는 120만1000건을 기록했다.",
       "summary_line": "별도 앱 없이 카카오톡에서 이용할 수 있는 카카오의 ‘톡톡박사’는 누적 가입자가 123만5000명에 달했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212648?sid=105",
-      "title": "박채근 피클 대표 “컴퓨터 직접 써야 에이전트”… 정부 행사서 ‘모두...",
-      "press": "조선비즈",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797578743,
-      "published_at": "2026-12-18 16:25:43",
-      "snippet": "과학기술정보통신부가 SK텔레콤·KT·카카오와 함께 출시한 ‘모두의 AI’는 AI가 웹사이트 화면을 이미지처럼 읽고, 사람이 하듯 화면을 클릭하며 일을 처리하는 컴퓨터 유즈(Computer Use) 기능을 쓰지 않는다. 대신 협약을 맺은 기업·기관이 열어준 응용프로그램인터페이스(API)를 통해 외부 서비스를...",
-      "is_important": true,
-      "important_sentence": "과학기술정보통신부가 SK텔레콤·KT·카카오와 함께 출시한 ‘모두의 AI’는 AI가 웹사이트 화면을 이미지처럼 읽고, 사람이 하듯 화면을 클릭하며 일을 처리하는 컴퓨터 유즈(Computer Use) 기능을 쓰지 않는다.",
-      "summary_line": "대신 협약을 맺은 기업·기관이 열어준 응용프로그램인터페이스(API)를 통해 외부 서비스를..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207106",
-      "title": "LG전자, 서울대와 피지컬 AI 산학협력 MOU…SK하이닉스, 용인 클러스터 ...",
-      "press": "시사오늘",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797578478,
-      "published_at": "2026-12-18 16:21:18",
-      "snippet": "KT, 국가유공자 어르신 대상 보이스피싱 예방·AI 교육 KT는 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 AI 서비스 활용 실습 교육을 진행했다고 18일 밝혔다. 교육은 보이스피싱 예방을 중심으로 진행됐다. KT IT서포터즈 강사들은 실제...",
-      "is_important": false,
-      "summary_line": "KT, 국가유공자 어르신 대상 보이스피싱 예방·AI 교육 KT는 17일 대구 달성군 대한민국상이군경회 달성군지회에서 국가유공자 어르신 30명을 대상으로 보이스피싱 예방과 AI 서비스 활용 실습 교육을 진행했다고 18일 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065221?sid=105",
-      "title": "ETRI, AI 네이티브 시대를 대비한 ‘SW기반 네트워킹 자동화’ 기술 공유",
-      "press": "디지털타임스",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797578358,
-      "published_at": "2026-12-18 16:19:18",
-      "snippet": "올해로 세 번째를 맞은 이번 세미나는 국가연구개발사업 ‘디지털트윈 기반 네트워크 장애 예방 및 운영관리 자동화 기술개발’ 과제를 중심으로 KANI, KT, SKT, LG유플러스, 지엔텔, 넷비전텔레콤, 케이벨, 아라드네트웍스, 전남대학교가 공동협력기관으로 참여하였으며, 산·학·연 관계자 약 70여명이...",
-      "is_important": false,
-      "summary_line": "올해로 세 번째를 맞은 이번 세미나는 국가연구개발사업 ‘디지털트윈 기반 네트워크 장애 예방 및 운영관리 자동화 기술개발’ 과제를 중심으로 KANI, KT, SKT, LG유플러스, 지엔텔, 넷비전텔레콤, 케이벨, 아라드네트웍스, 전남대학교가 공동협력기관으로 참여하였으며, 산·학·연 관계자 약 70여명이..."
     }
   ]
 }
