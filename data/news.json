@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:47:46",
+  "updated_at": "2026-12-21 16:54:57",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,71 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.mediapen.com/news/view/1146270",
+      "title": "조좌진호 하나투어, 초개인화 본격화...AI 비서 예약은 숙제",
+      "press": "미디어펜",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797839572,
+      "published_at": "2026-12-21 16:52:52",
+      "snippet": "7월에는 전문 AI 에이전트 간 협업이 가능한 A2A 기반 체계로 고도화하며 사용자 환경(UX/UI)을 손질하고 카카오톡 연계 서비스를 열었으며, 8월에는 KT 마이케이티에 서비스를 탑재했다. 조 대표 리더십의 초점은 구축한 체제와 외부 트래픽을 초개인화와 실제 고객 전환이라는 사업 성과로 묶어내는 데...",
+      "is_important": false,
+      "summary_line": "7월에는 전문 AI 에이전트 간 협업이 가능한 A2A 기반 체계로 고도화하며 사용자 환경(UX/UI)을 손질하고 카카오톡 연계 서비스를 열었으며, 8월에는 KT 마이케이티에 서비스를 탑재했다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.mediapen.com/news/view/1146270",
+      "title": "조좌진호 하나투어, 초개인화 본격화...AI 비서 예약은 숙제",
+      "press": "미디어펜",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797839572,
+      "published_at": "2026-12-21 16:52:52",
+      "snippet": "맞춤형 AI 상품을 늘리고 개인정보 보호, 계약 책임 기준을 마련하는 데 방점을 찍을 것이란 관측이다. 하나투어 본사 전경./사진=하나투어 제공 21일... 7월에는 전문 AI 에이전트 간 협업이 가능한 A2A 기반 체계로 고도화하며 사용자 환경(UX/UI)을 손질하고 카카오톡 연계 서비스를 열었으며, 8월에는 KT...",
+      "is_important": false,
+      "summary_line": "맞춤형 AI 상품을 늘리고 개인정보 보호, 계약 책임 기준을 마련하는 데 방점을 찍을 것이란 관측이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376323",
+      "title": "AI 해커의 다음 표적은 우리 집 전기인가",
+      "press": "전기신문",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797839452,
+      "published_at": "2026-12-21 16:50:52",
+      "snippet": "민관합동조사 결과 KT의 초소형 기지국(펨토셀)은 모두 같은 인증서를 썼고, 범행에 쓰인 불법 기기에서는 KT 인증서와 개인키까지 나왔다. 2만2천여 명의 정보가 새어 나갔다. SK텔레콤에서는 유심정보 2696만 건이 유출됐는데, 유심 인증키가 암호화돼 있지 않았다. 두 곳 모두 암호가 깨진 것이 아니라 키...",
+      "is_important": false,
+      "summary_line": "민관합동조사 결과 KT의 초소형 기지국(펨토셀)은 모두 같은 인증서를 썼고, 범행에 쓰인 불법 기기에서는 KT 인증서와 개인키까지 나왔다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121841",
+      "title": "KT·연세의료원, 개방형 의료 AI 플랫폼 구축 착수…내년 상반기 시범 적...",
+      "press": "비즈니스플러스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797839452,
+      "published_at": "2026-12-21 16:50:52",
+      "snippet": "KT와 연세의료원은 의료 데이터를 AI가 활용할 수 있는 형태로 표준화하고 다양한 AI 서비스를 연계하는 'AI-Ready Platform'(AI 레디 플랫폼) 구축사업을... /사진=KT KT와 연세의료원이 병원 내 의료 데이터를 국제 표준에 맞춰 정비하고, 여러 기업의 인공지능(AI) 서비스를 연계하는 개방형 의료 AI 플랫폼...",
+      "is_important": false,
+      "summary_line": "KT와 연세의료원은 의료 데이터를 AI가 활용할 수 있는 형태로 표준화하고 다양한 AI 서비스를 연계하는 'AI-Ready Platform'(AI 레디 플랫폼) 구축사업을..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://sports.khan.co.kr/article/202612211646003?pt=nv",
+      "title": "‘연패 탈출’ 서울 삼성의 특명···패배를 기억할 것, 그리고 동료를...",
+      "press": "스포츠경향",
+      "reporter": "",
+      "time_text": "7분 전",
+      "published_ts": 1797839272,
+      "published_at": "2026-12-21 16:47:52",
+      "snippet": "삼성은 지난 20일 서울 잠실학생체육관에서 열린 KT와의 경기에서 82-76으로 이겼다. 이날 승리로 지난 6일 대구 한국가스공사전부터 이어진 연패에서... 20일 KT와의 경기 전에도 마찬가지였다. 김 감독은 “케렘 칸터, 크리스 맥컬러 등 외국인 선수들이 예전에는 공략당하면 밖으로 공을 빼주곤 했는데 요즘엔...",
+      "is_important": false,
+      "summary_line": "삼성은 지난 20일 서울 잠실학생체육관에서 열린 KT와의 경기에서 82-76으로 이겼다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516410",
@@ -3987,71 +4052,6 @@
       "snippet": "최근 빈발하는 개인정보유출 및 해킹 사고에 대해선 Privacy & CIR(Cyber Incident Response) 팀의 선제적인 대응이 돋보이고, 2008년부터 가동 중인 포렌식 전문팀... 화우는 대표이사 내정자이던 2019년 말 KT 퇴직 예정 임원이 KT빌딩 FM 용역 수급사업자인 KSmate의 차기 대표이사로 취임하기를 희망한다는 보고를 받고 이를...",
       "is_important": false,
       "summary_line": "최근 빈발하는 개인정보유출 및 해킹 사고에 대해선 Privacy & CIR(Cyber Incident Response) 팀의 선제적인 대응이 돋보이고, 2008년부터 가동 중인 포렌식 전문팀..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://mhnse.com/news/articleView.html?idxno=1743576",
-      "title": "오연아, T.C.I 팀 방문해 차연호와 재회…교통사고 의심 실마리 ('크래시...",
-      "press": "MHN스포츠",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797809956,
-      "published_at": "2026-12-21 08:39:16",
-      "snippet": "무대 위에서도 역량을 발휘한 오연아는 연극 '나의 아저씨'에 출연해 첫 연극 무대에 도전하며 밀도 높은 감정 연기를 선보인 바 있다. 종영까지 단 2회만을 남겨둔 '크래시 2 : 분노의 도로' 11, 12회는 21일과 오는 22일 오후 9시 55분 ENA에서 방송되며, KT 지니 TV와 디즈니+에서도 확인할 수 있다.",
-      "is_important": false,
-      "summary_line": "무대 위에서도 역량을 발휘한 오연아는 연극 '나의 아저씨'에 출연해 첫 연극 무대에 도전하며 밀도 높은 감정 연기를 선보인 바 있다."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
-      "title": "CTI 업계, 모의해킹 속속 출시 왜?... \"노이즈 거른 알맹이 보안\"",
-      "press": "보안뉴스",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797809896,
-      "published_at": "2026-12-21 08:38:16",
-      "snippet": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도... 한다\"며 \"또 다크웹에서 공유되는 해킹기법 분석해온 S2W의 경험을 바탕으로 공격자 관점에서 시나리오를 설계하고 침투를 시도한다\"고 설명했다....",
-      "is_important": false,
-      "summary_line": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.bntnews.co.kr/article/view/bnt202612210105",
-      "title": "크래시2, 종영 D-1 오연아 깜짝 등장",
-      "press": "bnt뉴스",
-      "reporter": "",
-      "time_text": "7분 전",
-      "published_ts": 1797809656,
-      "published_at": "2026-12-21 08:34:16",
-      "snippet": "총 12부작으로 OTT KT 지니TV와 디즈니+에서도 공개되는 이번 작품은 종영을 앞두고 오연아의 등장으로 새로운 사건의 실마리를 예고했다. ENA... 11회와 최종회인 12회는 각각 21일과 22일 오후 9시 55분 방송된다. KT 지니TV와 디즈니+에서도 감상할 수 있다. 사진제공=ENA '크래시2 : 분노의 도로' 영상 캡처, 프레인TPC",
-      "is_important": false,
-      "summary_line": "총 12부작으로 OTT KT 지니TV와 디즈니+에서도 공개되는 이번 작품은 종영을 앞두고 오연아의 등장으로 새로운 사건의 실마리를 예고했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.kjdaily.com/article.php?aid=1797809411695976255",
-      "title": "KIA 김도영·나성범 76홈런 합작…홍창기 효과는",
-      "press": "광주매일신문",
-      "reporter": "",
-      "time_text": "9분 전",
-      "published_ts": 1797809536,
-      "published_at": "2026-12-21 08:32:16",
-      "snippet": "KT 힐리어드(30.6%), SSG 김재환(30.3%), LG 오스틴(28.7%)이 뒤를 잇는다. 이들 10명 중 득점권 타율은 김도영(0.377)이 오스틴(0.385)에 이어 2위다. 나성범은 0.353으로 5위다. 두 선수의 득점권 성적을 합하면 19홈런 139타점이다. 솔로홈런 비중도 높다. 나성범은 31홈런 중 18개(58.1%)를 주자 없는...",
-      "is_important": false,
-      "summary_line": "KT 힐리어드(30.6%), SSG 김재환(30.3%), LG 오스틴(28.7%)이 뒤를 잇는다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307821",
-      "title": "[통신픽] SKT와 함께하는 연말…어떤 혜택 있나",
-      "press": "파이낸셜포스트",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797808707,
-      "published_at": "2026-12-21 08:18:27",
-      "snippet": "KT는 31일까지 '달달혜택'을 통해 베이커리·프랜차이즈 할인과 문화 공연 예매 혜택을 상시 운영 중이며, LG유플러스 역시 '유플투쁠'을 앞세워 이달 22일과 24일 장기고객 및 일반 가입자 대상 식음료·레저 쿠폰을 순차 배포한다. 통신 3사 모두 연간 할인 한도 폐지 이후 횟수형 혜택과 체험형 이벤트를...",
-      "is_important": false,
-      "summary_line": "KT는 31일까지 '달달혜택'을 통해 베이커리·프랜차이즈 할인과 문화 공연 예매 혜택을 상시 운영 중이며, LG유플러스 역시 '유플투쁠'을 앞세워 이달 22일과 24일 장기고객 및 일반 가입자 대상 식음료·레저 쿠폰을 순차 배포한다."
     }
   ]
 }
