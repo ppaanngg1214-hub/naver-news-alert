@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:57:53",
+  "updated_at": "2026-12-21 15:02:59",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.jbnews.com/news/articleView.html?idxno=1518693",
+      "title": "'흔들리는 선두' 안양 정관장 3연패…서울 삼성 0.5경기 차 추격",
+      "press": "중부매일",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797832857,
+      "published_at": "2026-12-21 15:00:57",
+      "snippet": "삼성이 서울 잠실학생체육관 홈 경기에서 수원 KT를 82-76으로 눌렀기 때문이다. 5연패 사슬을 끊고 삼성은 14승 8패를 만들었다. 두 외국인 선수가 나란히 더블더블을 작성했다. 케렘 칸터는 22점 14리바운드 5어시스트, 크리스 맥컬러는 19점 11리바운드 5어시스트에 블록슛 3개를 보탰다. KT는 4쿼터...",
+      "is_important": false,
+      "summary_line": "삼성이 서울 잠실학생체육관 홈 경기에서 수원 KT를 82-76으로 눌렀기 때문이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307940",
+      "title": "[통신픽] 오래 쓴 만큼 큰 혜택…KT, 장기고객 300명 스키장 초청",
+      "press": "파이낸셜포스트",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797832857,
+      "published_at": "2026-12-21 15:00:57",
+      "snippet": "KT가 지난 18일부터 20일까지 강원도 평창 모나용평에서 장기고객 100가족(총 300명)을 초청해 '12월 초대드림 스키캠프'를 열었다. 오랜 기간 자사 서비스를 유지한 고객에게 계절 스포츠와 휴양을 결합한 여가 혜택을 제공하기 위함이다. KT는 가족 단위 참가자의 편의를 높이기 위해 콘도 숙박권과 스키...",
+      "is_important": false,
+      "summary_line": "KT가 지난 18일부터 20일까지 강원도 평창 모나용평에서 장기고객 100가족(총 300명)을 초청해 '12월 초대드림 스키캠프'를 열었다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144954",
+      "title": "KT, 의료 AI 플랫폼 구축 착수…장기고객 '초대드림'으로 체감 접점도 넓...",
+      "press": "팝콘뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797832737,
+      "published_at": "2026-12-21 14:58:57",
+      "snippet": "KT가 기업간거래(B2B) 의료 인공지능(AI) 인프라 구축과 일반 소비자(B2C) 장기고객 우대 프로그램을 동시에 가동하며 플랫폼·브랜드 접점 확장에 나섰다. 21일 KT에 따르면 회사는 연세의료원과 개방형 의료 AI 생태계 조성을 위한 'AI-Ready Platform' 구축사업에 착수했다. 의료 AI 부문에서는 지난 18일...",
+      "is_important": false,
+      "summary_line": "KT가 기업간거래(B2B) 의료 인공지능(AI) 인프라 구축과 일반 소비자(B2C) 장기고객 우대 프로그램을 동시에 가동하며 플랫폼·브랜드 접점 확장에 나섰다."
+    },
     {
       "keyword": "KT",
       "url": "https://news.dealsitetv.com/articles/180322",
@@ -4019,45 +4058,6 @@
       "snippet": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다. SK는 이 한 방으로 소노의 거센 추격을 뿌리치고 72대 69로 이겨 2연승을 달렸습니다. 칸터가 22점에 리바운드 14개로 더블-더블을 기록한 삼성은 KT를 82대 76으로 꺾고 5연패에서 벗어났습니다. (영상편집 : 황지영)",
       "is_important": false,
       "summary_line": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.chosun.com/sports/basketball/2026/12/20/XK6OAHBGQFGLHBHINPD5CT6RMA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "title": "삼성, KT 잡고 5연패 사슬 끊었다",
-      "press": "조선일보",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1797762092,
-      "published_at": "2026-12-20 19:21:32",
-      "snippet": "선두 정관장에 승차 0.5경기로 추격...SK는 소노 뿌리쳐 3줄 요약 ㆍ삼성, KT 82대76 제압 5연패 탈출 ㆍ칸터·맥컬러 41점 25리바운드 합작 ㆍSK, 소노 72대69 꺾고 3위 유지 서울 삼성이 5연패 사슬을 끊었다. 20일 잠실학생체육관에서 수원 KT를 82대76으로 제친 2위 삼성(14승 8패)은 선두 안양 정관장...",
-      "is_important": false,
-      "summary_line": "선두 정관장에 승차 0.5경기로 추격...SK는 소노 뿌리쳐 3줄 요약 ㆍ삼성, KT 82대76 제압 5연패 탈출 ㆍ칸터·맥컬러 41점 25리바운드 합작 ㆍSK, 소노 72대69 꺾고 3위 유지 서울 삼성이 5연패 사슬을 끊었다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://sports.khan.co.kr/article/202612201912003?pt=nv",
-      "title": "5연패 끝에 되찾은 ‘9연승 돌풍’의 모습···삼성, KT에 82-76 승리[스...",
-      "press": "스포츠경향",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797761618,
-      "published_at": "2026-12-20 19:13:38",
-      "snippet": "삼성은 20일 서울 잠실학생체육관에서 열린 KT와의 경기에서 82-76으로 이겼다. 삼성은 이번 시즌 KT 상대로 전승을 거두고 있다. 이날 승리로 삼성은 6연패에서 탈출했다. 14승 8패를 기록한 삼성은 1위 안양 정관장을 0.5경기 차이로 추격했다. 칸터는 22득점 14리바운드 5어시스트를 기록했다. 크리스 맥컬러가...",
-      "is_important": false,
-      "summary_line": "삼성은 20일 서울 잠실학생체육관에서 열린 KT와의 경기에서 82-76으로 이겼다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sportschosun.com/basketball/2026-12-20/202612200100117860009042",
-      "title": "[현장인터뷰] 주말 충격 2연패. KT 문경은 감독의 진단 \"다음 주 하윤기...",
-      "press": "스포츠조선",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797760828,
-      "published_at": "2026-12-20 19:00:28",
-      "snippet": "SK를 잡을 때까지만 해도 KT는 상승세를 타는 것처럼 보였다. 하지만, 주말 2연전 완패를 했다. KT는 여전히 조직적 힘이 부족했다. KT 문경은 감독은 \"2가지 패인이 있다. 공격의 효율성이 떨어졌다. 1, 2쿼터에 수비 효율이 좋지 않았다. 빨리 정돈해서 중위권 싸움부터 차근차근 하도록 하겠다\"고 했다. KT는...",
-      "is_important": false,
-      "summary_line": "SK를 잡을 때까지만 해도 KT는 상승세를 타는 것처럼 보였다."
     }
   ]
 }
