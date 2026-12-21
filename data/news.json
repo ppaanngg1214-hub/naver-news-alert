@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:57:33",
+  "updated_at": "2026-12-21 13:02:30",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.catchnews.kr/news/articleView.html?idxno=131794",
+      "title": "\"아동·청소년 연령·성장단계별 맞춤교육\" 케이뱅크 '미래준비 프로그...",
+      "press": "CATCH NEWS",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797825449,
+      "published_at": "2026-12-21 12:57:29",
+      "snippet": "케이뱅크가 지난 19일 서울 마포구 소재 아동양육시설 삼동보이스타운에서 KT그룹희망나눔재단과 '미래준비 프로그램'을 진행했다. [사진 케이뱅크] 케이뱅크가 KT그룹희망나눔재단과 함께 지난 12일과 19일 아동양육시설 아동·청소년의 성장과 자립을 지원하는 '미래준비 프로그램'을 실시했다. 회사...",
+      "is_important": false,
+      "summary_line": "케이뱅크가 지난 19일 서울 마포구 소재 아동양육시설 삼동보이스타운에서 KT그룹희망나눔재단과 '미래준비 프로그램'을 진행했다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/001/0016511381?sid=105",
@@ -4060,19 +4073,6 @@
       "is_important": true,
       "important_sentence": "모두의 AI는 SK텔레콤·KT·카카오가 각각 이끄는 3개 컨소시엄이 국내 AI 모델로 만든 서비스를 하나의 공동 브랜드로 묶은 것이다.",
       "summary_line": "SK텔레콤의 '에이닷올', 카카오의 '톡톡박사', KT의 '이음큐브'가 각각 전화·문자, 카카오톡, TV와 포털 같은 접점으로 서비스한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900916&plink=ORI&cooper=NAVER",
-      "title": "스펠맨 날았다…올시즌 최다 '3점포 8방'",
-      "press": "SBS",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797680948,
-      "published_at": "2026-12-19 20:49:08",
-      "snippet": "연속으로 몰아치며 경기를 연장전으로 끌고 가 힘겹게 2점 차 승리를 거뒀습니다. SK 워니는 26득점 15리바운드 10어시스트로 개인 통산 10번째 트리플 더블을 달성해 통산 최다 기록과 타이를 이뤘습니다. LG는 유기상의 23득점 활약을 앞세워 KT를 101대 90으로 꺾고 4연승을 달렸습니다. (영상편집 : 박기덕)",
-      "is_important": false,
-      "summary_line": "연속으로 몰아치며 경기를 연장전으로 끌고 가 힘겹게 2점 차 승리를 거뒀습니다."
     }
   ]
 }
