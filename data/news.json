@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:32:32",
+  "updated_at": "2026-12-21 16:38:06",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,45 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121838",
+      "title": "양승조 한국수자원공사 사장, 지천댐 예정지 방문…용수·홍수 대응 점...",
+      "press": "비즈니스플러스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797838561,
+      "published_at": "2026-12-21 16:36:01",
+      "snippet": "/사진=KT 승조 한국수자원공사(K-water) 사장이 충남 청양·부여 일대 지천댐 건설 예정지를 찾아 사업 추진 상황과 현장 여건을 점검했다. 충남 서부권의 용수 공급 기반을 확충하고 홍수 대응 능력을 높이는 동시에 지역 주민에게 미칠 영향을 함께 살피겠다는 취지다. 21일 한국수자원공사에 따르면 양 사장은...",
+      "is_important": false,
+      "summary_line": "KT 승조 한국수자원공사(K-water) 사장이 충남 청양·부여 일대 지천댐 건설 예정지를 찾아 사업 추진 상황과 현장 여건을 점검했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.hankookilbo.com/news/article/A2026122115060004724?did=NA",
+      "title": "박동원, 최대 50억 원에 두산행... 단일 시즌 FA 최고액 풀렸다",
+      "press": "한국일보",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797838561,
+      "published_at": "2026-12-21 16:36:01",
+      "snippet": "이날 앞서 배정대는 원소속팀 KT와 3년 최대 14억 원(계약금 3억 원·연봉 6억 원·인센티브 5억 원)에 계약한 뒤 곧바로 두산으로 트레이드됐다. KT는 배정대를 보내는 대가로 두산에서 포수 김기연(29)과 외야수 천현재(27)를 받았다. 두산은 배정대가 KT와 맺은 FA 계약을 그대로 승계한다. 2014년 2차...",
+      "is_important": false,
+      "summary_line": "이날 앞서 배정대는 원소속팀 KT와 3년 최대 14억 원(계약금 3억 원·연봉 6억 원·인센티브 5억 원)에 계약한 뒤 곧바로 두산으로 트레이드됐다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143097",
+      "title": "KT, 연세의료원과 '개방형 의료 AI 생태계' 구축 본격화",
+      "press": "뉴스락",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797838441,
+      "published_at": "2026-12-21 16:34:01",
+      "snippet": "KT는 연세의료원과 의료 데이터 표준화 기반의 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다. 양 기관은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI-Ready Platform' 구축사업 공동 출범식을 열었다. 행사에는 김봉균 KT 엔터프라이즈부문장과 금기창 연세의료원장을 비롯해...",
+      "is_important": false,
+      "summary_line": "KT는 연세의료원과 의료 데이터 표준화 기반의 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372567",
@@ -4014,45 +4053,6 @@
       "is_important": true,
       "important_sentence": "SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사...",
       "summary_line": "지난 17일에는 우리은행에서 제휴 서비스 신청인과 직원 등의 개인정보 1만4175건이 유출된 사실이 확인되면서 4대 시중은행이 모두 피해를 입었다...."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901957&plink=ORI&cooper=NAVER",
-      "title": "'슈퍼루키' 이주영 '펄펄'…가스공사 5연승",
-      "press": "SBS",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797806670,
-      "published_at": "2026-12-21 07:44:30",
-      "snippet": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다. SK는 이 한 방으로 소노의 거센 추격을 뿌리치고 72:69로 이겨 2연승을 달렸습니다. 칸터가 22점에 리바운드 14개로 더블-더블을 기록한 삼성은 KT를 82:76으로 꺾고 5연패에서 벗어났습니다. (영상편집 : 황지영)",
-      "is_important": false,
-      "summary_line": "경기 종료 23초를 남기고 SK의 21살 신인 고찬유가 결정적인 점프슛을 꽂아 넣습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.osen.co.kr/article/G1112925704",
-      "title": "'68억' 키움도 돈 쓰는 판국인데…롯데는 언제까지 '170억 실패'의 기억...",
-      "press": "OSEN",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797806425,
-      "published_at": "2026-12-21 07:40:25",
-      "snippet": "연봉 합계 6위지만 지난 겨울, 김현수(3년 50억 원), 최원준(4년 48억 원), 한승택(4년 10억 원)을 영입해 대대적인 투자를 감행한 KT는 정규시즌 우승으로 투자를 보상 받았다. 이제는 너나할 것 없이 공격적인 보강을 준비한다. SSG는 구자욱과 8년 308억 원이라는 핵폭탄급 계약을 성사시켰고 KIA도 홍창기와 4년...",
-      "is_important": false,
-      "summary_line": "연봉 합계 6위지만 지난 겨울, 김현수(3년 50억 원), 최원준(4년 48억 원), 한승택(4년 10억 원)을 영입해 대대적인 투자를 감행한 KT는 정규시즌 우승으로 투자를 보상 받았다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516107",
-      "title": "이익 90% 이상 미국에 신고…구글 조세 회피 논란 다시 불붙었다",
-      "press": "핀포인트뉴스",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797806305,
-      "published_at": "2026-12-21 07:38:25",
-      "snippet": "클라우드 분야에서는 삼성SDS와 KT가 관련 기업으로 꼽힌다. 글로벌 클라우드 기업에 대한 규제와 과세가 강화되면 기업들이 데이터 관리와 서비스 운영 측면에서 국내 사업자를 검토할 가능성이 있기 때문이다. 다만 이번 세무 보고서 공개만으로 국내 기업의 실적 개선을 직접 연결하기는 어렵다. 실제 수혜...",
-      "is_important": false,
-      "summary_line": "클라우드 분야에서는 삼성SDS와 KT가 관련 기업으로 꼽힌다."
     }
   ]
 }
