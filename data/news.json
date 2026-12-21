@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:52:24",
+  "updated_at": "2026-12-21 11:54:03",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.techholic.co.kr/news/articleView.html?idxno=224150",
+      "title": "KT, 사업의 본질을 혁신하는 미래 신성장사업에 투자와 기술 집중",
+      "press": "테크홀릭",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797821523,
+      "published_at": "2026-12-21 11:52:03",
+      "snippet": "KT만큼 전국에 풍부한 인프라를 갖춘 기업도 드물다. 통신으로 시작한 이 기업의 최근 사업 구조 혁신이 눈부시다. 전국 3500개 통신국사가... 통신 넘어 AI로… 인프라 투자 공식 바꾼 KT의 승부수 AI 전환 경쟁이 거세지면서 대규모 데이터센터를 새로 짓는 데 따른 전력과 부지, 막대한 투자비 부담이...",
+      "is_important": false,
+      "summary_line": "KT만큼 전국에 풍부한 인프라를 갖춘 기업도 드물다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126681",
@@ -4055,19 +4068,6 @@
       "snippet": "직전 15일 KT전이 대표적일 터. 상대 빅맨까지 적극적으로 달라붙는 압박 수비에 고전했다. 22분45초 동안 4점 2어시스트에 그쳤다. 실책은 3개를 범했다.... KT전 이후 이틀간 같은 상황에 대비한 훈련을 진행했다는 설명이다. 사진=KBL 제공 성장통을 겪는 제자를 바라보는 시선은 여전히 따뜻하다. 전 감독은...",
       "is_important": false,
       "summary_line": "직전 15일 KT전이 대표적일 터."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=132702",
-      "title": "상대 전력 이탈에도 정신 집중 강조한 SK 전희철 감독 \"방심하지 않는 ...",
-      "press": "루키",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797656312,
-      "published_at": "2026-12-19 13:58:32",
-      "snippet": "직전 KT와의 경기에서 17점 차 패배를 당하며 분위기 반전이 필요한 SK다. 더군다나 이번 상대는 함께 치열한 중상위권 경쟁을 벌이고 있는 DB이기 때문에... 지난 경기 SK는 KT에게 무수한 턴오버를 허용하며 17점 차 대패를 당했다. 특히 김낙현과 고찬유 방면의 헷지 수비에 제대로 대처하지 못했기에 전희철...",
-      "is_important": false,
-      "summary_line": "직전 KT와의 경기에서 17점 차 패배를 당하며 분위기 반전이 필요한 SK다."
     }
   ]
 }
