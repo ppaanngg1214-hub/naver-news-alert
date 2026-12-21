@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:46:05",
+  "updated_at": "2026-12-22 07:56:54",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.slist.kr/news/articleView.html?idxno=791516",
+      "title": "'크래시2' 허성태, 아내 뺑소니범 앞에서 총 내렸다",
+      "press": "싱글리스트",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797893454,
+      "published_at": "2026-12-22 07:50:54",
+      "snippet": "T.C.I는 사고 처리를 도운 보험 사정사를 체포했다. 정호운송을 찾은 차연호와 민소희가 수상한 직원을 뒤쫓던 중 이 직원이 차연호에게 흉기를 휘두르면서 11회가 끝났다. '크래시2 : 분노의 도로' 최종회는 22일 밤 9시 55분 ENA에서 방송된다. KT 지니TV와 디즈니+에서도 볼 수 있다.",
+      "is_important": false,
+      "summary_line": "T.C.I는 사고 처리를 도운 보험 사정사를 체포했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.bntnews.co.kr/article/view/bnt202612220044",
@@ -4050,19 +4063,6 @@
       "snippet": "KT와 연세의료원이 의료 데이터를 인공지능(AI)이 활용할 수 있도록 표준화하고 다양한 AI서비스를 안전하게 연계하는 '개방형 의료AI 생태계' 구축을... 이날 KT는 AI레디 플랫폼의 구성과 단계별 구축 계획을, 연세의료원은 의료AX 추진 배경과 방향성올 공유했다. AI기술이 발전하면서 진료 기록과 검사 결과...",
       "is_important": false,
       "summary_line": "KT와 연세의료원이 의료 데이터를 인공지능(AI)이 활용할 수 있도록 표준화하고 다양한 AI서비스를 안전하게 연계하는 '개방형 의료AI 생태계' 구축을..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/21/2026122180069.html",
-      "title": "KT·연세의료원, 'AI-레디 플랫폼' 출범...개방형 의료 생태계 시동",
-      "press": "디지틀조선TV",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797818424,
-      "published_at": "2026-12-21 11:00:24",
-      "snippet": "KT와 연세의료원은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI-레디 플랫폼' 구축사업 공동 출범식을 열었다고 21일 밝혔다. 지난 8월 두 기관이 맺은 의료 데이터 고도화 업무협약이 넉 달 만에 실제 플랫폼 구축 단계로 넘어간 것이다. 이날 행사에는 김봉균 KT 엔터프라이즈부문장과 금기창...",
-      "is_important": false,
-      "summary_line": "KT와 연세의료원은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI-레디 플랫폼' 구축사업 공동 출범식을 열었다고 21일 밝혔다."
     }
   ]
 }
