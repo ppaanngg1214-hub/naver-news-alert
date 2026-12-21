@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:27:55",
+  "updated_at": "2026-12-21 13:32:35",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204596",
+      "title": "[더밸류 브리핑] 오늘의 은행 소식...NH농협은행·케이뱅크",
+      "press": "더밸류뉴스",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797827430,
+      "published_at": "2026-12-21 13:30:30",
+      "snippet": "또 케이뱅크가 KT그룹희망나눔재단과 함께 아동양육시설 아동·청소년의 자립을 돕는 ‘미래준비 프로그램’을 진행했다. ◆ NH농협은행, 콜센터 서비스... ◆ 케이뱅크, 아동·청소년 자립 지원 ‘미래준비 프로그램’ 진행 케이뱅크(은행장 최우형)가 KT그룹희망나눔재단(이사장 정명곤)과 함께...",
+      "is_important": false,
+      "summary_line": "또 케이뱅크가 KT그룹희망나눔재단과 함께 아동양육시설 아동·청소년의 자립을 돕는 ‘미래준비 프로그램’을 진행했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=841621",
+      "title": "[기업경쟁력]KT, 개방형 의료 AI 생태계 진출 본격화…연세의료원과 플...",
+      "press": "NSP통신",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797827310,
+      "published_at": "2026-12-21 13:28:30",
+      "snippet": "국제 표준으로 의료 데이터 연계…2027년 상반기 병원 업무·연구에 AI 에이전트 시범 적용 KT(030200)가 연세의료원과 ‘AI-Ready Platform’ 구축에... KT와 연세의료원은 2027년 상반기까지 의료 데이터 연계 기반을 단계적으로 구축하고 병원 업무와 연구를 지원하는 AI 에이전트를 시범 적용할 예정이다....",
+      "is_important": false,
+      "summary_line": "국제 표준으로 의료 데이터 연계…2027년 상반기 병원 업무·연구에 AI 에이전트 시범 적용 KT(030200)가 연세의료원과 ‘AI-Ready Platform’ 구축에..."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/015/0005367994?sid=105",
@@ -4048,33 +4074,6 @@
       "snippet": "1순위는 수원 KT의 몫이었다. 하지만 현대모비스가 2순위를 챙겼다. 현장에 있던 현대모비스 관계자는 주먹을 불끈 쥐었다. “5순위 후보까지 즉시전력감이다. 4순위 이내의 선수는 더 큰 영향력을 미칠 수 있다”는 평가가 지배적이었기 때문. 현대모비스는 2순위로 김승우(193cm F)를 선발했다. 김승우는...",
       "is_important": false,
       "summary_line": "1순위는 수원 KT의 몫이었다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087729",
-      "title": "성주군 대중교통 이용객 32% 증가… 전기저상버스 도입 확대",
-      "press": "뉴스클레임",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797720388,
-      "published_at": "2026-12-20 07:46:28",
-      "snippet": "희망약국 사거리에서 성주전통시장 일원, 옛 성주군민종합회관에서 KT 성주지사 앞, 성주초등학교 사거리에서 별의별문화마당, 초전면 초전중학교 사거리에서 초전중앙의원 등 4개 구간의 주정차 선을 현장 여건에 맞게 조정했다. 무조건적인 단속보다는 전통시장과 상가 이용객의 접근성을 고려해 지역...",
-      "is_important": true,
-      "summary_line": "희망약국 사거리에서 성주전통시장 일원, 옛 성주군민종합회관에서 KT 성주지사 앞, 성주초등학교 사거리에서 별의별문화마당, 초전면 초전중학교 사거리에서 초전중앙의원 등 4개 구간의 주정차 선을 현장 여건에 맞게 조정했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111287",
-      "title": "'내 손안의 AI 비서' 춘추전국시대…오픈AI·피클부터 네이버·카카오까...",
-      "press": "더구루",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797719577,
-      "published_at": "2026-12-20 07:32:57",
-      "snippet": "◇ 정부·SKT·KT·카카오 연합 '모두의 AI' 출격 글로벌 빅테크의 공세에 맞서 국내에서는 정부와 통신·플랫폼 업계가 손을 잡았다. 정부는 15일 SK텔레콤과 KT, 카카오 컨소시엄을 통해 대국민 AI 서비스 '모두의 AI'를 출시했다. 국내에서 개발한 AI 모델을 기반으로 국민 누구나 일상에서 AI 서비스를 이용할 수...",
-      "is_important": true,
-      "important_sentence": "◇ 정부·SKT·KT·카카오 연합 '모두의 AI' 출격 글로벌 빅테크의 공세에 맞서 국내에서는 정부와 통신·플랫폼 업계가 손을 잡았다.",
-      "summary_line": "정부는 15일 SK텔레콤과 KT, 카카오 컨소시엄을 통해 대국민 AI 서비스 '모두의 AI'를 출시했다."
     }
   ]
 }
