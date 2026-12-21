@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 08:30:34",
+  "updated_at": "2026-12-22 08:41:09",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://m.sports.naver.com/basketball/article/065/0000306631",
+      "title": "[기록] ‘역대 6번째 2경기 연속 트리플더블’ 마레이, KBL 유일한 기록...",
+      "press": "점프볼",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797896289,
+      "published_at": "2026-12-22 08:38:09",
+      "snippet": "마레이는 지난 19일 수원 KT와 맞대결에서도 17점 23리바운드 10어시스트로 트리플더블을 기록했다. 이날까지 2경기 연속 트리플더블이다. 이는 허재와 앨버트 화이트, 크리스 윌리엄스 2회, 자밀 워니에 이어 KBL 통산 6번째 2경기 연속 트리플더블 기록이다. 화이트의 기록은 밀어주기 경기가 포함되어...",
+      "is_important": false,
+      "summary_line": "마레이는 지난 19일 수원 KT와 맞대결에서도 17점 23리바운드 10어시스트로 트리플더블을 기록했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.newscj.com/news/articleView.html?idxno=3459461",
@@ -4050,19 +4063,6 @@
       "snippet": "연세의료원이 KT와 함께 의료 데이터를 인공지능(AI)이 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축에 나선다. 연세의료원과 KT는 지난 18일 연세의료원 은명대강당에서 'AI-Ready Platform' 구축사업 공동 출범식을 개최했다. 행사에는 금기창...",
       "is_important": false,
       "summary_line": "연세의료원이 KT와 함께 의료 데이터를 인공지능(AI)이 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축에 나선다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.inthenews.co.kr/news/article.html?no=96184",
-      "title": "KT-연세의료원, ‘AI-Ready 플랫폼’ 본격화…개방형 의료 AI 생태계 구축",
-      "press": "인더뉴스",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797818680,
-      "published_at": "2026-12-21 11:04:40",
-      "snippet": "기자ㅣKT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축에 나선다고 21일 밝혔습니다. ﻿ KT와 연세의료원은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI-Ready 플랫폼' 구축사업 공동 출범식을 개최했습니다. 양...",
-      "is_important": false,
-      "summary_line": "기자ㅣKT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축에 나선다고 21일 밝혔습니다."
     }
   ]
 }
