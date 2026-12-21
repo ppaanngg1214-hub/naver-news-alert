@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 10:17:32",
+  "updated_at": "2026-12-21 10:22:28",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411494",
+      "title": "KT-연세의료원, 'AI-레디 플럿폼' 구축 착수…개방형 의료 AI 생태계 첫발",
+      "press": "테크월드",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797816027,
+      "published_at": "2026-12-21 10:20:27",
+      "snippet": "KT가 연세의료원과 함께 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다. KT와 연세의료원은 지난 18일 'AI-레디 플랫폼(AI-Ready Platform)' 구축사업 공동 출범식을 개최했다. 이날 KT는 AI-레디 플랫폼의...",
+      "is_important": false,
+      "summary_line": "KT가 연세의료원과 함께 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160355",
+      "title": "KT·연세의료원, 의료 데이터 AI 활용 기반 구축… 개방형 플랫폼 공동 ...",
+      "press": "Korea IT Times",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797815907,
+      "published_at": "2026-12-21 10:18:27",
+      "snippet": "KT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다/ KT 제공 병원에 축적된 방대한 의료정보를 인공지능(AI)이 효과적으로 활용할 수 있는 기반을 마련하기 위해 KT와 연세의료원이 손을 잡았다. 의료...",
+      "is_important": false,
+      "summary_line": "KT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다/ KT 제공 병원에 축적된 방대한 의료정보를 인공지능(AI)이 효과적으로 활용할 수 있는 기반을 마련하기 위해 KT와 연세의료원이 손을 잡았다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.livebiz.today/news/articleView.html?idxno=207848",
@@ -4064,33 +4090,6 @@
       "is_important": true,
       "important_sentence": "SK텔레콤·KT·카카오 등 모두의 AI에 참여한 기업은 고객센터 등을 통해 접수된 오류는 물론, 언론과 온라인에서 제기되는 사항도 상시 점검해 신속히 개선하고 있다.",
       "summary_line": "연산이나 논리 추론, 우리 역사·문화 관련 질문 등에 부정확한 답변을 한다는 지적과 관련해서도, 3개 컨소시엄은 신뢰도 높은 국내..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://byline.network/?p=9004111222632634",
-      "title": "‘모두의 AI’ 출시 사흘간 하루 평균 203만명 접속…실제 질문 이용자...",
-      "press": "바이라인네트워크",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797591262,
-      "published_at": "2026-12-18 19:54:22",
-      "snippet": "모두의 AI는 SK텔레콤의 ‘에이닷올’, KT의 ‘이음큐브’, 카카오의 ‘톡톡박사’ 등 3개 서비스로 구성됐다. 누적 앱 다운로드 수는 120만1000건으로... KT는 이음큐브 iOS 앱에서 PASS 본인인증 시 발생하던 앱 간 연결 오류를 수정하고 새 버전을 배포했다. 이용자들의 활용 사례도 접수되고 있다....",
-      "is_important": true,
-      "important_sentence": "모두의 AI는 SK텔레콤의 ‘에이닷올’, KT의 ‘이음큐브’, 카카오의 ‘톡톡박사’ 등 3개 서비스로 구성됐다.",
-      "summary_line": "누적 앱 다운로드 수는 120만1000건으로..."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216861",
-      "title": "KT, 보이스피싱 예방부터 AI 활용까지…국가유공자 어르신 디지털 교육...",
-      "press": "더퍼스트",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1797590558,
-      "published_at": "2026-12-18 19:42:38",
-      "snippet": "사진=KT KT가 국가유공자 어르신들의 금융사기 피해를 예방하고 디지털 서비스 활용 능력을 높이기 위한 교육에 나섰다. 실제 보이스피싱 피해 사례를 활용한 예방교육과 인공지능(AI) 서비스 실습을 통해 고령층이 일상에서 디지털 기술을 안전하고 편리하게 이용할 수 있도록 지원한다. KT는 지난 17일 대구...",
-      "is_important": false,
-      "summary_line": "KT가 국가유공자 어르신들의 금융사기 피해를 예방하고 디지털 서비스 활용 능력을 높이기 위한 교육에 나섰다."
     }
   ]
 }
