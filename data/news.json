@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:22:32",
+  "updated_at": "2026-12-21 16:27:42",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,73 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372567",
+      "title": "KT·연세의료원, '개방형 의료 AI 생태계' 구축 협력",
+      "press": "파이낸셜투데이",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797837997,
+      "published_at": "2026-12-21 16:26:37",
+      "snippet": "KT가 연세의료원과 함께 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다. KT와 연세의료원은 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI-Ready 플랫폼' 구축사업 공동 출범식을 개최했다. 이번 출범식은 지난...",
+      "is_important": false,
+      "summary_line": "KT가 연세의료원과 함께 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065565?sid=105",
+      "title": "AI 에이전트 열풍에…스마트폰 조작 오픈소스 쏟아졌다",
+      "press": "디지털타임스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797837877,
+      "published_at": "2026-12-21 16:24:37",
+      "snippet": "SK텔레콤과 카카오, KT는 정부의 ‘모두의 AI’ 사업을 통해 에이전트 기능을 고도화해 나갈 방침이다. 기존 생성형 AI가 질문에 답하거나 정보를 제공하는 데 초점을 맞췄다면, 최근에는 이용자의 요청에 따라 실제 작업을 수행하는 에이전트로 활용 범위가 넓어지는 추세다. 다만 AI 에이전트가 이용자를...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤과 카카오, KT는 정부의 ‘모두의 AI’ 사업을 통해 에이전트 기능을 고도화해 나갈 방침이다.",
+      "summary_line": "기존 생성형 AI가 질문에 답하거나 정보를 제공하는 데 초점을 맞췄다면, 최근에는 이용자의 요청에 따라 실제 작업을 수행하는 에이전트로 활용 범위가 넓어지는 추세다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.metroseoul.co.kr/article/20261221500861",
+      "title": "통신 3사, 고객 잡기 총력…멤버십·로밍 혜택 경쟁 치열",
+      "press": "메트로신문",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797837877,
+      "published_at": "2026-12-21 16:24:37",
+      "snippet": "21일 통신업계에 따르면 SK텔레콤·KT·LG유플러스는 연말을 맞아 멤버십 할인과 로밍 상품 혜택을 확대하고 있다. SK텔레콤은 오는 31일까지 T 멤버십 VIP... KT는 이달 장기고객을 대상으로 강원도 모나용평에서 스키캠프 행사를 진행했다. 올해는 특히 응모한 고객에게도 혜택이 돌아갈 수 있도록 모나용평 제휴...",
+      "is_important": false,
+      "summary_line": "21일 통신업계에 따르면 SK텔레콤·KT·LG유플러스는 연말을 맞아 멤버십 할인과 로밍 상품 혜택을 확대하고 있다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065565?sid=105",
+      "title": "AI 에이전트 열풍에…스마트폰 조작 오픈소스 쏟아졌다",
+      "press": "디지털타임스",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797837877,
+      "published_at": "2026-12-21 16:24:37",
+      "snippet": "SK텔레콤과 카카오, KT는 정부의 ‘모두의 AI’ 사업을 통해 에이전트 기능을 고도화해 나갈 방침이다. 기존 생성형 AI가 질문에 답하거나 정보를... 스마트폰에는 금융·결제 정보와 개인정보 등 민감한 데이터가 담겨 있는 만큼 AI 에이전트에 부여하는 접근 권한과 실행 범위를 관리하는 것이 중요하다는...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤과 카카오, KT는 정부의 ‘모두의 AI’ 사업을 통해 에이전트 기능을 고도화해 나갈 방침이다.",
+      "summary_line": "기존 생성형 AI가 질문에 답하거나 정보를..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.dailian.co.kr/news/view/1729986/?sc=Naver",
+      "title": "‘양의지 있는데’ 구자욱 놓친 두산, 박동원 영입 기대효과는?",
+      "press": "데일리안",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797837757,
+      "published_at": "2026-12-21 16:22:37",
+      "snippet": "두산은 양의지의 백업 포수 역할을 맡았던 김기연을 이날 오전 KT와 2:1 트레이드를 통해 내보내며 박동원을 위한 자리를 마련했다. 박동원은 일발 장타력을 갖춘 포수자원이다. 올해 타율 0.225 14홈런으로 다소 주춤했지만, 2023시즌부터 LG 유니폼을 입고 3년 연속 20홈런 이상을 때려냈다. 국내에서 가장 넓은...",
+      "is_important": false,
+      "summary_line": "두산은 양의지의 백업 포수 역할을 맡았던 김기연을 이날 오전 KT와 2:1 트레이드를 통해 내보내며 박동원을 위한 자리를 마련했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.g-enews.com/view.php?ud=2026122115223262593d7a510102_1",
@@ -3986,71 +4053,6 @@
       "snippet": "클라우드 분야에서는 삼성SDS와 KT가 관련 기업으로 꼽힌다. 글로벌 클라우드 기업에 대한 규제와 과세가 강화되면 기업들이 데이터 관리와 서비스 운영 측면에서 국내 사업자를 검토할 가능성이 있기 때문이다. 다만 이번 세무 보고서 공개만으로 국내 기업의 실적 개선을 직접 연결하기는 어렵다. 실제 수혜...",
       "is_important": false,
       "summary_line": "클라우드 분야에서는 삼성SDS와 KT가 관련 기업으로 꼽힌다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743731&ref=A",
-      "title": "창단 첫해 7만 관중…성적도 흥행도 잡았다",
-      "press": "KBS",
-      "reporter": "",
-      "time_text": "28분 전",
-      "published_ts": 1797806064,
-      "published_at": "2026-12-21 07:34:24",
-      "snippet": "KBO 신인 드래프트에서 KT의 지명을 받았습니다. 울산웨일즈 소속 선수로는 처음입니다. [김동진/울산웨일즈 단장 : \"앞으로도 더 많은 선수들이 그런 기회를 부여받을 수 있을 것으로 생각이 됩니다. 이 선수들이 울산 출신으로서 KBO에서 활약하고, 또 그럼으로써 울산 시민들이 자긍심을 느끼고 있고….\"] 울산...",
-      "is_important": false,
-      "summary_line": "KBO 신인 드래프트에서 KT의 지명을 받았습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723165",
-      "title": "[2026결산②/통신] 5G '단독모드' 시대...수익모델 고도화 숙제로",
-      "press": "디지털투데이",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797805826,
-      "published_at": "2026-12-21 07:30:26",
-      "snippet": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다. 2019년 우리나라가 세계 최초로 5G를 상용화한... KT도 기업 전용 보안 서비스 등 기업간거래(B2B) 영역에서 SA 활용도를 높이고 있다. 정부도 기존 망 중립성 원칙을 유지하면서 별도의 품질 보장이...",
-      "is_important": false,
-      "summary_line": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121769",
-      "title": "[2026 통신사 성적표/①]SKT, 해킹 수습 넘어 AI 성과 입증해야…정재헌...",
-      "press": "비즈니스플러스",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797805826,
-      "published_at": "2026-12-21 07:30:26",
-      "snippet": "오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할 서비스 안정성은 지속적으로 검증해야 할 부분이다. 결국 AI 사업의 평가는 투자 규모나 서비스 출시 숫자가 아니라 실제 매출과 이익으로 결정된다....",
-      "is_important": false,
-      "summary_line": "오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할 서비스 안정성은 지속적으로 검증해야 할 부분이다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121769",
-      "title": "[2026 통신사 성적표/①]SKT, 해킹 수습 넘어 AI 성과 입증해야…정재헌...",
-      "press": "비즈니스플러스",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797805826,
-      "published_at": "2026-12-21 07:30:26",
-      "snippet": "[편집자주] SK텔레콤(SKT)이 대규모 해킹 사고 이후 통신 본업의 실적 회복에 성공했지만, 개인정보 유출로 훼손된 고객 신뢰를 완전히 회복하지 못한... 오후 들어 서비스가 정상화됐지만, 동시 출시된 KT와 카카오의 서비스에서도 일시적인 장애가 나타났다는 점을 감안하더라도 대규모 이용자를 감당할...",
-      "is_important": false,
-      "summary_line": "[편집자주] SK텔레콤(SKT)이 대규모 해킹 사고 이후 통신 본업의 실적 회복에 성공했지만, 개인정보 유출로 훼손된 고객 신뢰를 완전히 회복하지 못한..."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723165",
-      "title": "[2026결산②/통신] 5G '단독모드' 시대...수익모델 고도화 숙제로",
-      "press": "디지털투데이",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797805826,
-      "published_at": "2026-12-21 07:30:26",
-      "snippet": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다. 2019년 우리나라가 세계 최초로 5G를 상용화한... 과기정통분,ㄴ 개인정보 유출과 신분증 위·변조 등을 통한 명의도용 및 대포폰 개통을 막기 위해 본인확인 절차를 강화했다. 생체정보 활용에 대한...",
-      "is_important": false,
-      "summary_line": "지난 2021년 7월 KT에 이어 올해 11월30일 LG유플러스, 12월 1일 SK텔레콤이 각각 5G SA 상용 서비스에 돌입했다."
     }
   ]
 }
