@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:18:02",
+  "updated_at": "2026-12-21 18:22:37",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207165",
+      "title": "LG CNS, 가트너 피지컬 AI 보고서에 국내 유일 등재…LG전자 '멀티 브이...",
+      "press": "시사오늘",
+      "reporter": "",
+      "time_text": "1분 전",
+      "published_ts": 1797844897,
+      "published_at": "2026-12-21 18:21:37",
+      "snippet": "KT, 장기고객 100가족 초청 '초대드림 스키캠프' 진행 KT는 지난 18일부터 20일까지 강원도 모나용평에서 장기고객 100가족, 총 300명을 초청해 '12월 초대드림 스키캠프'를 진행했다고 21일 밝혔다. 행사는 오래 KT를 이용해 온 고객에게 감사를 전하는 취지로 마련됐다. 참여 가족에게는 콘도 숙박권과 스키...",
+      "is_important": false,
+      "summary_line": "KT, 장기고객 100가족 초청 '초대드림 스키캠프' 진행 KT는 지난 18일부터 20일까지 강원도 모나용평에서 장기고객 100가족, 총 300명을 초청해 '12월 초대드림 스키캠프'를 진행했다고 21일 밝혔다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/014/0005622535?sid=105",
@@ -4047,19 +4060,6 @@
       "snippet": "'AI-Ready Platform' 구축사업 공동 출범식에서 관계자들이 기념사진 촬영하는 모습KT Enterprise부문 AX컨설팅3담당 장용우 상무(왼쪽부터) , KT Enterprise부문장... 다만 의료 데이터에는 환자의 건강상태와 진료기록 등 민감한 개인정보가 포함돼 있는 만큼 데이터 활용 확대와 개인정보 보호 간 균형을 확보하는...",
       "is_important": false,
       "summary_line": "'AI-Ready Platform' 구축사업 공동 출범식에서 관계자들이 기념사진 촬영하는 모습KT Enterprise부문 AX컨설팅3담당 장용우 상무(왼쪽부터) , KT Enterprise부문장..."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
-      "title": "CTI 업계, 모의해킹 속속 출시 왜?... \"노이즈 거른 알맹이 보안\"",
-      "press": "보안뉴스",
-      "reporter": "",
-      "time_text": "8시간 전",
-      "published_ts": 1797813453,
-      "published_at": "2026-12-21 09:37:33",
-      "snippet": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도... 한다\"며 \"또 다크웹에서 공유되는 해킹기법 분석해온 S2W의 경험을 바탕으로 공격자 관점에서 시나리오를 설계하고 침투를 시도한다\"고 설명했다....",
-      "is_important": false,
-      "summary_line": "가능하다\"며 \"SOC레이더는 다크웹 등에서 수집한 고객 관련 위협정보를 AI 기반 모의해킹에 활용, 공격자들이 '실제로' 활용하는 정보를 방어자도..."
     }
   ]
 }
