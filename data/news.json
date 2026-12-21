@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 02:24:05",
+  "updated_at": "2026-12-22 03:07:07",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054457",
+      "title": "KT, 연세의료원과 데이터 표준화…'개방형 의료 AI 생태계' 구축한다",
+      "press": "AP신문",
+      "reporter": "",
+      "time_text": "7분 전",
+      "published_ts": 1797876007,
+      "published_at": "2026-12-22 03:00:07",
+      "snippet": "KT Enterprise부문 AX컨설팅3담당 장용우 상무, KT Enterprise부문장 김봉균 부사장, 연세의료원 금기창 원장, 연세의료원 임준석 디지털헬스실장, 마이크로소프트 유현경 부문장이 지난 18일 서울 서대문구 연세의료원 은명대강당에서 열린 'AI-Ready Platform' 구축사업 공동 출범식에 참석해 기념촬영을 하고...",
+      "is_important": false,
+      "summary_line": "KT Enterprise부문 AX컨설팅3담당 장용우 상무, KT Enterprise부문장 김봉균 부사장, 연세의료원 금기창 원장, 연세의료원 임준석 디지털헬스실장, 마이크로소프트 유현경 부문장이 지난 18일 서울 서대문구 연세의료원 은명대강당에서 열린 'AI-Ready Platform' 구축사업 공동 출범식에 참석해 기념촬영을 하고..."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209975",
+      "title": "유럽 세무당국·은행 줄줄이 해킹 당해…ECB \"현금 챙겨라\"",
+      "press": "조세금융신문",
+      "reporter": "",
+      "time_text": "1시간 전",
+      "published_ts": 1797872827,
+      "published_at": "2026-12-22 02:07:07",
+      "snippet": "해커그룹을 자처하는 핸섬보이해킹클럽(HBHC)은 ▲ 신분·이민 관련 서류 ▲ 임원 관련 정보 ▲ 재무·지배구조 관련 기록 ▲ 월드컵 후원 계약 관련 문건 등 12.2GB(기가바이트) 분량의 자료를 빼냈다고 주장하며 다크웹 사이버범죄 포럼에 데이터를 공개했다. 금융기관까지 사이버 공격 표적이 되자...",
+      "is_important": false,
+      "summary_line": "해커그룹을 자처하는 핸섬보이해킹클럽(HBHC)은 ▲ 신분·이민 관련 서류 ▲ 임원 관련 정보 ▲ 재무·지배구조 관련 기록 ▲ 월드컵 후원 계약 관련 문건 등 12.2GB(기가바이트) 분량의 자료를 빼냈다고 주장하며 다크웹 사이버범죄 포럼에 데이터를 공개했다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/015/0005368301?sid=110",
@@ -4031,32 +4057,6 @@
       "published_ts": 1797816742,
       "published_at": "2026-12-21 10:32:22",
       "snippet": "KT는 연세의료원과 의료 데이터의 AI 활용을 위한 개방형 플랫폼 구축에 착수했다. 양 기관은 지난 18일 서울 서대문구 연세의료원에서 'AI-레디 플랫폼... KT와 연세의료원은 내년 상반기까지 의료 데이터 연계 기반을 구축하고 의료진의 업무와 연구를 지원하는 AI 에이전트를 시범 적용할 계획이다. 특정...",
-      "is_important": false,
-      "summary_line": "KT는 연세의료원과 의료 데이터의 AI 활용을 위한 개방형 플랫폼 구축에 착수했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127118",
-      "title": "KT·연세의료원, 의료 AI 플랫폼 구축…개방형 생태계 조성 나서",
-      "press": "딜라이트닷넷",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797816742,
-      "published_at": "2026-12-21 10:32:22",
-      "snippet": "KT와 연세의료원 관계자들이 지난 18일 서울 서대문구 연세의료원에서 열린 'AI-Ready Platform' 구축사업 공동 출범식에서 기념촬영을 하고 있다. (왼쪽부터) 장용우 KT Enterprise부문 AX컨설팅3담당 상무, 김봉균 KT Enterprise부문장(부사장), 금기창 연세의료원장, 임준석 연세의료원 디지털헬스실장...",
-      "is_important": false,
-      "summary_line": "KT와 연세의료원 관계자들이 지난 18일 서울 서대문구 연세의료원에서 열린 'AI-Ready Platform' 구축사업 공동 출범식에서 기념촬영을 하고 있다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.pressman.kr/news/articleView.html?idxno=105055",
-      "title": "AI 서비스 확대 나선 IT·통신업계… 데이터 활용부터 보안까지",
-      "press": "프레스맨",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797816742,
-      "published_at": "2026-12-21 10:32:22",
-      "snippet": "KT는 연세의료원과 의료 데이터의 AI 활용을 위한 개방형 플랫폼 구축에 착수했다. 양 기관은 지난 18일 서울 서대문구 연세의료원에서 'AI-레디 플랫폼... 단말기에서 직접 데이터를 처리하는 온디바이스 AI 기술을 적용해 개인정보의 외부 전송을 최소화했다. 송상엽 한컴위드 대표는 \"로그인 순간의...",
       "is_important": false,
       "summary_line": "KT는 연세의료원과 의료 데이터의 AI 활용을 위한 개방형 플랫폼 구축에 착수했다."
     }
