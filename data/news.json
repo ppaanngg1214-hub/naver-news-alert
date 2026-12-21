@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:08:16",
+  "updated_at": "2026-12-21 15:12:43",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,48 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.asiatime.co.kr/article/20261221500356",
+      "title": "'가입자 사수'…AI 에이전트 시장 놓고 빅테크·토종 기업 '쟁탈전'",
+      "press": "아시아타임즈",
+      "reporter": "",
+      "time_text": "2분 전",
+      "published_ts": 1797833442,
+      "published_at": "2026-12-21 15:10:42",
+      "snippet": "SK텔레콤과 KT, 카카오도 정부의 대국민 AI 서비스 사업인 '모두의 AI'를 통해 각각 '에이닷올', '이음큐브', '톡톡박사'를 선보이며 경쟁에 뛰어들었다. 이용자 확보 경쟁은 무료 혜택 확대로 이어지고 있다. 메타는 국내에 출시한 뮤즈에서 친구를 초대한 이용자에게 기본 주간 무료 사용량의 10배에 달하는...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤과 KT, 카카오도 정부의 대국민 AI 서비스 사업인 '모두의 AI'를 통해 각각 '에이닷올', '이음큐브', '톡톡박사'를 선보이며 경쟁에 뛰어들었다.",
+      "summary_line": "이용자 확보 경쟁은 무료 혜택 확대로 이어지고 있다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506595",
+      "title": "'한국형 AI 비서' 연이은 출시···\"에이전트 격전 시작됐다\"",
+      "press": "이뉴스투데이",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797833202,
+      "published_at": "2026-12-21 15:06:42",
+      "snippet": "이어 15일 SK텔레콤·KT·카카오의 모두의 AI 3종이 서비스를 시작했고 16일에는 네이버가 '버드(Bird)'를 선보였다. ◇ 피클이 쏘아 올린 AI 비서 전쟁... SK텔레콤의 '에이닷올'은 대리전화와 공공증명서 발급, KT의 '이음큐브'는 IPTV와 전화 기반 생활정보 제공, 카카오의 '톡톡박사'는 카카오톡을 활용한 승차권...",
+      "is_important": true,
+      "important_sentence": "이어 15일 SK텔레콤·KT·카카오의 모두의 AI 3종이 서비스를 시작했고 16일에는 네이버가 '버드(Bird)'를 선보였다.",
+      "summary_line": "◇ 피클이 쏘아 올린 AI 비서 전쟁..."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506595",
+      "title": "'한국형 AI 비서' 연이은 출시···\"에이전트 격전 시작됐다\"",
+      "press": "이뉴스투데이",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1797833202,
+      "published_at": "2026-12-21 15:06:42",
+      "snippet": "이어 15일 SK텔레콤·KT·카카오의 모두의 AI 3종이 서비스를 시작했고 16일에는 네이버가 '버드(Bird)'를 선보였다. ◇ 피클이 쏘아 올린 AI 비서 전쟁... 정부는 개인정보 보호와 보안 등을 고려해 다른 AI 사업자에 대한 공공서비스 개방에 신중하게 접근하겠다는 입장이다. 국내 AI 업계 관계자는 \"결국 AI 비서...",
+      "is_important": true,
+      "important_sentence": "이어 15일 SK텔레콤·KT·카카오의 모두의 AI 3종이 서비스를 시작했고 16일에는 네이버가 '버드(Bird)'를 선보였다.",
+      "summary_line": "◇ 피클이 쏘아 올린 AI 비서 전쟁..."
+    },
     {
       "keyword": "KT",
       "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=109026",
@@ -4019,46 +4061,6 @@
       "snippet": "KBO 신인 드래프트에서 KT의 지명을 받았습니다. 울산웨일즈 소속 선수로는 처음입니다 [김동진/울산웨일즈 단장 : \"앞으로도 더 많은 선수들이 그런 기회를 부여받을 수 있을 것으로 생각이 됩니다. 이 선수들이 울산 출신으로서 KBO에서 활약하고, 또 그럼으로써 울산 시민들이 자긍심을 느끼고 있고….\"] 울산...",
       "is_important": false,
       "summary_line": "KBO 신인 드래프트에서 KT의 지명을 받았습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568915",
-      "title": "[AI야! 나랑 놀자!] AI 비서는 일을 대신할 뿐, 책임을 대신하진 않는다",
-      "press": "대구신문",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1797769495,
-      "published_at": "2026-12-20 21:24:55",
-      "snippet": "SK텔레콤의 '에이닷올'은 전화와 문자로, 카카오의 '톡톡박사'는 카카오톡으로, KT의 '이음큐브'는 TV와 생활 서비스로 들어간다. 국산 AI 모델로 국민 누구나 무료로 쓴다. 회원 가입 없이 전화 한 통이면 AI와 대화할 수 있으니, 스마트폰이 서툰 어르신에게는 가장 반가운 대목이다. 톡톡박사로 주민등록등본을...",
-      "is_important": true,
-      "important_sentence": "SK텔레콤의 '에이닷올'은 전화와 문자로, 카카오의 '톡톡박사'는 카카오톡으로, KT의 '이음큐브'는 TV와 생활 서비스로 들어간다.",
-      "summary_line": "국산 AI 모델로 국민 누구나 무료로 쓴다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.segye.com/newsView/20261220508161?OutUrl=naver",
-      "title": "마지막 퍼즐은 박동원… FA 사상 첫 1000억 보인다",
-      "press": "세계일보",
-      "reporter": "",
-      "time_text": "A22면 1단",
-      "published_ts": 1797769360,
-      "published_at": "2026-12-20 21:22:40",
-      "snippet": "정수빈에 이어 김호령까지 거취가 결정되면서 김민혁과 배정대(이상 KT)를 제외한 정상급 외야수들은 모두 내년 시즌 뛸 소속팀을 찾았다. 이제... FA 시장에서 가장 더딘 행보를 보이는 구단은 KT다. 10개 구단 가운데 가장 많은 6명의 내부 FA가 시장에 나왔지만 지난 14일 김상수와 2+1년 최대 18억원에...",
-      "is_important": false,
-      "summary_line": "정수빈에 이어 김호령까지 거취가 결정되면서 김민혁과 배정대(이상 KT)를 제외한 정상급 외야수들은 모두 내년 시즌 뛸 소속팀을 찾았다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.donga.com/news/Sports/article/all/20261220/135234445/1",
-      "title": "‘젊은 피’ 김민규-이주영 35점 합작…한국가스공사, 선두 정관장 꺾고...",
-      "press": "동아일보",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797768708,
-      "published_at": "2026-12-20 21:11:48",
-      "snippet": "삼성은 이날 서울 잠실학생체육관에서 KT와 안방경기를 치러 82-76으로 승리하며 5연패에서 벗어났다. 외국인 선수 케렘 칸터(31·튀르키예·22점 14리바운드)와 크리스 맥컬러(31·미국·19점 11리바운드)가 나란히 더블더블을 작성했다. SK는 고양 방문경기에서 소노를 72-69로 꺾고 이번 시즌 소노전 첫...",
-      "is_important": false,
-      "summary_line": "삼성은 이날 서울 잠실학생체육관에서 KT와 안방경기를 치러 82-76으로 승리하며 5연패에서 벗어났다."
     }
   ]
 }
