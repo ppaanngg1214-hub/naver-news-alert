@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 08:16:27",
+  "updated_at": "2026-12-23 08:55:10",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,97 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307407",
+      "title": "AEN, 보드게임 파티·규현 개인 콘텐츠 공개",
+      "press": "톱스타뉴스",
+      "reporter": "",
+      "time_text": "15분 전",
+      "published_ts": 1797982805,
+      "published_at": "2026-12-23 08:40:05",
+      "snippet": "이어갔고, 영상 후반부에는 팬들에게 들려주고 싶은 음악을 추천하는 등 팬을 향한 애정을 드러냈다. 한편 AEN은 12월 30일 일본 대형 음악 페스티벌 'COUNTDOWN JAPAN 26/27' 무대에 오른다. 2027년 1월 15일부터 이틀간은 일본 KT Zepp Yokohama에서 팬콘서트 'AEN FANCON 2027 \"AFTER SCHOOL\"'을 열고 현지 팬들과 만날 예정이다.",
+      "is_important": false,
+      "summary_line": "이어갔고, 영상 후반부에는 팬들에게 들려주고 싶은 음악을 추천하는 등 팬을 향한 애정을 드러냈다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.bntnews.co.kr/article/view/bnt202612230086",
+      "title": "에이엔, 연말 자체 콘텐츠 공개",
+      "press": "bnt뉴스",
+      "reporter": "",
+      "time_text": "17분 전",
+      "published_ts": 1797982685,
+      "published_at": "2026-12-23 08:38:05",
+      "snippet": "팬들에게 추천하고 싶은 음악도 공유했다. 한편 에이엔은 오는 30일 일본 대형 음악 페스티벌 COUNTDOWN JAPAN 26/27에 출연한다. 이어 2027년 1월 15일부터 16일까지 일본 KT Zepp Yokohama에서 팬콘서트 AEN FANCON 2027 “AFTER SCHOOL”을 개최한다.",
+      "is_important": false,
+      "summary_line": "팬들에게 추천하고 싶은 음악도 공유했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://mhnse.com/news/articleView.html?idxno=1746800",
+      "title": "AEN 규현, 멤버들과 보드게임 대결… \"우리에게 굉장히 필요한 게임이다...",
+      "press": "MHN스포츠",
+      "reporter": "",
+      "time_text": "18분 전",
+      "published_ts": 1797982625,
+      "published_at": "2026-12-23 08:37:05",
+      "snippet": "영상 말미에는 팬들을 위해 추천 음악을 소개하며 소통했다. AEN은 글로벌 활동의 일환으로 오는 30일 일본 대형 음악 페스티벌 'COUNTDOWN JAPAN 26/27'에 출연한다. 이어 오는 1월 15일부터 양일간 일본 KT Zepp Yokohama에서 팬콘서트 'AEN FANCON 2027 \"AFTER SCHOOL\"'을 개최하고 현지 팬들과 만난다.",
+      "is_important": false,
+      "summary_line": "영상 말미에는 팬들을 위해 추천 음악을 소개하며 소통했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://magazine.hankyung.com/job-joy/article/202612226338d",
+      "title": "[2026 그리고 2027] 우리 트럭을 운전할 AI는 누구의 것인가",
+      "press": "한경잡앤조이",
+      "reporter": "",
+      "time_text": "19분 전",
+      "published_ts": 1797982565,
+      "published_at": "2026-12-23 08:36:05",
+      "snippet": "노제경 마스오토 부대표(COO)는 KT와 SK텔레콤, 티맵모빌리티를 거치며 모빌리티 및 커넥티비티 분야에서 사업개발 경험을 쌓았다. 2022년 마스오토에 합류해 사업 전반을 총괄하며 대형트럭 자율주행 상용화와 미들마일 물류 자동화를 주도하고 있다. 2023년 산업통상자원부 장관상을 수상, 2024년 국토교통부...",
+      "is_important": false,
+      "summary_line": "노제경 마스오토 부대표(COO)는 KT와 SK텔레콤, 티맵모빌리티를 거치며 모빌리티 및 커넥티비티 분야에서 사업개발 경험을 쌓았다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517029",
+      "title": "증시 조정은 매수 기회일까…실적주와 고배당주에 쏠리는 시선",
+      "press": "핀포인트뉴스",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1797982325,
+      "published_at": "2026-12-23 08:32:05",
+      "snippet": "SK텔레콤과 KT, LG유플러스는 상대적으로 안정적인 통신서비스 사업을 기반으로 배당을 실시해 왔다. 경기 변동에 따른 실적 충격이 일부 성장산업보다 제한적이라는 점에서 시장 변동성이 확대될 때 방어적인 투자처로 평가받을 수 있다. 고배당 ETF는 개별 종목을 직접 선택해야 하는 부담을 줄일 수 있다는...",
+      "is_important": false,
+      "summary_line": "SK텔레콤과 KT, LG유플러스는 상대적으로 안정적인 통신서비스 사업을 기반으로 배당을 실시해 왔다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.newspim.com/news/view/20261223000119",
+      "title": "[모닝 리포트] \"SK텔레콤, 4분기 적자 전망에도 '매수' 유지\"",
+      "press": "뉴스핌",
+      "reporter": "",
+      "time_text": "24분 전",
+      "published_ts": 1797982265,
+      "published_at": "2026-12-23 08:31:05",
+      "snippet": "KT와 LG유플러스의 최근 5년 평균 PER 10배보다 30% 높은 수준이다. SK텔레콤 AI 데이터센터에 설치된 리벨서버. [사진=SK텔레콤] 김 연구원은 \"SK텔레콤이 보유 중인 앤트로픽 지분은 0.2%로 추정되며 지분 가치는 5조3000억원 수준\"이라며 \"AI 사업 목적으로 투자한 자금이기 때문에 지분 매각 후 AI...",
+      "is_important": false,
+      "summary_line": "KT와 LG유플러스의 최근 5년 평균 PER 10배보다 30% 높은 수준이다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330963",
+      "title": "가전 구독 피해신청 증가 '성장통?'…렌탈업계 '고객보호 강화' 경쟁",
+      "press": "포인트데일리",
+      "reporter": "",
+      "time_text": "25분 전",
+      "published_ts": 1797982205,
+      "published_at": "2026-12-23 08:30:05",
+      "snippet": "최근에는 KT서비스남부와 협력해 소형가전과 통신 서비스를 결합한 상품 개발을 추진하는 등 사업 외연을 넓히고 있다. 쿠쿠 관계자는 \"소형가전과 통신 서비스를 한 번에 이용할 수 있는 상품을 마련하고 제품 공급부터 사후관리까지 고객 만족도를 높여나갈 것\"이라고 강조했다. 교원웰스는 환경가전과...",
+      "is_important": false,
+      "summary_line": "최근에는 KT서비스남부와 협력해 소형가전과 통신 서비스를 결합한 상품 개발을 추진하는 등 사업 외연을 넓히고 있다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.ekn.kr/web/view.php?key=20261223025157086",
@@ -225,6 +316,19 @@
       "snippet": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다. AI 데이터센터는 AI 서비스 운영에 필요한 대규모 연산을 처리하는 핵심 인프라다. 글로벌 빅테크 기업들의 AI 투자가 확대되고 국내에서도 AI·클라우드 수요가 증가하면서 데이터센터 건설 및...",
       "is_important": false,
       "summary_line": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://n.news.naver.com/mnews/article/144/0001156300?sid=105",
+      "title": "에스투더블유, 한국마이크로소프트와 AI 보안 협력",
+      "press": "스포츠경향",
+      "reporter": "",
+      "time_text": "2시간 전",
+      "published_ts": 1797976505,
+      "published_at": "2026-12-23 06:55:05",
+      "snippet": "동일한 원인에서 비롯된 취약점을 분류·통합하고, 다크웹과 텔레그램 등에서 수집한 위협 정보와 실제 공격에서의 악용 사례, 금융사별 보안 환경... S2W는 자체 개발한 세계 최초의 다크웹 특화 AI 언어모델 ‘다크버트(DarkBERT)’를 기반으로 지난 2024년 마이크로소프트의 생성형 AI 기반 보안 솔루션...",
+      "is_important": false,
+      "summary_line": "동일한 원인에서 비롯된 취약점을 분류·통합하고, 다크웹과 텔레그램 등에서 수집한 위협 정보와 실제 공격에서의 악용 사례, 금융사별 보안 환경..."
     },
     {
       "keyword": "KT",
@@ -3962,110 +4066,6 @@
       "snippet": "특히 KT 측이 배정대의 사인 앤드 트레이드까지 고려하고 있다는 점에서 롯데도 충분히 영입전에 뛰어들 만했고, 실제 고려도 했다. 그러나 이조차 불발되고 말았다. 이날 KT가 FA 자격을 얻은 배정대와 3년 총액 14억원(계약금 3억, 연봉 총액 6억, 인센티브 5억원)의 계약을 체결한 뒤 두산 베어스로부터 포수...",
       "is_important": false,
       "summary_line": "특히 KT 측이 배정대의 사인 앤드 트레이드까지 고려하고 있다는 점에서 롯데도 충분히 영입전에 뛰어들 만했고, 실제 고려도 했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://isplus.com/article/view/isp202612210149",
-      "title": "이대헌까지 쓰러진 정관장, 선수 줄부상에 비상…초반 선두 경쟁 고비 ...",
-      "press": "일간스포츠",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797865284,
-      "published_at": "2026-12-22 00:01:24",
-      "snippet": "분위기 전환 필요한 정관장이다. 정관장은 24일 수원 KT, 26일 원주 DB, 29일 창원 LG를 차례로 상대한다. 이어 31일 삼성과 3라운드 마지막 경기를 치른다. 모두 만만치 않은 상대다. 정관장은 앞선 1·2라운드에서 이들 팀과 각각 1승 1패를 기록했다.",
-      "is_important": false,
-      "summary_line": "분위기 전환 필요한 정관장이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903581&plink=ORI&cooper=NAVER",
-      "title": "마레이 2경기 연속 트리플더블…LG, 5연승·4위 도약",
-      "press": "SBS",
-      "reporter": "",
-      "time_text": "18분 전",
-      "published_ts": 1797864264,
-      "published_at": "2026-12-21 23:44:24",
-      "snippet": "마레이는 마지막 득점을 포함해 24점 20리바운드 11어시스트를 기록, 19일 수원 kt와의 경기(17점 23리바운드 10어시스트)에 이어 2경기 연속 트리플 더블(개인 통산 6호)을 달성하며 승리에 앞장섰습니다. LG의 아치 굿윈이 17점, 양준석이 3점 슛 4개를 포함해 16점 5어시스트, 최형찬이 14점을...",
-      "is_important": false,
-      "summary_line": "마레이는 마지막 득점을 포함해 24점 20리바운드 11어시스트를 기록, 19일 수원 kt와의 경기(17점 23리바운드 10어시스트)에 이어 2경기 연속 트리플 더블(개인 통산 6호)을 달성하며 승리에 앞장섰습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.maniareport.com/view.php?ud=202612212314323409cecffa9387_19",
-      "title": "원, 원스토어 완전자회사 편입",
-      "press": "마니아타임즈",
-      "reporter": "",
-      "time_text": "29분 전",
-      "published_ts": 1797863604,
-      "published_at": "2026-12-21 23:33:24",
-      "snippet": "이후 KT와 LG유플러스, 개인 주주들로부터 주식을 추가로 매입해 지분율을 95.88%까지 높였다. 지난달 30일에는 원스토어가 자사주 28만 6354주를... 결제 서비스 '원페이'는 국내에서 SK텔레콤과 KT, LG유플러스의 통신사 결제를, 해외에서는 미국 달러에 가치를 연동한 스테이블코인(가치 안정형 가상자산)...",
-      "is_important": false,
-      "summary_line": "이후 KT와 LG유플러스, 개인 주주들로부터 주식을 추가로 매입해 지분율을 95.88%까지 높였다."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277023?sid=104",
-      "title": "\"현금 챙겨두세요\"…전방위 해킹 사태에 유럽 '비상'",
-      "press": "한국경제TV",
-      "reporter": "",
-      "time_text": "6시간 전",
-      "published_ts": 1797862987,
-      "published_at": "2026-12-21 23:23:07",
-      "snippet": "해커그룹을 자처하는 핸섬보이해킹클럽(HBHC)은 ▲ 신분·이민 관련 서류 ▲ 임원 관련 정보 ▲ 재무·지배구조 관련 기록 ▲ 월드컵 후원 계약 관련 문건 등 12.2GB(기가바이트) 분량의 자료를 빼냈다고 주장하며 다크웹 사이버범죄 포럼에 데이터를 공개했다. 사이버 공격이 금융 시스템의 안정성까지 위협하자...",
-      "is_important": false,
-      "summary_line": "해커그룹을 자처하는 핸섬보이해킹클럽(HBHC)은 ▲ 신분·이민 관련 서류 ▲ 임원 관련 정보 ▲ 재무·지배구조 관련 기록 ▲ 월드컵 후원 계약 관련 문건 등 12.2GB(기가바이트) 분량의 자료를 빼냈다고 주장하며 다크웹 사이버범죄 포럼에 데이터를 공개했다."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://n.news.naver.com/mnews/article/028/0002837922?sid=104",
-      "title": "벨기에 국세청, 포르투갈 최대은행 해킹 피해…“현금 챙겨두라”",
-      "press": "한겨레",
-      "reporter": "",
-      "time_text": "3분 전",
-      "published_ts": 1797861969,
-      "published_at": "2026-12-21 23:06:09",
-      "snippet": "스스로 해커그룹이라고 밝힌 ‘핸섬보이해킹클럽’(HBHC)은 신분·이민 관련 서류와 임원 정보, 재무·지배구조 기록, 월드컵 후원 계약 문건 등 12.2기가바이트 분량의 자료를 빼냈다고 주장하며, 이를 다크웹의 사이버 범죄 포럼에 공개했다. 아넬리 투오미넨 유럽중앙은행 감독위원은 이날 독일 경제지...",
-      "is_important": false,
-      "summary_line": "스스로 해커그룹이라고 밝힌 ‘핸섬보이해킹클럽’(HBHC)은 신분·이민 관련 서류와 임원 정보, 재무·지배구조 기록, 월드컵 후원 계약 문건 등 12.2기가바이트 분량의 자료를 빼냈다고 주장하며, 이를 다크웹의 사이버 범죄 포럼에 공개했다."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213130?sid=104",
-      "title": "유럽 세무당국·은행 잇따라 해킹…ECB “시스템 마비 대비해 현금 챙겨...",
-      "press": "조선비즈",
-      "reporter": "",
-      "time_text": "12분 전",
-      "published_ts": 1797861429,
-      "published_at": "2026-12-21 22:57:09",
-      "snippet": "해커그룹 핸섬보이해킹클럽(HBHC)은 신분·이민 관련 서류와 임원 정보, 재무·지배구조 관련 기록, 월드컵 후원 계약 문건 등 12.2GB(기가바이트) 분량의 자료를 탈취했다고 주장하며 다크웹에 데이터를 공개했다. 금융기관을 겨냥한 사이버 공격이 증가하자 ECB는 전산 시스템 마비에 대비해 현금을 확보해 둘...",
-      "is_important": false,
-      "summary_line": "해커그룹 핸섬보이해킹클럽(HBHC)은 신분·이민 관련 서류와 임원 정보, 재무·지배구조 관련 기록, 월드컵 후원 계약 문건 등 12.2GB(기가바이트) 분량의 자료를 탈취했다고 주장하며 다크웹에 데이터를 공개했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97219",
-      "title": "창원 LG, KCC 꺾고 5연승 질주…마레이 2경기 연속 트리플더블",
-      "press": "미디어파인",
-      "reporter": "",
-      "time_text": "19분 전",
-      "published_ts": 1797861009,
-      "published_at": "2026-12-21 22:50:09",
-      "snippet": "지난 19일 수원 KT전에서 17점 23리바운드 10어시스트를 기록한 데 이어 두 경기 연속 트리플더블이다. 아치 굿윈이 17점, 양준석이 3점슛 4개를 포함해 16점 5어시스트를 기록했고, 최형찬도 14점을 보태며 승리에 힘을 실었다. KCC에서는 숀 롱이 29점 11리바운드로 분전했으며 루이스 킹이 18점...",
-      "is_important": false,
-      "summary_line": "지난 19일 수원 KT전에서 17점 23리바운드 10어시스트를 기록한 데 이어 두 경기 연속 트리플더블이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sportsseoul.com/news/read/1657989?ref=naver",
-      "title": "“타격 너무 좋아졌다” 계속 성장 중인 두산 ‘트레이드 주인공’, 외...",
-      "press": "스포츠서울",
-      "reporter": "",
-      "time_text": "32분 전",
-      "published_ts": 1797860229,
-      "published_at": "2026-12-21 22:37:09",
-      "snippet": "더욱이 두산은 21일 KT와 사인 앤드 트레이드로 배정대까지 품은 상황이다. 류승민은 이들과 경쟁을 이겨내야 한다. 치열한 주전 경쟁은 두산 외야진의 경쟁력을 높이는 원동력이 될 수 있다. 자신만의 타격 감각을 찾아가는 류승민에게도 좋은 동기부여가 될 수 있다. 마무리캠프에서 한층 성장한 류승민이...",
-      "is_important": false,
-      "summary_line": "더욱이 두산은 21일 KT와 사인 앤드 트레이드로 배정대까지 품은 상황이다."
     }
   ]
 }
