@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:01:20",
+  "updated_at": "2026-12-22 09:05:44",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,32 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169047?sid=105",
+      "title": "AI가 쇼핑하고 광고도 바꾼다…KT나스미디어, 2027년 마케팅 판도 전망",
+      "press": "데일리안",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1797897758,
+      "published_at": "2026-12-22 09:02:38",
+      "snippet": "KT그룹의 디지털 마케팅 플랫폼 기업 KT나스미디어는 2027년 디지털 미디어 시장의 주요 변화와 마케팅 전략을 담은 ‘2027년 디지털 미디어 & 마케팅 전망’ 보고서를 발간했다고 22일 밝혔다. KT나스미디어는 2027년 디지털 마케팅 시장의 핵심 키워드로 ‘크로스오버(Crossover)’를 제시했다. AI의 역할이...",
+      "is_important": false,
+      "summary_line": "KT그룹의 디지털 마케팅 플랫폼 기업 KT나스미디어는 2027년 디지털 미디어 시장의 주요 변화와 마케팅 전략을 담은 ‘2027년 디지털 미디어 & 마케팅 전망’ 보고서를 발간했다고 22일 밝혔다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.newspim.com/news/view/20261221000556",
+      "title": "[AI프리뷰] 22일 KBL 서울 삼성-현대모비스전, '2전 전승' 삼성 모비스전...",
+      "press": "뉴스핌",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797897638,
+      "published_at": "2026-12-22 09:00:38",
+      "snippet": "삼성은 지난 20일 수원 KT를 꺾고 5연패에서 벗어났으며, 현대모비스는 19일 KCC를 제압하며 반등의 발판을 마련했다. ◆팀별 분석 -서울 삼성 (14승 8패, 1승) 삼성은 20일 KT와의 홈경기에서 82-76으로 승리하며 5연패와 홈 3연패를 동시에 끊었다. 케렘 칸터가 22점 14리바운드 5어시스트, 크리스 맥컬러가...",
+      "is_important": false,
+      "summary_line": "삼성은 지난 20일 수원 KT를 꺾고 5연패에서 벗어났으며, 현대모비스는 19일 KCC를 제압하며 반등의 발판을 마련했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411550",
@@ -4042,32 +4068,6 @@
       "snippet": "정관장은 이번 주 24일 2연패 중인 9위 수원 kt(9승13패)와 원정 경기를 치른 뒤, 26일에는 6위 원주 DB(11승11패)를 상대한다. 연패 탈출이 시급한 정관장으로서는 중하위권 팀들과의 맞대결이 반등의 기회가 될 수 있다. 다만 주축 선수들의 이탈로 정상적인 전력을 꾸리지 못하고 있는 만큼, 상대적으로 순위가...",
       "is_important": false,
       "summary_line": "정관장은 이번 주 24일 2연패 중인 9위 수원 kt(9승13패)와 원정 경기를 치른 뒤, 26일에는 6위 원주 DB(11승11패)를 상대한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033465",
-      "title": "KT·연세의료원, 개방형 의료 AI 플랫폼 구축 착수",
-      "press": "매일일보",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797819688,
-      "published_at": "2026-12-21 11:21:28",
-      "snippet": "매일일보 = 권소윤 기자 | KT가 연세의료원과 의료 데이터 표준화를 기반으로 다양한 인공지능(AI) 서비스를 연계하는 개방형 의료 AI 생태계 구축에 나선다. KT는 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'AI 레디 플랫폼(AI-Ready Platform)' 구축사업 공동 출범식을 개최했다고 21일 밝혔다. 이번...",
-      "is_important": false,
-      "summary_line": "KT가 연세의료원과 의료 데이터 표준화를 기반으로 다양한 인공지능(AI) 서비스를 연계하는 개방형 의료 AI 생태계 구축에 나선다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.catchnews.kr/news/articleView.html?idxno=131789",
-      "title": "\"병원 데이터 AI 플랫폼으로 의료AX 시장 선점\" KT, 연세의료원과 'AI-Rea...",
-      "press": "CATCH NEWS",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1797819686,
-      "published_at": "2026-12-21 11:21:26",
-      "snippet": "KT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다. [사진 KT] \"이번 공동 출범은 데이터 표준화와 개방형 플랫폼을 기반으로 대한민국 의료 AI 생태계 발전을 이끄는 중요한...",
-      "is_important": false,
-      "summary_line": "KT와 연세의료원이 의료 데이터를 AI가 활용할 수 있도록 표준화하고 다양한 AI 서비스를 안전하게 연계하는 '개방형 의료 AI 생태계' 구축을 본격화한다고 21일 밝혔다."
     }
   ]
 }
