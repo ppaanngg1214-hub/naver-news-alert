@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:10:52",
+  "updated_at": "2026-12-22 09:15:51",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,58 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296202&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "title": "'허슬두'의 일원이 된 '철인' 배정대",
+      "press": "오마이뉴스",
+      "reporter": "",
+      "time_text": "4분 전",
+      "published_ts": 1797898311,
+      "published_at": "2026-12-22 09:11:51",
+      "snippet": "내부 FA인 양의지와 정수빈을 잔류시키더니, KT에서 뛴 배정대까지 영입에 성공했다. 두산은 21일 FA 외야수 배정대를 사인&트레이드로 영입했다고 밝혔다. 원소속팀인 KT와 계약 기간 3년 동안 계약금 3억 원, 연봉 총액 6억 원, 인센티브 5억 원 등 최대 총액 14억 원에 계약을 맺은 후, 이를 두산이...",
+      "is_important": false,
+      "summary_line": "내부 FA인 양의지와 정수빈을 잔류시키더니, KT에서 뛴 배정대까지 영입에 성공했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=854160",
+      "title": "'이대헌 오른쪽 전방십자인대 파열'…선두 정관장, 주축 줄부상에 비상",
+      "press": "제민일보",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797898251,
+      "published_at": "2026-12-22 09:10:51",
+      "snippet": "1옵션 외국인 선수 존 무니는 10월 17일 수원 KT전에서 오른쪽 무릎을 다쳐 8주 진단을 받았다. 7경기에서 평균 20.6득점 12.9리바운드로 맹활약하다... 변준형은 24일 수원 KT전에는 출전할 전망이다. 그나마 정관장은 15승 8패로 단독 1위를 지키고 있다. 다만 2위 서울 삼성(14승 8패)에 0.5경기 차로 쫓기고...",
+      "is_important": false,
+      "summary_line": "1옵션 외국인 선수 존 무니는 10월 17일 수원 KT전에서 오른쪽 무릎을 다쳐 8주 진단을 받았다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097888",
+      "title": "월분배부터 AI·저보수까지…운용사, ETF 투자 수요 잡는다",
+      "press": "신아일보",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797898251,
+      "published_at": "2026-12-22 09:10:51",
+      "snippet": "이 상품은 SK텔레콤과 네이버, LG CNS, 삼성SDS, KT 등 국내 데이터센터 관련 기업 10곳에 투자한다. 데이터센터 공간과 전력 인프라 임대부터 GPU(그래픽처리장치) 임대, 데이터센터 설계·구축·운영까지 주요 사업모델을 투자 대상으로 삼는다. 편입 종목 선정에는 기업 공시와 사업보고서 등을 기반으로...",
+      "is_important": false,
+      "summary_line": "이 상품은 SK텔레콤과 네이버, LG CNS, 삼성SDS, KT 등 국내 데이터센터 관련 기업 10곳에 투자한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337349",
+      "title": "휴대폰 액세서리 B2B 기업 올케이스, 중국 현지 법인·자체 배송망으로...",
+      "press": "이투뉴스",
+      "reporter": "",
+      "time_text": "5분 전",
+      "published_ts": 1797898251,
+      "published_at": "2026-12-22 09:10:51",
+      "snippet": "SK·KT·LG유플러스 대리점과 휴대폰 판매점 등 가입 회원 3만6,000명(아이디 기준)을 보유하고 있으며, 50여 개 브랜드의 상품 14만여 종(바코드 기준)을 취급한다. 월평균 판매량은 80만 개 수준이다. 배송 체계는 매장의 재고 공백을 줄이는 데 초점을 맞췄다. 서울 전역과 인천 8개 구, 부천·수원·성남...",
+      "is_important": false,
+      "summary_line": "SK·KT·LG유플러스 대리점과 휴대폰 판매점 등 가입 회원 3만6,000명(아이디 기준)을 보유하고 있으며, 50여 개 브랜드의 상품 14만여 종(바코드 기준)을 취급한다."
+    },
     {
       "keyword": "다크웹",
       "url": "https://n.news.naver.com/mnews/article/138/0002252933?sid=105",
@@ -4015,58 +4067,6 @@
       "snippet": "KT지니뮤직은 올해 음악 기록 서비스에 차별화를 두어 이용자를 확보하고 경쟁력 끌어 올리기에 나섰다. KT지니뮤직은 연말을 맞아 음악 플랫폼 지니에서 개인화 음악 기록 서비스 '2026 re:genie'와 테마별 플레이리스트 'REPLAY 2026'을 공개한다고 21일 밝혔다. 이용자별 음악 감상 데이터를 분석해 한 해...",
       "is_important": false,
       "summary_line": "KT지니뮤직은 올해 음악 기록 서비스에 차별화를 두어 이용자를 확보하고 경쟁력 끌어 올리기에 나섰다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://sports.khan.co.kr/article/202612211139003?pt=nv",
-      "title": "[오피셜]두산, 트레이드로 배정대 영입…김기연·천현재는 KT로",
-      "press": "스포츠경향",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797820825,
-      "published_at": "2026-12-21 11:40:25",
-      "snippet": "21일 두산과 KT 구단에 따르면 배정대가 KT와 체결한 3년 최대 14억원(계약금 3억원·연봉 총액 6억원·인센티브 5억원) FA 계약을 두산이 승계해 영입하고 김기연과 천현재가 KT 유니폼을 입는다. 2014년 2차 1라운드(전체 3순위)로 LG에 지명받은 배정대는 2015시즌을 앞두고 신생팀 특별 지명으로 KT...",
-      "is_important": false,
-      "summary_line": "21일 두산과 KT 구단에 따르면 배정대가 KT와 체결한 3년 최대 14억원(계약금 3억원·연봉 총액 6억원·인센티브 5억원) FA 계약을 두산이 승계해 영입하고 김기연과 천현재가 KT 유니폼을 입는다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://isplus.com/article/view/isp202612210047",
-      "title": "소노 이정현, KBL 올스타 팬 투표 중간집계 1위…LG 유기상에 5236표 차 ...",
-      "press": "일간스포츠",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797820645,
-      "published_at": "2026-12-21 11:37:25",
-      "snippet": "수원 KT 문정현(2만5988표)과 안양 정관장 변준형(2만4252표)이 각각 5위와 6위를 기록했고, 17위 서울 SK 안영준(1만5992표)부터 20위 SK 에디 다니엘... 구단별 톱20 배출 인원을 살펴보면 창원 LG·안양 정관장·울산 현대모비스가 각 3명으로 가장 많았고, 부산 KCC·수원 KT·대구 한국가스공사·원주...",
-      "is_important": false,
-      "summary_line": "수원 KT 문정현(2만5988표)과 안양 정관장 변준형(2만4252표)이 각각 5위와 6위를 기록했고, 17위 서울 SK 안영준(1만5992표)부터 20위 SK 에디 다니엘..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sportsseoul.com/news/read/1657901?ref=naver",
-      "title": "[공식] “우익수로 힘 보탤 것” 두산, 배정대 품었다…KT에 김기연·천...",
-      "press": "스포츠서울",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797820604,
-      "published_at": "2026-12-21 11:36:44",
-      "snippet": "두산이 KT와 사인 앤드 트레이드를 단행했다. 배정대(31)를 품는 대신 김기연(29) 천현재(27)를 내준다. 두산은 21일 “KT에 포수 김기연과 외야수 천현재를 내주고 외야수 배정대를 영입하는 2대1 트레이드를 단행했다”고 밝혔다. 두산은 배정대가 KT와 체결한 3년 최대 14억(계약금 3억·연봉 총액...",
-      "is_important": false,
-      "summary_line": "두산이 KT와 사인 앤드 트레이드를 단행했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.nocutnews.co.kr/news/6624778?utm_source=naver&utm_medium=article&utm_campaign=20261221113037",
-      "title": "MVP 이정현, 첫 올스타 팬 투표 1위 도전…중간 집계 1위",
-      "press": "노컷뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797820285,
-      "published_at": "2026-12-21 11:31:25",
-      "snippet": "허훈(KCC)이 2만7820표 4위, 문정현(KT)이 2만5988표 5위다. 신인들의 돌풍도 거세다. 팬 투표 후보 명단 50명에 이주영(한국가스공사)과 김승우(현대모비스)가 이름을 올린 가운데 올스타 선발까지 노리고 있다. 중간 집계 결과 이주영이 2만3873표로 7위, 김승우가 1만6323표로 16위를 기록 중이다.",
-      "is_important": false,
-      "summary_line": "허훈(KCC)이 2만7820표 4위, 문정현(KT)이 2만5988표 5위다."
     }
   ]
 }
