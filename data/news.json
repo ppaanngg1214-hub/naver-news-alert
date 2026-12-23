@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:34:20",
+  "updated_at": "2026-12-23 18:29:02",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,59 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325279&inflow=N",
+      "title": "KT인베스트먼트, 역대 최대 800억 펀드…AI 밸류체인 투자 확대",
+      "press": "뉴스토마토",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1798017776,
+      "published_at": "2026-12-23 18:22:56",
+      "snippet": "뉴스토마토 = 이지은 기자 | KT인베스트먼트가 설립 이후 최대 규모인 800억원의 펀드를 결성했습니다. 반도체·디스플레이부터 인공지능(AI) 모델, 피지컬 AI까지 AI 밸류체인 전반으로 투자를 확대합니다. 재무적 투자 성과를 넘어 유망 기술 기업을 선제적으로 발굴하고 KT그룹의 전략적 투자와 사업...",
+      "is_important": false,
+      "summary_line": "KT인베스트먼트가 설립 이후 최대 규모인 800억원의 펀드를 결성했습니다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907914",
+      "title": "유료방송 점유율 '3분의 1' 규제 폐지…시청데이터 산업자산으로 활용",
+      "press": "뉴스웍스",
+      "reporter": "",
+      "time_text": "28분 전",
+      "published_ts": 1798016457,
+      "published_at": "2026-12-23 18:00:57",
+      "snippet": "KT의 IPTV와 위성방송 가입자를 합쳐 계산하던 '합산규제'는 2018년 6월 일몰됐지만, IPTV와 SO에 각각 매겨지는 3분의 1 상한은 그대로 남아 인수합병 등... 방미통위는 개인정보 보호를 전제로 수집·처리 기준을 표준화하고 제3자 검증체계를 마련한다. 방송영상자료로 2030년까지 AI 학습용 데이터 10만 시간을...",
+      "is_important": false,
+      "summary_line": "KT의 IPTV와 위성방송 가입자를 합쳐 계산하던 '합산규제'는 2018년 6월 일몰됐지만, IPTV와 SO에 각각 매겨지는 3분의 1 상한은 그대로 남아 인수합병 등..."
+    },
+    {
+      "keyword": "다크웹",
+      "url": "https://n.news.naver.com/mnews/article/003/0014403474?sid=101",
+      "title": "불법사이트 매달 300개 생긴다는데…AI 대응 '부처 칸막이' 여전",
+      "press": "뉴시스",
+      "reporter": "",
+      "time_text": "50분 전",
+      "published_ts": 1798015137,
+      "published_at": "2026-12-23 17:38:57",
+      "snippet": "생성형 AI의 등장으로 불법정보 생산 비용과 진입장벽이 크게 낮아진 데다, 다크웹과 암호화 메신저, 폐쇄형 커뮤니티 등으로 유통 경로가 다변화된 상황이다. 개별 플랫폼이나 소관 기관 중심의 모니터링만으로는 전체 유통 환경에 대한 가시성을 확보하기 어렵다고 봤다. 특히 불법정보의 생산·유통·수익화...",
+      "is_important": false,
+      "summary_line": "생성형 AI의 등장으로 불법정보 생산 비용과 진입장벽이 크게 낮아진 데다, 다크웹과 암호화 메신저, 폐쇄형 커뮤니티 등으로 유통 경로가 다변화된 상황이다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67333",
+      "title": "AI 비서 쓰지도 않는데…내 개인정보 수집·보관 '논란'",
+      "press": "디일렉",
+      "reporter": "",
+      "time_text": "52분 전",
+      "published_ts": 1798015017,
+      "published_at": "2026-12-23 17:36:57",
+      "snippet": "정부 주도의 '모두의 AI'에 참여한 SK텔레콤 '에이닷올'과 KT '이음큐브', 카카오 '톡톡박사'는 이용자의 대화 내용 등을 AI 학습에 활용하는 동의 절차를 마련했다. 하지만 AI 비서 업체들이 제3자의 개인정보를 어디까지 수집하고 얼마나 오래 보관할 수 있는지 명확한 기준이 없다는 지적이 나온다....",
+      "is_important": true,
+      "important_sentence": "정부 주도의 '모두의 AI'에 참여한 SK텔레콤 '에이닷올'과 KT '이음큐브', 카카오 '톡톡박사'는 이용자의 대화 내용 등을 AI 학습에 활용하는 동의 절차를 마련했다.",
+      "summary_line": "하지만 AI 비서 업체들이 제3자의 개인정보를 어디까지 수집하고 얼마나 오래 보관할 수 있는지 명확한 기준이 없다는 지적이 나온다...."
+    },
     {
       "keyword": "KT",
       "url": "https://www.globale.co.kr/news/articleView.html?idxno=42454",
@@ -4012,58 +4065,6 @@
       "snippet": "대전시교육청은 21일 KT인재개발원에서 5단계 스쿨넷서비스 구축 착수보고회를 열고, 구체적인 구축 일정과 회선 전환 계획, 품질 및 보안 관리 방안 등을 점검했다고 밝혔다. 5단계 스쿨넷서비스는 2027년 3월부터 5년간 KT 통신망을 통해 제공되며, 대전 지역 모든 유치원과 초·중·고·특수학교, 교육행정기관을...",
       "is_important": false,
       "summary_line": "대전시교육청은 21일 KT인재개발원에서 5단계 스쿨넷서비스 구축 착수보고회를 열고, 구체적인 구축 일정과 회선 전환 계획, 품질 및 보안 관리 방안 등을 점검했다고 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307562",
-      "title": "\"AI가 쇼핑하고 TV는 광고 격전지로\"…KT나스미디어의 2027년 전망",
-      "press": "뉴스퀘스트",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1797899411,
-      "published_at": "2026-12-22 09:30:11",
-      "snippet": "KT나스미디어는 이 같은 내용을 담은 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 발간하고, 2027년 디지털 마케팅 시장을 관통할 핵심 키워드로... 허진영 KT나스미디어 미디어본부장 이사는 \"2027년에는 새로운 마케팅 접점에 대한 선제적 대응과 AI로 대체 불가능한 브랜드 고유의 가치가 마케팅 성과를...",
-      "is_important": false,
-      "summary_line": "KT나스미디어는 이 같은 내용을 담은 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 발간하고, 2027년 디지털 마케팅 시장을 관통할 핵심 키워드로..."
-    },
-    {
-      "keyword": "다크웹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148153",
-      "title": "S2W-한국MS, 금융권 AI 취약점 대응 사업 협력 본격화",
-      "press": "보안뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797899399,
-      "published_at": "2026-12-22 09:29:59",
-      "snippet": "같은 원인에서 비롯된 취약점을 분류·통합한 뒤 다크웹·텔레그램 위협 정보와 실제 악용 사례, 금융사별 보안 환경을 종합해 조치 우선순위를... 앞서 S2W는 자체 다크웹 특화 언어모델 '다크버트'(DarkBERT)로 2024년 MS '시큐리티 코파일럿'(Security Copilot) 파트너 생태계에 합류했다. 서상덕 S2W 대표는...",
-      "is_important": false,
-      "summary_line": "같은 원인에서 비롯된 취약점을 분류·통합한 뒤 다크웹·텔레그램 위협 정보와 실제 악용 사례, 금융사별 보안 환경을 종합해 조치 우선순위를..."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449014",
-      "title": "KT나스미디어, '2027년 디지털 미디어 & 마케팅 전망' 보고서 발간",
-      "press": "이코노뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797899399,
-      "published_at": "2026-12-22 09:29:59",
-      "snippet": "KT나스미디어가 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 발간했다. (사진=KT나스미디어 제공) 내년 디지털 마케팅 시장에서는 인공지능(AI)이 상품... 다만 AI를 통한 구매가 확대될수록 상품 추천의 객관성과 투명성, 개인정보 보호, 소비자가 의도하지 않은 결제 및 구매 오류 등에 대한 관리 필요성도...",
-      "is_important": false,
-      "summary_line": "KT나스미디어가 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 발간했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458589?sid=101",
-      "title": "KB운용, RISE 코리아AI데이터센터 TOP10 ETF 출시",
-      "press": "머니투데이",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797899339,
-      "published_at": "2026-12-22 09:28:59",
-      "snippet": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다. 코로케이션은 데이터센터 공간과 전력 등 인프라를 고객에게 임대하는 사업이며, GPUaaS는 그래픽처리장치(GPU)를 클라우드 형태로 제공해 고객이 AI 연산 자원을 이용할 수 있도록...",
-      "is_important": false,
-      "summary_line": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다."
     }
   ]
 }
