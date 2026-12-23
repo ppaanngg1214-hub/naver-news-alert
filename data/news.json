@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 20:12:24",
+  "updated_at": "2026-12-23 20:57:15",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350360.html",
+      "title": "서울시, '대법원장 탄핵 규탄' 대학생 집회에 비상 대응 … 인파·구급 ...",
+      "press": "뉴데일리",
+      "reporter": "",
+      "time_text": "43분 전",
+      "published_ts": 1798024455,
+      "published_at": "2026-12-23 20:14:15",
+      "snippet": "행진 도착 지점인 국회의사당역에는 KT·SK텔레콤·LG유플러스 등 이동통신 3사의 이동형 중계기 3대가 설치됐다. 인파 밀집에 따른 통신 장애 예방을 위해서다. 각 통신사 관제센터는 실시간 모니터링도 진행하기로 했다. 이동형 화장실은 물량 확보·운반·설치에 하루가량 걸리는 만큼 당일 설치가...",
+      "is_important": false,
+      "summary_line": "행진 도착 지점인 국회의사당역에는 KT·SK텔레콤·LG유플러스 등 이동통신 3사의 이동형 중계기 3대가 설치됐다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507932",
@@ -4056,19 +4069,6 @@
       "snippet": "KT나스미디어(대표이사 박평권)는 내년 디지털 미디어 업계에 나타날 핵심 변화와 대응 해법을 정리한 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 펴냈다고 22일 밝혔다. 이 회사는 KT그룹에서 디지털 마케팅 플랫폼 사업을 맡고 있다. KT나스미디어가 2027년 시장을 관통할 열쇳말로 내세운 것은...",
       "is_important": false,
       "summary_line": "KT나스미디어(대표이사 박평권)는 내년 디지털 미디어 업계에 나타날 핵심 변화와 대응 해법을 정리한 '2027년 디지털 미디어 & 마케팅 전망' 보고서를 펴냈다고 22일 밝혔다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114832",
-      "title": "KB운용, 'RISE 코리아AI데이터센터TOP10 ETF' 출시",
-      "press": "스마트투데이",
-      "reporter": "",
-      "time_text": "2분 전",
-      "published_ts": 1797900276,
-      "published_at": "2026-12-22 09:44:36",
-      "snippet": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다. 기초지수는 ‘KEDI 코리아AI데이터센터TOP10 지수’다. 기업 공시와 사업보고서 등을 바탕으로 대규모 언어모델(LLM)이 산출한 AI 데이터센터 사업 관련성 점수 80%와 시가총액 20%를 반영해...",
-      "is_important": false,
-      "summary_line": "주요 편입 종목은 SK텔레콤, 네이버, LG CNS, 삼성SDS, KT, 현대오토에버, GS, NHN, LG유플러스, SGC에너지 등이다."
     }
   ]
 }
