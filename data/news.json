@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 06:00:03",
+  "updated_at": "2026-12-25 06:40:10",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261224023218771",
+      "title": "[미디어 핫 토픽] ‘모두의 AI’, 아쉬운 디테일",
+      "press": "영남일보",
+      "reporter": "",
+      "time_text": "40분 전",
+      "published_ts": 1798146009,
+      "published_at": "2026-12-25 06:00:09",
+      "snippet": "지난 15일 정부는 KT와 SK텔레콤, 카카오를 통해 대국민 AI 서비스 '모두의 AI'를 출시했다. 열차 예매부터 공공시설 예약, 복지 혜택 안내까지 가능하다는 대대적인 홍보도 빠지지 않았다. 서비스 개발과 출시에 고성능 GPU 512장을 지원한 정부는 내년에만 2천500억원을 투입한다. 지원 규모만 봐도 정부가...",
+      "is_important": true,
+      "important_sentence": "지난 15일 정부는 KT와 SK텔레콤, 카카오를 통해 대국민 AI 서비스 '모두의 AI'를 출시했다.",
+      "summary_line": "열차 예매부터 공공시설 예약, 복지 혜택 안내까지 가능하다는 대대적인 홍보도 빠지지 않았다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=133130",
+      "title": "\"산타라고 불러주세요\" 올해도 롱타클로스의 선물은 이어졌다→덕분에...",
+      "press": "루키",
+      "reporter": "",
+      "time_text": "40분 전",
+      "published_ts": 1798146009,
+      "published_at": "2026-12-25 06:00:09",
+      "snippet": "되게 기뻐했고 나도 뿌듯했다\"며 \"날 산타클로스라고 불러줬으면 좋겠다\"는 농담도 남겼다. 산타클로스로 변신한 숀 롱 또한 팀원으로부터 연말연시 마음이 따뜻해지는 선물을 받은 것으로 알려졌다. 훈훈한 분위기 속에 연패에서 벗어난 KCC가 KT와의 다음 경기도 승리해 상승세를 탈 수 있을까? 사진 = , KBL 제공",
+      "is_important": false,
+      "summary_line": "되게 기뻐했고 나도 뿌듯했다\"며 \"날 산타클로스라고 불러줬으면 좋겠다\"는 농담도 남겼다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455189",
+      "title": "현대건설 지분 줄이고도 발언권 키운 국민연금, 새해 주총 앞두고 주주...",
+      "press": "비즈니스포스트",
+      "reporter": "",
+      "time_text": "40분 전",
+      "published_ts": 1798146009,
+      "published_at": "2026-12-25 06:00:09",
+      "snippet": "올해 KT 사례는 현대건설과 더욱 닮았다. 국민연금은 2월2일 KT 지분도 7.67%에서 7.05%로 줄이면서 보유목적은 일반투자로 높였다고 공시했다. KT는 일주일 뒤 국민연금이 문제 삼은 이사회 규정을 고치고 사외이사 일부도 교체하기로 했다. 국민연금의 현대건설 지분율과 보유목적 변화. <클로드 생성...",
+      "is_important": false,
+      "summary_line": "올해 KT 사례는 현대건설과 더욱 닮았다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.the-today.com/news/articleView.html?idxno=95702",
@@ -4027,45 +4067,6 @@
       "snippet": "직전 KT전과 오늘은 그런 모습이 없었다. 선수들끼리 모여서 해보자고 얘기를 했다. 다만, 턴오버가 너무 많다. 공동 1위인데 이런 수치는 말도 안 된다. 우리가 분명히 고쳐야 할 부분이다. 쫓아가는 힘도 중요하지만, 마무리하는 능력을 길러야 강팀이 될 수 있다”라는 말과 함께 인터뷰를 마쳤다.",
       "is_important": false,
       "summary_line": "직전 KT전과 오늘은 그런 모습이 없었다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=854351",
-      "title": "'칸터 동점 3점·31점' 서울 삼성, 현대모비스 99-96 연장 역전승…프로...",
-      "press": "제민일보",
-      "reporter": "",
-      "time_text": "56분 전",
-      "published_ts": 1797943830,
-      "published_at": "2026-12-22 21:50:30",
-      "snippet": "20일 수원 KT를 꺾고 긴 연패에서 벗어났던 삼성은 이 승리로 2연승을 이었고, 시즌 기록은 15승 8패가 됐다. 안양 정관장과 승패가 같아지면서 공동 1위에 올랐고, 이달 9일 선두를 내준 뒤 13일 만에 정상권으로 돌아왔다. 현대모비스는 시즌 첫 연승을 목전에 두고 무너지며 6승 17패로 최하위에...",
-      "is_important": false,
-      "summary_line": "20일 수원 KT를 꺾고 긴 연패에서 벗어났던 삼성은 이 승리로 2연승을 이었고, 시즌 기록은 15승 8패가 됐다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.sportsseoul.com/news/read/1658226?ref=naver",
-      "title": "[공식] ‘이 선수가 KBO리그에?’ KT, ‘ML 올스타’ 출신 투수 영입…로...",
-      "press": "스포츠서울",
-      "reporter": "",
-      "time_text": "58분 전",
-      "published_ts": 1797943710,
-      "published_at": "2026-12-22 21:48:30",
-      "snippet": "KT가 새로운 외국인 투수를 영입했다. 주인공은 메이저리그(ML) 올스타 출신 투수 마이클 로렌젠(34)이다. KT는 22일 “새 외국인 투수 마이클 로렌젠과 계약금 20만달러와 연봉 80만달러를 합쳐 100만달러에 계약했다”고 발표했다. 오른손 투수 로렌젠은 2015년 신시내티에서 빅리그에 데뷔해 올해까지 ML...",
-      "is_important": false,
-      "summary_line": "KT가 새로운 외국인 투수를 영입했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://sports.donga.com/sports/article/all/20261222/135250619/1",
-      "title": "4Q 종료 2초 전 동점 3점슛 터트린 칸터…삼성, 현대모비스와 연장 승부...",
-      "press": "스포츠동아",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1797943532,
-      "published_at": "2026-12-22 21:45:32",
-      "snippet": "20일 수원 KT전부터 2연승을 달린 삼성은 15승8패를 마크해 이날 경기를 치르지 않은 안양 정관장(15승8패)과 공동 1위로 올라섰다. 이번 시즌 첫 연승에 도전한 현대모비스는 6승17패를 떠안아 최하위에 머물렀다. 삼성 선수들은 고른 활약을 펼쳤다. 김상식 삼성 감독은 경기 전 “단독 1위로 마친...",
-      "is_important": false,
-      "summary_line": "20일 수원 KT전부터 2연승을 달린 삼성은 15승8패를 마크해 이날 경기를 치르지 않은 안양 정관장(15승8패)과 공동 1위로 올라섰다."
     }
   ]
 }
