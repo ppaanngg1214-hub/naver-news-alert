@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 23:52:15",
+  "updated_at": "2026-12-25 00:38:50",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "http://www.newskr.kr/news/articleView.html?idxno=109240",
+      "title": "[단독] KT, 1560억 교육사업 '허위 스펙' 수주 의혹…애플 \"승인 제품 아...",
+      "press": "센트럴경제",
+      "reporter": "",
+      "time_text": "48분 전",
+      "published_ts": 1798123850,
+      "published_at": "2026-12-24 23:50:50",
+      "snippet": "[조달청] 애플이 인증한 적 없는 키보드가 KT의 서울시교육청 1560억원 규모 사업에서 '애플 인증 제품'으로 소개된 것으로 확인됐다. 애플은 해당... KT 컨소시엄은 2025년 11월 서울시교육청의 1560억원 규모 학생용 기기 사업 제안 발표에서 아이패드 11세대용 키보드를 MFi 인증 제품으로 소개했다. 앞서...",
+      "is_important": false,
+      "summary_line": "[조달청] 애플이 인증한 적 없는 키보드가 KT의 서울시교육청 1560억원 규모 사업에서 '애플 인증 제품'으로 소개된 것으로 확인됐다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.starnewskorea.com/sports/2026/12/24/2026122422085990976",
@@ -4048,19 +4061,6 @@
       "snippet": "클라우드 네이티브 및 AI 인프라를 위한 쿠버네티스 자동화 플랫폼 기업 CAST AI(캐스트 AI)가 KT와 전략적 파트너십을 체결했다. 양사는 CAST AI의 AI 에이전트 플랫폼 ‘김치 소프트웨어 팩토리(Kimchi Software Factory)’와 KT의 AI 추론 플랫폼 ‘토큰팩토리(Token Factory)’를 연계하는 방안을 비롯해...",
       "is_important": false,
       "summary_line": "클라우드 네이티브 및 AI 인프라를 위한 쿠버네티스 자동화 플랫폼 기업 CAST AI(캐스트 AI)가 KT와 전략적 파트너십을 체결했다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.venturesquare.net/1139339/",
-      "title": "소스코드 해외 전송 없이 AI로 개발한다…CAST AI·KT, 국내 데이터센터...",
-      "press": "벤처스퀘어",
-      "reporter": "",
-      "time_text": "29분 전",
-      "published_ts": 1797938694,
-      "published_at": "2026-12-22 20:24:54",
-      "snippet": "개인식별정보(PII)를 가리는 마스킹 기능과 전체 작업 이력을 기록하는 감사 로그 기능도 갖췄다. KT의 토큰팩토리는 기업이 AI 모델의 추론 비용을 관리하면서 서비스를 이용할 수 있도록 지원하는 플랫폼이다. KT가 제공하는 모델의 추론 작업은 국내 KT 데이터센터에서 처리한다. 양사는 김치...",
-      "is_important": false,
-      "summary_line": "개인식별정보(PII)를 가리는 마스킹 기능과 전체 작업 이력을 기록하는 감사 로그 기능도 갖췄다."
     }
   ]
 }
