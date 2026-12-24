@@ -66,6 +66,27 @@ export class MotionReal {
       await loadScript(TFJS_URL);
       await loadScript(COCO_URL);
       if (!window.cocoSsd || !window.tf) throw new Error('COCO-SSD 라이브러리를 찾을 수 없습니다');
+      const tf = window.tf;
+      // initialize a TF.js backend; some GPUs / remote sessions stall WebGL init → fall back to CPU
+      let ready = false;
+      try {
+        ready = await Promise.race([
+          tf.ready().then(() => true),
+          new Promise((res) => setTimeout(() => res(false), 6000)),
+        ]);
+      } catch (e) {
+        ready = false;
+      }
+      if (!ready || !tf.getBackend()) {
+        try {
+          await tf.setBackend('cpu');
+          await tf.ready();
+          ready = !!tf.getBackend();
+        } catch (e2) {
+          ready = false;
+        }
+      }
+      if (!ready) throw new Error('TensorFlow.js 백엔드 초기화 시간 초과');
       this.model = await window.cocoSsd.load({ base: 'lite_mobilenet_v2' });
       this.status = 'ready';
     })();

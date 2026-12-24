@@ -425,6 +425,9 @@ function setMode(mode) {
   overlayKeys.face = null;
   overlayKeys.motion = null;
   if (state.source !== 'demo') ensureRealLoaded();
+  try {
+    history.replaceState(null, '', '#' + mode);
+  } catch (e) { /* noop */ }
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -728,7 +731,12 @@ function loop(now) {
 // ─────────────────────────────────────────────────────────────
 function boot() {
   UI.init();
-  UI.setActiveTab('face');
+  if (location.hash === '#motion') {
+    state.mode = 'motion';
+    UI.setActiveTab('motion');
+  } else {
+    UI.setActiveTab('face');
+  }
   UI.setActiveRule(0);
   UI.onRuleSelect = (i) => {
     if (engine.setRule(i)) {
@@ -759,6 +767,11 @@ function boot() {
   UI.clearLog('face');
   UI.clearLog('motion');
   UI.updateMotion(motionDemo.metrics);
+
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#motion') setMode('motion');
+    else if (location.hash === '#face') setMode('face');
+  });
 
   requestAnimationFrame(loop);
   window.__HUD_BOOTED__ = true;

@@ -28,6 +28,7 @@
 }
 
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
 html,body{margin:0; padding:0}
 html{-webkit-text-size-adjust:100%}
 body{

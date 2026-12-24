@@ -236,22 +236,51 @@ export function drawRadar(ctx, W, H, targets, nowSec, dt = 0.016) {
       ctx.fill();
       void m;
     }
+  }
 
-    // ID label
+  // ── ID labels (second pass, collision-avoiding) ──
+  ctx.font = '700 9.5px JetBrains Mono, monospace';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const labelRects = [];
+  for (const t of targets) {
+    const p = G(t.x, t.z);
+    const color = t.cls === 0 ? PURPLE : AMBER;
     const label = t.id;
-    ctx.font = '700 9.5px JetBrains Mono, monospace';
     const tw = ctx.measureText(label).width + 10;
-    const lx = p[0] - tw / 2;
-    const ly = p[1] - 25;
+    const th = 15;
+    const cands = [
+      [p[0] - tw / 2, p[1] - 25],
+      [p[0] - tw / 2, p[1] + 10],
+      [p[0] + 8, p[1] - 8],
+      [p[0] - tw - 8, p[1] - 8],
+      [p[0] - tw / 2, p[1] - 42],
+      [p[0] - tw / 2, p[1] + 27],
+    ];
+    let lx = 0;
+    let ly = 0;
+    let placed = false;
+    for (const [cx0, cy0] of cands) {
+      const rx = Math.max(2, Math.min(cx0, W - tw - 2));
+      const ry = Math.max(2, Math.min(cy0, H - th - 2));
+      const rect = { x: rx, y: ry, w: tw, h: th };
+      const hit = labelRects.some((r) => !(rect.x + rect.w <= r.x || rect.x >= r.x + r.w || rect.y + rect.h <= r.y || rect.y >= r.y + r.h));
+      if (!hit) {
+        labelRects.push(rect);
+        lx = rx;
+        ly = ry;
+        placed = true;
+        break;
+      }
+    }
+    if (!placed) continue;
     ctx.fillStyle = 'rgba(4,8,14,.78)';
-    ctx.fillRect(lx, ly, tw, 15);
+    ctx.fillRect(lx, ly, tw, th);
     ctx.strokeStyle = hexA(color, 0.55);
     ctx.lineWidth = 1;
-    ctx.strokeRect(lx + 0.5, ly + 0.5, tw - 1, 14);
+    ctx.strokeRect(lx + 0.5, ly + 0.5, tw - 1, th - 1);
     ctx.fillStyle = t.cls === 0 ? '#e3ccff' : '#ffe0a3';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(label, p[0], ly + 8);
+    ctx.fillText(label, lx + tw / 2, ly + th / 2 + 0.5);
   }
   // prune stale flashes
   for (const id of [...flashState.keys()]) {

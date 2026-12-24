@@ -327,10 +327,11 @@ export class MotionDemo {
 
     // targets far → near
     const sorted = [...this.targets].sort((a, b) => b.z - a.z);
-    for (const t of sorted) this._drawTarget(ctx, t, P, f, W, H);
+    const labelRects = [];
+    for (const t of sorted) this._drawTarget(ctx, t, P, f, W, H, labelRects);
   }
 
-  _drawTarget(ctx, t, P, f, W, H) {
+  _drawTarget(ctx, t, P, f, W, H, labelRects = []) {
     const color = t.cls === 0 ? '#a855f7' : '#f59e0b';
     const g = P(t.x, t.z);
     const h = (t.height / t.z) * f;
@@ -459,16 +460,35 @@ export class MotionDemo {
       ctx.restore();
     }
 
-    // label
+    // label (with collision-avoid stagger + canvas clamp)
     const label = `${t.id} · ${t.distance.toFixed(1)}m · ${t.speed.toFixed(1)}m/s${t.stopped ? ' · STOP' : ''}`;
-    const labelY = by - 21;
-    drawChipText(ctx, label, clamp(cx, bx + 40, W - 40), Math.max(4, labelY), {
-      color: t.cls === 0 ? '#ecd9ff' : '#ffe7b8',
-      bg: 'rgba(4,8,14,.8)',
-      border: hexA(color, 0.55),
-      size: 9.5,
-      align: 'center',
-    });
+    ctx.save();
+    ctx.font = '700 9.5px JetBrains Mono, monospace';
+    const tw = ctx.measureText(label).width + 12;
+    ctx.restore();
+    const lx = Math.max(4, Math.min(cx - tw / 2, W - tw - 4));
+    let ly = Math.max(4, by - 22);
+    let placed = false;
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const rect = { x: lx, y: ly, w: tw, h: 18 };
+      const hit = labelRects.some((r) => !(rect.x + rect.w <= r.x || rect.x >= r.x + r.w || rect.y + rect.h <= r.y || rect.y >= r.y + r.h));
+      if (!hit) {
+        labelRects.push(rect);
+        placed = true;
+        break;
+      }
+      ly -= 19;
+      if (ly < 3) break;
+    }
+    if (placed) {
+      drawChipText(ctx, label, lx + tw / 2, ly, {
+        color: t.cls === 0 ? '#ecd9ff' : '#ffe7b8',
+        bg: 'rgba(4,8,14,.82)',
+        border: hexA(color, 0.55),
+        size: 9.5,
+        align: 'center',
+      });
+    }
   }
 
   tick(now, dt, env) {
