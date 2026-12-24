@@ -375,11 +375,11 @@ button{font:inherit; color:inherit}
 @keyframes alertpulse{0%,100%{opacity:1} 50%{opacity:.55}}
 
 .split-main{display:flex; align-items:flex-start; gap:14px; justify-content:space-between}
-.split-main > div:first-child{flex:none}
+.split-main > div:first-child{flex:0 1 auto; min-width:0}
 .meters{flex:1; min-width:0; display:flex; flex-direction:column; gap:5px}
 .kv{display:flex; align-items:baseline; justify-content:space-between; gap:6px}
-.kv span{font:600 9.5px var(--mono); letter-spacing:.1em; color:var(--dim)}
-.kv b{font:700 11.5px var(--mono); color:#d9e6f4; font-variant-numeric:tabular-nums}
+.kv span{font:600 9.5px var(--mono); letter-spacing:.1em; color:var(--dim); white-space:nowrap}
+.kv b{font:700 11.5px var(--mono); color:#d9e6f4; font-variant-numeric:tabular-nums; white-space:nowrap}
 .meter{height:5px; border-radius:3px; background:#131b29; overflow:hidden}
 .meter i{display:block; height:100%; width:0%; border-radius:3px; background:linear-gradient(90deg, rgba(0,240,255,.5), var(--cyan)); box-shadow:0 0 8px rgba(0,240,255,.45)}
 .meter i.amber{background:linear-gradient(90deg, rgba(245,158,11,.5), var(--amber)); box-shadow:0 0 8px rgba(245,158,11,.4)}
@@ -589,6 +589,10 @@ button{font:inherit; color:inherit}
   .speed-group button{flex:1; height:38px; min-height:38px}
   .card{padding:11px 12px 10px; min-height:138px}
   .big{font-size:24px}
+  .split-main{flex-direction:column; align-items:stretch; gap:8px}
+  .split-main .meters{width:100%}
+  .stag{font-size:8.5px; letter-spacing:.07em; padding:3px 6px}
+  .stage-top,.stage-bottom{left:10px; right:10px}
   .tension-body{gap:10px}
   .gauge-wrap{width:46%}
   .gauge-num{font-size:30px}

@@ -603,8 +603,10 @@ export class FaceDemo {
     const bh = maxY - minY + padY * 2;
     const boxColor = alert ? COLORS.crimson : COLORS.cyan;
     drawBracketBox(ctx, bx, by, bw, bh, boxColor, Math.max(12, S * 0.055), 1.8, 0.85);
-    drawChipText(ctx, 'SUBJ-01 · MESH 478P', bx, by - 24, { color: '#d6f6ff', size: 9.5 });
-    drawChipText(ctx, `LOCK ${alert ? 'ALERT' : '98%'}`, bx + bw, by - 24, {
+    // keep canvas chips clear of the DOM stage-top tags on short (mobile) stages
+    const chipY = by - 24 >= 44 ? by - 24 : 44;
+    drawChipText(ctx, 'SUBJ-01 · MESH 478P', Math.max(6, bx), chipY, { color: '#d6f6ff', size: 9.5 });
+    drawChipText(ctx, `LOCK ${alert ? 'ALERT' : '98%'}`, Math.min(W - 6, bx + bw), chipY, {
       color: alert ? '#ffd0d0' : '#9df3ff', size: 9.5, align: 'right', border: alert ? 'rgba(239,68,68,.5)' : 'rgba(0,240,255,.3)',
     });
 
