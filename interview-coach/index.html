@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a0f">
+<title>SPEECH &amp; INTERVIEW COACH · AI 면접·스피치 코치 HUD</title>
+<meta name="description" content="브라우저에서 로컬로 동작하는 AI 면접·스피치 코치 HUD — 카메라 시선·자세 분석, 목소리 안정·속도·침묵 추적, 한국어 실시간 전사와 3인 면접관 관점 점수·개선 스피치 제안.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070a0f'/%3E%3Crect x='12.5' y='5' width='7' height='13' rx='3.5' fill='none' stroke='%2300f0ff' stroke-width='2'/%3E%3Cpath d='M8 15.5a8 8 0 0 0 16 0M16 23.5V28M11 28h10' fill='none' stroke='%2300f0ff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="./css/style.css">
+<script>
+window.__COACH_ERRORS__ = [];
+window.addEventListener('error', function (e) {
+  var msg = e && e.message ? e.message : 'resource error';
+  if (e && e.target && e.target.src) msg = 'resource failed: ' + e.target.src;
+  window.__COACH_ERRORS__.push(String(msg));
+}, true);
+window.addEventListener('unhandledrejection', function (e) {
+  var r = e ? e.reason : null;
+  window.__COACH_ERRORS__.push('rejection: ' + String(r && (r.stack || r.message) || r));
+});
+</script>
+</head>
+<body>
+<div id="app" class="app">
+
+  <!-- ══════════ TOP BAR ══════════ -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect x="15.5" y="6" width="9" height="16" rx="4.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M10 19.5a10 10 0 0 0 20 0M20 29.5V35M14 35h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M9 19.5v3M31 19.5v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+          <path d="M20 2v3M20 35v3M2 20h4M34 20h4" stroke="currentColor" stroke-width="1.4" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>SPEECH &amp; INTERVIEW COACH</h1>
+        <p>AI 면접·스피치 코치 HUD <span>·</span> ON-DEVICE ANALYSIS</p>
+      </div>
+    </div>
+    <div class="top-meta">
+      <span class="chip privacy" title="모든 분석은 이 브라우저 안에서 실행됩니다">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        <span>LOCAL ONLY</span>
+      </span>
+      <span class="chip" id="sourceChip"><i class="ldot cyan"></i><span id="sourceChipText">IDLE</span></span>
+      <span class="chip mono" id="clockChip">T+00:00.0</span>
+      <span class="chip mono" id="fpsChip">-- FPS</span>
+    </div>
+  </header>
+
+  <!-- ══════════ QUESTION BAR ══════════ -->
+  <section class="qbar panel" aria-label="면접 질문 선택">
+    <div class="qbar-row">
+      <span class="qlabel mono">QUESTION</span>
+      <div class="qpresets" id="qPresets" role="group" aria-label="질문 프리셋"></div>
+    </div>
+    <div class="qinput-row">
+      <input id="qInput" class="qinput" type="text" maxlength="160" autocomplete="off" spellcheck="false" placeholder="질문을 직접 입력하거나 위 프리셋을 선택하세요" aria-label="면접 질문">
+      <span class="qtip" id="qTip"></span>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTROLS ══════════ -->
+  <section class="controls panel" aria-label="세션 컨트롤">
+    <button class="btn primary" id="btnDemo" title="카메라·마이크 권한 없이 즉시 체험하는 시뮬레이션 세션">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5.5v13l11-6.5z"/></svg>
+      <span>데모 보기</span>
+    </button>
+    <button class="btn primary-alt" id="btnStart" title="카메라·마이크·실시간 음성 인식으로 실제 연습을 시작합니다">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg>
+      <span>연습 시작</span>
+    </button>
+    <button class="btn icon-btn" id="btnFlip" title="전면 / 후면 카메라 전환" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a8 8 0 0 1 14-3l2 2M20 16a8 8 0 0 1-14 3l-2-2"/><path d="M20 3v4h-4M4 21v-4h4"/></svg>
+      <span>전환</span>
+    </button>
+    <label class="btn file-btn" title="녹화된 영상 파일을 올려 시선·자세·음성 안정을 분석합니다">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9l6 6v8H4z"/><path d="M13 5v6h6"/></svg>
+      <span>영상 업로드</span>
+      <input type="file" id="fileInput" accept="video/*" hidden>
+    </label>
+    <button class="btn danger" id="btnStop" disabled title="세션을 끝내고 점수 리포트를 엽니다">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+      <span>중지 &amp; 리포트 보기</span>
+    </button>
+    <button class="btn ghost quick-report" id="btnQuickReport" hidden title="데모 세션의 전체 리포트를 바로 엽니다">샘플 리포트 바로 보기</button>
+  </section>
+
+  <!-- ══════════ NOTICE ══════════ -->
+  <div class="notice" id="notice" role="alert" hidden></div>
+
+  <!-- ══════════ LIVE HUD ══════════ -->
+  <main id="hudView">
+    <div class="hud-grid">
+      <section class="stage-col panel" aria-label="라이브 스테이지">
+        <div class="stage" id="stage">
+          <video id="camVideo" playsinline autoplay muted aria-label="카메라 프리뷰"></video>
+          <video id="uploadVideo" playsinline preload="metadata" aria-label="업로드 영상" hidden></video>
+          <canvas id="hudCanvas" aria-label="실시간 분석 오버레이"></canvas>
+          <div class="stage-idle" id="stageIdle">
+            <div class="idle-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="idle-title mono">READY</div>
+            <p><b>데모 보기</b>로 권한 없이 바로 체험하거나, <b>연습 시작</b>으로 카메라·마이크를 켜세요.</p>
+            <p class="idle-fine mono">NO CAMERA FEED · ALL ANALYSIS STAYS ON THIS DEVICE</p>
+          </div>
+          <button id="btnUploadPlay" class="stage-play" type="button" hidden>▶ 영상 재생</button>
+        </div>
+
+        <!-- uploaded-video playback controls -->
+        <div class="playbar" id="playbar" hidden>
+          <button class="btn sm" id="btnPlayPause" type="button">일시정지</button>
+          <input type="range" id="seekSlider" class="seek" min="0" max="100" step="0.05" value="0" aria-label="재생 위치">
+          <span class="mono play-time" id="playTime">00:00 / 00:00</span>
+          <select id="speedSel" class="sel sm" aria-label="재생 속도">
+            <option value="0.5">0.5x</option>
+            <option value="1" selected>1x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2x</option>
+          </select>
+        </div>
+
+        <!-- audio waveform -->
+        <div class="wave-wrap">
+          <canvas id="waveCanvas" aria-label="실시간 오디오 파형"></canvas>
+          <div class="wave-meta">
+            <span class="mono wave-db" id="waveDb">-∞ dB</span>
+            <span class="wave-legend"><i class="wl-cyan"></i>발화 <i class="wl-amber"></i>떨림 의심 <i class="wl-dim"></i>침묵</span>
+          </div>
+        </div>
+
+        <!-- live event timeline -->
+        <div class="mini-timeline" aria-label="실시간 이벤트 타임라인">
+          <div class="mt-labels"><span class="mono">EVENT TIMELINE</span><span id="mtCount" class="mono">0 EVENTS</span></div>
+          <div class="mt-track">
+            <div class="mt-fill" id="mtProgress"></div>
+            <div class="mt-marks" id="mtMarkers"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side-col">
+        <!-- ── telemetry tiles ── -->
+        <section class="tiles" aria-label="실시간 텔레메트리">
+          <div class="tile tile-gaze">
+            <div class="t-head"><span class="t-name">시선 정면 유지율</span><span class="t-en mono">GAZE LOCK</span></div>
+            <div class="t-main"><strong id="tGazeVal">—</strong><span class="t-unit">%</span><span class="t-state" id="tGazeState">대기</span></div>
+            <div class="t-bar cyan"><i id="tGazeBar"></i></div>
+            <div class="t-sub" id="tGazeSub">정면 응시를 측정합니다</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">고개 각도</span><span class="t-en mono">HEAD POSE</span></div>
+            <div class="pose-grid">
+              <div><span>PITCH</span><b id="tPitch" class="mono">—</b></div>
+              <div><span>YAW</span><b id="tYaw" class="mono">—</b></div>
+              <div><span>ROLL</span><b id="tRoll" class="mono">—</b></div>
+            </div>
+            <div class="t-sub" id="tPoseSub">고개 안정도 —</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">깜빡임 · 입술 활동</span><span class="t-en mono">BLINK / LIP</span></div>
+            <div class="t-main"><strong id="tBlinkRate">—</strong><span class="t-unit">회/분</span><span class="t-state" id="tBlinkCount">0회</span></div>
+            <div class="t-bar amber"><i id="tLipBar"></i></div>
+            <div class="t-sub" id="tLipSub">입술 활동 —</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">목소리 안정</span><span class="t-en mono">VOICE STABILITY</span></div>
+            <div class="t-main"><strong id="tDb">—</strong><span class="t-unit">dB</span><span class="t-state" id="tTremorState">대기</span></div>
+            <div class="t-bar purple"><i id="tTremorBar"></i></div>
+            <div class="t-sub" id="tTremorSub">떨림 지수 —</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">침묵 · 휴지</span><span class="t-en mono">PAUSE TRACKER</span></div>
+            <div class="t-main"><strong id="tSilenceNow">0.0</strong><span class="t-unit">초 현재 침묵</span><span class="t-state" id="tLongPause">긴 침묵 0</span></div>
+            <div class="t-sub" id="tPauseSub">침묵 비율 —</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">말하기 속도</span><span class="t-en mono">SPEECH RATE</span></div>
+            <div class="t-main"><strong id="tRateVal">—</strong><span class="t-unit">음절/분</span><span class="t-state" id="tRateState">대기</span></div>
+            <div class="t-bar rate"><i id="tRateBar"></i></div>
+            <div class="t-sub" id="tRateSub">권장 260–360음절/분</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">AI 인식 명확도</span><span class="t-en mono">STT CLARITY</span></div>
+            <div class="t-main"><strong id="tClarityVal">—</strong><span class="t-unit">%</span><span class="t-state" id="tClarityState">대기</span></div>
+            <div class="t-bar emerald"><i id="tClarityBar"></i></div>
+            <div class="t-sub" id="tClaritySub">저신뢰 구간 —</div>
+          </div>
+
+          <div class="tile">
+            <div class="t-head"><span class="t-name">추임새 · 답변 시간</span><span class="t-en mono">FILLERS / TIMER</span></div>
+            <div class="t-main"><strong id="tFillerCount">0</strong><span class="t-unit">회 추임새</span><span class="t-state mono" id="tTimer">00:00</span></div>
+            <div class="t-sub" id="tFillerSub">감지된 추임새 없음</div>
+          </div>
+        </section>
+
+        <!-- ── live transcript ── -->
+        <section class="transcript panel" aria-label="실시간 한국어 전사">
+          <header class="tr-head">
+            <h2>LIVE TRANSCRIPT <span class="mono">KO-KR</span></h2>
+            <div class="tr-legend">
+              <span><i class="hl-filler">추임새</i></span>
+              <span><i class="hl-low">AI가 헷갈린 발음/단어</i></span>
+            </div>
+          </header>
+          <div id="transcriptBox" class="transcript-box" aria-live="polite"><span class="tr-empty">연습을 시작하면 말한 내용이 여기에 실시간으로 쌓입니다.</span></div>
+          <div class="tr-foot" id="trStatus">대기 중</div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ══════════ REPORT VIEW ══════════ -->
+  <main id="reportView" hidden></main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="foot">
+    <p class="foot-privacy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      모든 분석은 이 브라우저 안에서만 실행됩니다. 영상·음성·전사·점수는 서버로 전송·저장되지 않습니다.
+    </p>
+    <p class="foot-fine">
+      음성 인식은 브라우저 내장 Web Speech API를 사용하며, 브라우저(예: Chrome)에 따라 인식 엔진이 외부 음성 서비스와 통신할 수 있습니다. ‘내 OpenAI API 키’를 직접 입력한 경우에만 해당 요청이 OpenAI로 전송됩니다.
+      측정 수치는 참고용 추정치이며 실제 면접 결과를 보장하지 않습니다.
+    </p>
+  </footer>
+</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
