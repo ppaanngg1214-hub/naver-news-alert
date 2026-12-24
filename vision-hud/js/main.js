@@ -324,6 +324,29 @@ function resetVideoControls() {
   [...e.speedGroup.children].forEach((b) => b.classList.toggle('active', b.dataset.speed === '1'));
 }
 
+function fmtDur(dur) {
+  return isFinite(dur) && dur > 0 ? fmtMMSS(dur) : '--:--';
+}
+
+// MediaRecorder-style WebM files report duration = Infinity until fully scanned;
+// seeking far ahead forces Chrome to resolve the real duration.
+function probeDurationIfNeeded() {
+  if (isFinite(videoEl.duration)) return;
+  const onDur = () => {
+    if (isFinite(videoEl.duration) && videoEl.duration > 0) {
+      videoEl.removeEventListener('durationchange', onDur);
+      try {
+        videoEl.currentTime = 0;
+        const p = videoEl.play();
+        if (p && p.catch) p.catch(() => {});
+      } catch (e) { /* noop */ }
+      UI.els.videoTime.textContent = `00:00 / ${fmtDur(videoEl.duration)}`;
+    }
+  };
+  videoEl.addEventListener('durationchange', onDur);
+  try { videoEl.currentTime = 1e7; } catch (e) { /* noop */ }
+}
+
 function switchToVideo(file) {
   if (!file) return;
   if (state.recording) stopRecording();
@@ -625,7 +648,8 @@ function bindToolbar() {
     if (state.source === 'video') {
       e.seek.value = '0';
       e.seek.style.setProperty('--p', '0%');
-      e.videoTime.textContent = `00:00 / ${fmtMMSS(videoEl.duration || 0)}`;
+      e.videoTime.textContent = `00:00 / ${fmtDur(videoEl.duration)}`;
+      if (!isFinite(videoEl.duration)) probeDurationIfNeeded();
     }
   });
   e.seek.addEventListener('pointerdown', () => { state.seeking = true; });
@@ -633,8 +657,9 @@ function bindToolbar() {
   e.seek.addEventListener('input', () => {
     if (state.source !== 'video') return;
     const dur = videoEl.duration || 0;
+    if (!isFinite(dur) || dur <= 0) return;
     const frac = Number(e.seek.value) / 1000;
-    if (dur > 0) videoEl.currentTime = frac * dur;
+    videoEl.currentTime = frac * dur;
     e.seek.style.setProperty('--p', `${frac * 100}%`);
   });
   [...e.speedGroup.children].forEach((b) => {
@@ -716,11 +741,12 @@ function loop(now) {
     UI.setClock(fmtElapsed(elapsed, 1), fpsSmooth);
     if (state.recording) UI.setRecUI(true, state.recSecs);
     if (state.source === 'video' && !state.seeking) {
-      const dur = videoEl.duration || 0;
-      const pct = dur > 0 ? clamp(videoEl.currentTime / dur, 0, 1) : 0;
+      const dur = videoEl.duration;
+      const hasDur = isFinite(dur) && dur > 0;
+      const pct = hasDur ? clamp(videoEl.currentTime / dur, 0, 1) : 0;
       UI.els.seek.value = String(Math.round(pct * 1000));
       UI.els.seek.style.setProperty('--p', `${pct * 100}%`);
-      UI.els.videoTime.textContent = `${fmtMMSS(videoEl.currentTime || 0)} / ${fmtMMSS(dur)}`;
+      UI.els.videoTime.textContent = `${fmtMMSS(videoEl.currentTime || 0)} / ${hasDur ? fmtMMSS(dur) : '--:--'}`;
       UI.els.playIconPath.setAttribute('d', videoEl.paused ? 'M8 5v14l11-7z' : 'M7 5h4v14H7zM13 5h4v14h-4z');
     }
   }
