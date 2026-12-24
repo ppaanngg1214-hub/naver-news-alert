@@ -553,7 +553,7 @@ button{font:inherit; color:inherit}
   padding:0 2px 5px; font:600 8.5px var(--mono); letter-spacing:.12em; color:var(--dim); border-bottom:1px solid rgba(52,74,102,.4);
 }
 @media (max-width:560px){
-  .rost-row, .rost-head{grid-template-columns:46px 0px minmax(0,.9fr) minmax(0,.8fr) minmax(0,1fr) auto; gap:6px}
+  .rost-row, .rost-head{grid-template-columns:44px minmax(0,.9fr) minmax(0,.95fr) minmax(0,.9fr) auto; gap:6px; font-size:10.5px}
   .rost-row .rkind, .rost-head .rkind{display:none}
 }
 
