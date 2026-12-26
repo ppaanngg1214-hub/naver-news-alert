@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 20:30:41",
+  "updated_at": "2026-12-26 21:06:33",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003321_37004.html",
+      "title": "1순위 신인 이동근의 덩크쇼‥KT 3연패 탈출",
+      "press": "MBC",
+      "reporter": "",
+      "time_text": "34분 전",
+      "published_ts": 1798284752,
+      "published_at": "2026-12-26 20:32:32",
+      "snippet": "오늘은 전체 1순위로 뽑힌 KT 이동근 선수가 화끈한 덩크쇼로 팀의 3연패 탈출에 앞장섰습니다. 김수근 기자입니다. ◀ 리포트 ▶ 연패 탈출이 간절했던 KT 선수들은 1쿼터부터 남다른 집중력을 발휘했습니다. 전성현이 3점슛을 꽂아 넣고 상대 반칙까지 이끌어 내 4점 플레이를 만들어냈습니다. 허벅지를...",
+      "is_important": false,
+      "summary_line": "오늘은 전체 1순위로 뽑힌 KT 이동근 선수가 화끈한 덩크쇼로 팀의 3연패 탈출에 앞장섰습니다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97470",
@@ -4059,19 +4072,6 @@
       "snippet": "쉽게 말하면 엔비디아 GPU의 대안을 노리는 국내 AI 칩 스타트업으로, 전력 효율과 운영 비용 절감을 앞세워 kt cloud, SK텔레콤 같은 곳에 공급 중이다. 안내문에 따르면 사고는 2026년 16일부터 17일 사이 벌어졌다. 외부 공격자가 탈취한 인증정보로 일부 정보시스템에 비인가 접근했고, 조사 결과...",
       "is_important": false,
       "summary_line": "쉽게 말하면 엔비디아 GPU의 대안을 노리는 국내 AI 칩 스타트업으로, 전력 효율과 운영 비용 절감을 앞세워 kt cloud, SK텔레콤 같은 곳에 공급 중이다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.globale.co.kr/news/articleView.html?idxno=42454",
-      "title": "리벨리온 시스템 비인가 접근···ID·이름·비밀번호 해시값 등 유출",
-      "press": "글로벌E",
-      "reporter": "",
-      "time_text": "4분 전",
-      "published_ts": 1798014619,
-      "published_at": "2026-12-23 17:30:19",
-      "snippet": "리벨리온 주식회사에서 외부 공격자의 비인가 접근으로 이용자 개인정보가 유출되는 보안 사고가 발생했다. 이 회사는 이미 만들어진 AI 모델을... 쉽게 말하면 엔비디아 GPU의 대안을 노리는 국내 AI 칩 스타트업으로, 전력 효율과 운영 비용 절감을 앞세워 kt cloud, SK텔레콤 같은 곳에 공급 중이다....",
-      "is_important": false,
-      "summary_line": "리벨리온 주식회사에서 외부 공격자의 비인가 접근으로 이용자 개인정보가 유출되는 보안 사고가 발생했다."
     }
   ]
 }
