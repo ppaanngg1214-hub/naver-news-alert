@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 04:14:21",
+  "updated_at": "2026-12-27 04:51:44",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.g-enews.com/view.php?ud=202612261754069601fbbec65dfb_1",
+      "title": "[2027 한국 방산 대전환 ② KAI] 세계 재무장은 KAI에 큰 기회, FA-50 수출...",
+      "press": "글로벌이코노믹",
+      "reporter": "",
+      "time_text": "35분 전",
+      "published_ts": 1798312604,
+      "published_at": "2026-12-27 04:16:44",
+      "snippet": "페루는 앞서 KT-1P 훈련기 20대를 도입하면서 최초 4대는 한국에서 생산하고 나머지 16대는 현지에서 생산하는 방식으로 KAI와 협력했다. 훈련기 공동생산으로 시작한 양국의 항공산업 협력이 경전투기 부품 제작으로 확대된 것이다. 김주원 글로벌이코노믹 기자",
+      "is_important": false,
+      "summary_line": "페루는 앞서 KT-1P 훈련기 20대를 도입하면서 최초 4대는 한국에서 생산하고 나머지 16대는 현지에서 생산하는 방식으로 KAI와 협력했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639365",
@@ -4059,19 +4072,6 @@
       "snippet": "국내에서도 자체 AI 비서를 보유한 KT와 LG유플러스가 피클과 손을 잡았습니다. KT는 피클에 AI 인프라와 통신 기술을 제공하고, LG유플러스는 익시오와의 연계는 물론 커머스 분야까지 협력하기로 했습니다. 플랫폼 확보가 AI 비서의 운명을 좌우하는 만큼 이른바 '적과의 동침'까지 불사하는 겁니다. 정부도...",
       "is_important": false,
       "summary_line": "국내에서도 자체 AI 비서를 보유한 KT와 LG유플러스가 피클과 손을 잡았습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325279&inflow=N",
-      "title": "KT인베스트먼트, 역대 최대 800억 펀드…AI 밸류체인 투자 확대",
-      "press": "뉴스토마토",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1798017776,
-      "published_at": "2026-12-23 18:22:56",
-      "snippet": "뉴스토마토 = 이지은 기자 | KT인베스트먼트가 설립 이후 최대 규모인 800억원의 펀드를 결성했습니다. 반도체·디스플레이부터 인공지능(AI) 모델, 피지컬 AI까지 AI 밸류체인 전반으로 투자를 확대합니다. 재무적 투자 성과를 넘어 유망 기술 기업을 선제적으로 발굴하고 KT그룹의 전략적 투자와 사업...",
-      "is_important": false,
-      "summary_line": "KT인베스트먼트가 설립 이후 최대 규모인 800억원의 펀드를 결성했습니다."
     }
   ]
 }
