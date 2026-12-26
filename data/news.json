@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 19:19:58",
+  "updated_at": "2026-12-26 19:56:44",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97470",
+      "title": "정관장, DB에 4쿼터 역전승…부상 악재 딛고 단독 선두",
+      "press": "미디어파인",
+      "reporter": "",
+      "time_text": "24분 전",
+      "published_ts": 1798281164,
+      "published_at": "2026-12-26 19:32:44",
+      "snippet": "수원 kt는 홈에서 부산 KCC를 87-78로 제압하고 3연패에서 벗어났다. kt는 10승 14패로 9위를 유지했고, 허훈이 햄스트링 부상으로 결장한 KCC는 11승 15패로 8위에 머물렀다. kt는 배스가 29점 10리바운드 7어시스트로 승리를 이끌었고 김선형과 문정현이 각각 13점과 11점을 지원했다. KCC에서는 킹이 19점...",
+      "is_important": false,
+      "summary_line": "수원 kt는 홈에서 부산 KCC를 87-78로 제압하고 3연패에서 벗어났다."
+    },
     {
       "keyword": "KT",
       "url": "http://www.osen.co.kr/article/G1112928250",
@@ -4059,19 +4072,6 @@
       "snippet": "리벨리온 주식회사에서 외부 공격자의 비인가 접근으로 이용자 개인정보가 유출되는 보안 사고가 발생했다. 이 회사는 이미 만들어진 AI 모델을... 쉽게 말하면 엔비디아 GPU의 대안을 노리는 국내 AI 칩 스타트업으로, 전력 효율과 운영 비용 절감을 앞세워 kt cloud, SK텔레콤 같은 곳에 공급 중이다....",
       "is_important": false,
       "summary_line": "리벨리온 주식회사에서 외부 공격자의 비인가 접근으로 이용자 개인정보가 유출되는 보안 사고가 발생했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325221&inflow=N",
-      "title": "(통신 일자리 지각변동)②통신사의 미래는 'AI'…고용 없는 성장 되나",
-      "press": "뉴스토마토",
-      "reporter": "",
-      "time_text": "6분 전",
-      "published_ts": 1798014499,
-      "published_at": "2026-12-23 17:28:19",
-      "snippet": "KT(030200)의 AI·IT 사업 매출과 자회사 KT클라우드 매출은 각각 3.1%, 27.4% 증가했지만 KT 본사 직원 수는 13.2% 감소했습니다. AI가 통신사들의 새로운 매출원인 동시에 기존 통신사업의 생산성을 높이는 수단으로 활용되면서 신사업의 성장이 과거와 같은 고용 확대로 이어지는 데에는 한계가 있다는...",
-      "is_important": false,
-      "summary_line": "KT(030200)의 AI·IT 사업 매출과 자회사 KT클라우드 매출은 각각 3.1%, 27.4% 증가했지만 KT 본사 직원 수는 13.2% 감소했습니다."
     }
   ]
 }
