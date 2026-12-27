@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:15:12",
+  "updated_at": "2026-12-28 07:55:05",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612280654559371d0a8833aad_23",
+      "title": "[오늘의 AI] '모두의 AI', 이름만 말하면 전화 대행...CU는 챗GPT로 편의...",
+      "press": "빅데이터뉴스",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1798410724,
+      "published_at": "2026-12-28 07:32:04",
+      "snippet": "◆ 이음큐브(KT) — 코드 작성 정식 지원, KTX 예매 기능 추가 KT의 '이음큐브'는 코드 작성을 요청하면 코드를 만들고도 지원하지 않는 기능이라고 안내하던 문제를 고쳐, 코드 작성과 실행 예시를 정식으로 제공한다. 오는 31일부터는 대화만으로 KTX 운행 정보와 남은 좌석을 조회하고, 조건에 맞는 열차를...",
+      "is_important": true,
+      "important_sentence": "◆ 이음큐브(KT) — 코드 작성 정식 지원, KTX 예매 기능 추가 KT의 '이음큐브'는 코드 작성을 요청하면 코드를 만들고도 지원하지 않는 기능이라고 안내하던 문제를 고쳐, 코드 작성과 실행 예시를 정식으로 제공한다.",
+      "summary_line": "오는 31일부터는 대화만으로 KTX 운행 정보와 남은 좌석을 조회하고, 조건에 맞는 열차를..."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372863",
+      "title": "﻿[2026 산업결산-IT] AI 투자 전면전…플랫폼·통신, 수익성 시험대",
+      "press": "파이낸셜투데이",
+      "reporter": "",
+      "time_text": "29분 전",
+      "published_ts": 1798410364,
+      "published_at": "2026-12-28 07:26:04",
+      "snippet": "◆KT·LG유플러스, 기업용 AI와 인프라 확대 KT의 3분기 연결 매출은 6조9975억원, 영업이익은 5053억원으로 전년 동기 대비 각각 1.8%, 6.1% 감소했다. 지난해 반영된 일회성 부동산 분양이익의 기저효과에 고객 보답 프로그램과 AI 전환(AX) 사업 비용이 겹쳤다. 반면 1~9월 누적 AX 매출은 1조1119억원으로 11.9...",
+      "is_important": false,
+      "summary_line": "◆KT·LG유플러스, 기업용 AI와 인프라 확대 KT의 3분기 연결 매출은 6조9975억원, 영업이익은 5053억원으로 전년 동기 대비 각각 1.8%, 6.1% 감소했다."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372863",
+      "title": "﻿[2026 산업결산-IT] AI 투자 전면전…플랫폼·통신, 수익성 시험대",
+      "press": "파이낸셜투데이",
+      "reporter": "",
+      "time_text": "29분 전",
+      "published_ts": 1798410364,
+      "published_at": "2026-12-28 07:26:04",
+      "snippet": "◆KT·LG유플러스, 기업용 AI와 인프라 확대 KT의 3분기 연결 매출은 6조9975억원, 영업이익은 5053억원으로 전년 동기 대비 각각 1.8%, 6.1% 감소했다.... 데이터 확보 경쟁도 정보 보안과 저작권, 개인정보 관리 비용을 동반한다. 통신사는 안정적인 설비 운영 능력과 기업 고객의 수요를, 플랫폼은 서비스...",
+      "is_important": false,
+      "summary_line": "◆KT·LG유플러스, 기업용 AI와 인프라 확대 KT의 3분기 연결 매출은 6조9975억원, 영업이익은 5053억원으로 전년 동기 대비 각각 1.8%, 6.1% 감소했다...."
+    },
     {
       "keyword": "다크웹",
       "url": "https://www.newscj.com/news/articleView.html?idxno=3460907",
@@ -4086,45 +4126,6 @@
       "snippet": "개인정보의 별도 열람·삭제 요청 절차와 서비스 내부에서 제공되는 데이터 삭제 기능을 구분해야 하는 이유다. 한편 피클은 지난 22일 KT 및 LG유플러스와 각각 업무협약을 체결했다. 국내 통신사업자들과 AI 인프라 및 대리통화 인증체계 등의 구축을 추진하면서 국내 개인용 AI 에이전트 시장에서 사업 영역을...",
       "is_important": false,
       "summary_line": "개인정보의 별도 열람·삭제 요청 절차와 서비스 내부에서 제공되는 데이터 삭제 기능을 구분해야 하는 이유다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
-      "title": "[KT그룹 역할추적]① 박윤영 내년 MWC 기조연설… 계열사 대표들 사업 재...",
-      "press": "뉴스클레임",
-      "reporter": "",
-      "time_text": "1시간 전",
-      "published_ts": 1798094403,
-      "published_at": "2026-12-24 15:40:03",
-      "snippet": "개인정보위는 KT에 개인정보보호 관리체계 개선대책을 수립해 보고하도록 요구했다. 이동통신망의 정보보호 및 개인정보보호 관리체계(ISMS-P) 인증도 권고했다. 사물인터넷(IoT) 등 기타 회선을 제외한 이동통신 가입자는 지난 7월 1480만7000명에서 9월 1483만1000명으로 증가했다. 월별 가입자당평균매출...",
-      "is_important": true,
-      "summary_line": "개인정보위는 KT에 개인정보보호 관리체계 개선대책을 수립해 보고하도록 요구했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.skbroadband.com/news/articleView.html?idxno=246965",
-      "title": "세종시 재난방송협의회 출범…신속한 재난정보 전달",
-      "press": "SK브로드밴드",
-      "reporter": "",
-      "time_text": "16분 전",
-      "published_ts": 1798092324,
-      "published_at": "2026-12-24 15:05:24",
-      "snippet": "협의회에는 SK브로드밴드 세종방송과 KBS대전방송총국, CMB, KT 등 지역 방송사와 유관기관 관계자들이 참여했습니다. 첫 회의에서는 재난방송 실시기준과 세종시·방송사업자 간 협력방안 등 2개 안건을 심의해 원안 가결했습니다. 영상편집 : 이예도",
-      "is_important": false,
-      "summary_line": "협의회에는 SK브로드밴드 세종방송과 KBS대전방송총국, CMB, KT 등 지역 방송사와 유관기관 관계자들이 참여했습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438872",
-      "title": "KT, AI 옥석 가리기…\"서빙로봇 정리부터 800억펀드까지\"",
-      "press": "데일리한국",
-      "reporter": "",
-      "time_text": "18분 전",
-      "published_ts": 1798092204,
-      "published_at": "2026-12-24 15:03:24",
-      "snippet": "KT 광화문 사옥 전경. 사진=데일리한국 KT가 '인공지능 전환(AX) 플랫폼 컴퍼니'를 목표로 통신 서비스를 포함한 여러 분야에 인공지능(AI)을 적용해 주목된다. 기존 사업의 재편, 다른 기업과 협업을 강화하면서 옥석 가리기에도 힘쓰고 있다. 24일 업계에 따르면 KT는 이달 'AI 서빙로봇' 사업 중단, '피클...",
-      "is_important": false,
-      "summary_line": "KT 광화문 사옥 전경."
     }
   ]
 }
