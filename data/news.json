@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:27:49",
+  "updated_at": "2026-12-29 08:17:02",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,73 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.wsobi.com/news/articleView.html?idxno=400933",
+      "title": "KT-KT인베스트먼트, 기업용 5G '앱슬라이싱' 도입...800억원 규모 AI 투자...",
+      "press": "여성소비자신문",
+      "reporter": "",
+      "time_text": "3분 전",
+      "published_ts": 1798499642,
+      "published_at": "2026-12-29 08:14:02",
+      "snippet": "KT는 기업용 5G 서비스에 '앱슬라이싱' 기술을 도입했으며, KT인베스트먼트는 800억원 규모의 펀드를 결성해 AI·반도체 분야 투자 확대에 나섰다. KT가 스마트폰 한 대에서 용도에 맞춰 통신 경로를 분리하는 '앱슬라이싱'을 기업용 무선 서비스에 새롭게 도입했다고 12월 28일 밝혔다. 5G SA(단독모드...",
+      "is_important": false,
+      "summary_line": "KT는 기업용 5G 서비스에 '앱슬라이싱' 기술을 도입했으며, KT인베스트먼트는 800억원 규모의 펀드를 결성해 AI·반도체 분야 투자 확대에 나섰다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://m.sports.naver.com/basketball/article/065/0000307036",
+      "title": "[기록] ‘14점-7Reb-7Ast’ 고찬유, 2012~2013시즌 이후 역대 4번째 신인",
+      "press": "점프볼",
+      "reporter": "",
+      "time_text": "10분 전",
+      "published_ts": 1798499222,
+      "published_at": "2026-12-29 08:07:02",
+      "snippet": "SK에서 데뷔한 최준용은 2016년 11월 29일 부산 KT를 상대로 16점 8리바운드 7어시스트로 활약했다. 가장 최근 기록한 선수는 이승우다. 창원 LG에서 데뷔한 이승우는 2022년 2월 12일 서울 삼성과 맞대결에서 19점 10리바운드 7어시스트를 기록했다. 신인 선수가 일정 수준의 득점력과 함께 리바운드...",
+      "is_important": false,
+      "summary_line": "SK에서 데뷔한 최준용은 2016년 11월 29일 부산 KT를 상대로 16점 8리바운드 7어시스트로 활약했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.the-stock.kr/news/articleView.html?idxno=34191",
+      "title": "[물 만난 LS마린솔루션] ③ 빅테크가 깨운 30년 본업",
+      "press": "더스탁",
+      "reporter": "",
+      "time_text": "17분 전",
+      "published_ts": 1798498802,
+      "published_at": "2026-12-29 08:00:02",
+      "snippet": "1995년 KT가 회사를 세울 때만 해도 한국은 해저통신케이블을 깔고 고치는 일을 일본 등 외국 업체에 맡겼다. LS마린솔루션은 2년 뒤 일본 업체가... KT와 미국 AT&T, 일본 KDDI 등 케이블 주인들이 협의체를 꾸려 5년마다 입찰로 수리 업체를 뽑는다. 거제와 요코하마, 상하이에 수리선을 대기시켰다가 고장이...",
+      "is_important": false,
+      "summary_line": "1995년 KT가 회사를 세울 때만 해도 한국은 해저통신케이블을 깔고 고치는 일을 일본 등 외국 업체에 맡겼다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
+      "title": "AI 키우고 R&D 살린 과기정통부…사이버 보안은 숙제로",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "47분 전",
+      "published_ts": 1798497002,
+      "published_at": "2026-12-29 07:30:02",
+      "snippet": "이달 15일에는 SKT와 KT, 카카오가 참여하는 대국민 AI 서비스 '모두의 AI'가 출시됐다. 다만 출시 초기 접속 장애와 기초적인 추론 오류 등이 나타나면서... 지난 2021년 7월 KT가 국내 최초로 5G SA를 상용화한 데 이어 LG유플러스가 지난 11월 30일, SKT가 이달 1일 5G SA 전국망 상용화에 돌입했다. 5G SA는 LTE...",
+      "is_important": true,
+      "important_sentence": "이달 15일에는 SKT와 KT, 카카오가 참여하는 대국민 AI 서비스 '모두의 AI'가 출시됐다.",
+      "summary_line": "다만 출시 초기 접속 장애와 기초적인 추론 오류 등이 나타나면서..."
+    },
+    {
+      "keyword": "kt개인정보",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
+      "title": "AI 키우고 R&D 살린 과기정통부…사이버 보안은 숙제로",
+      "press": "디지털투데이",
+      "reporter": "",
+      "time_text": "47분 전",
+      "published_ts": 1798497002,
+      "published_at": "2026-12-29 07:30:02",
+      "snippet": "이달 15일에는 SKT와 KT, 카카오가 참여하는 대국민 AI 서비스 '모두의 AI'가 출시됐다. 다만 출시 초기 접속 장애와 기초적인 추론 오류 등이 나타나면서... 이달에는 NHN페이코에서 약 606만명의 개인정보가 유출됐고 LG CNS와 LG에너지솔루션, LG전자 등 LG 계열사에서도 침해사고가 발생했다. 과기정통부는...",
+      "is_important": true,
+      "important_sentence": "이달 15일에는 SKT와 KT, 카카오가 참여하는 대국민 AI 서비스 '모두의 AI'가 출시됐다.",
+      "summary_line": "다만 출시 초기 접속 장애와 기초적인 추론 오류 등이 나타나면서..."
+    },
     {
       "keyword": "KT",
       "url": "https://www.starnewskorea.com/sports/2026/12/29/2026122907151791871",
@@ -4067,75 +4134,6 @@
       "is_important": true,
       "important_sentence": "기자는 지난 24일 KT 컨소시엄이 대국민 AI 서비스 '모두의 AI'의 일환으로 선보인 '이음큐브'를 일상생활과 업무에 직접...",
       "summary_line": "KT가 참여해 개발한 AI 서비스에 KT의 기술 탈취 의혹을 물으면 어떤 답변이 돌아올까."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253383?sid=105",
-      "title": "[AI 비서②] 결제는 AI가, 책임은 이용자가… \"오작동 책임 전가는 약관...",
-      "press": "디지털데일리",
-      "reporter": "",
-      "time_text": "34분 전",
-      "published_ts": 1798318871,
-      "published_at": "2026-12-27 06:01:11",
-      "snippet": "KT '이음큐브'는 회사의 고의·과실로 생긴 손해는 법령에 따라 책임진다고 밝혔고, 카카오 '톡톡박사'는 별도 손해배상 조항을 두지 않았다. ◆\"귀속은 인정하되 책임 전가는 안 돼\" 전문가들은 '누구의 거래인가'와 '누가 손해를 지는가'를 나눠 봐야 한다고 지적한다. 최경진 가천대 법학과 교수 겸...",
-      "is_important": true,
-      "important_sentence": "KT '이음큐브'는 회사의 고의·과실로 생긴 손해는 법령에 따라 책임진다고 밝혔고, 카카오 '톡톡박사'는 별도 손해배상 조항을 두지 않았다.",
-      "summary_line": "◆\"귀속은 인정하되 책임 전가는 안 돼\" 전문가들은 '누구의 거래인가'와 '누가 손해를 지는가'를 나눠 봐야 한다고 지적한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124965",
-      "title": "[4th리포트] AI 에이전트의 거짓말…국민 일상·기업 업무 맡겨도 되나",
-      "press": "포쓰저널",
-      "reporter": "",
-      "time_text": "35분 전",
-      "published_ts": 1798318811,
-      "published_at": "2026-12-27 06:00:11",
-      "snippet": "한국에서는 과학기술정보통신부가 지난 15일 SK텔레콤·카카오·KT와 함께 전 국민 대상 AI 서비스인 '모두의 AI'(모두아이)를 출시했다. 전화와 문자, 메신저, TV 등을 통해 AI를 이용할 수 있도록 하고 생활정보 검색에서 교통편 예매, 증명서 발급, 공공시설 예약 등으로 서비스 영역을 확대하는 사업이다....",
-      "is_important": true,
-      "important_sentence": "한국에서는 과학기술정보통신부가 지난 15일 SK텔레콤·카카오·KT와 함께 전 국민 대상 AI 서비스인 '모두의 AI'(모두아이)를 출시했다.",
-      "summary_line": "전화와 문자, 메신저, TV 등을 통해 AI를 이용할 수 있도록 하고 생활정보 검색에서 교통편 예매, 증명서 발급, 공공시설 예약 등으로 서비스 영역을 확대하는 사업이다...."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170845?sid=105",
-      "title": "‘수상한 전화’의 역발상…SKT 에이닷올, ‘직접 걸고 내 번호로’ 승...",
-      "press": "데일리안",
-      "reporter": "",
-      "time_text": "35분 전",
-      "published_ts": 1798318811,
-      "published_at": "2026-12-27 06:00:11",
-      "snippet": "KT도 고객센터 100번을 통해 '이음큐브'를 이용할 수 있도록 하는 등 전화 기반 AI 서비스가 확산하고 있다. 전화 기반 AI 서비스의 신뢰성을 뒷받침하는 요소는 본인 확인 체계다. 통신 3사는 2012년 본인확인기관으로 지정된 이후 온라인에서 주민등록번호를 대체하는 인증 수단을 제공해 왔다. 본인인증 앱...",
-      "is_important": true,
-      "important_sentence": "KT도 고객센터 100번을 통해 '이음큐브'를 이용할 수 있도록 하는 등 전화 기반 AI 서비스가 확산하고 있다.",
-      "summary_line": "전화 기반 AI 서비스의 신뢰성을 뒷받침하는 요소는 본인 확인 체계다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004093",
-      "title": "키즈폰 꼭 사야 할까…자급제·알뜰폰 쓰면 2년간 최대 25만원↓",
-      "press": "IT조선",
-      "reporter": "",
-      "time_text": "35분 전",
-      "published_ts": 1798318811,
-      "published_at": "2026-12-27 06:00:11",
-      "snippet": "27일 통신업계에 따르면 KT는 11월 27일 '산리오캐릭터즈 키즈폰'을 출시했다. SK텔레콤은 12월 15일 'ZEM폰 포켓몬 파이리 에디션'을, LG유플러스는 12월 23일 '무너폰3'를 각각 출시했다. SK텔레콤과 KT의 키즈폰은 삼성전자 갤럭시 A18 LTE를 기반으로 제작했다. 출고가는 각각 45만1000원이다....",
-      "is_important": false,
-      "summary_line": "27일 통신업계에 따르면 KT는 11월 27일 '산리오캐릭터즈 키즈폰'을 출시했다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170845?sid=105",
-      "title": "‘수상한 전화’의 역발상…SKT 에이닷올, ‘직접 걸고 내 번호로’ 승...",
-      "press": "데일리안",
-      "reporter": "",
-      "time_text": "35분 전",
-      "published_ts": 1798318811,
-      "published_at": "2026-12-27 06:00:11",
-      "snippet": "KT도 고객센터 100번을 통해 '이음큐브'를 이용할 수 있도록 하는 등 전화 기반 AI 서비스가 확산하고 있다. 전화 기반 AI 서비스의 신뢰성을 뒷받침하는... 본인확인이나 개인정보 조회가 필요한 업무는 맡길 수 없으며, 증명서 발급 등에 필요한 PASS 인증도 이용자가 직접 해야 한다. AI가 요청받은 업무와...",
-      "is_important": true,
-      "important_sentence": "KT도 고객센터 100번을 통해 '이음큐브'를 이용할 수 있도록 하는 등 전화 기반 AI 서비스가 확산하고 있다.",
-      "summary_line": "전화 기반 AI 서비스의 신뢰성을 뒷받침하는..."
     }
   ]
 }
