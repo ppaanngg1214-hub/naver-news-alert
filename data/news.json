@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:54:17",
+  "updated_at": "2026-12-29 04:43:31",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.donga.com/news/Sports/article/all/20261229/135280079/2",
+      "title": "“내년엔 다시 ‘0’에서 시작… 우승 100번해도 안 질릴것”",
+      "press": "동아일보",
+      "reporter": "",
+      "time_text": "A26면 TOP",
+      "published_ts": 1798487011,
+      "published_at": "2026-12-29 04:43:31",
+      "snippet": "지난달 8일 끝난 KT와의 한국시리즈(KS)에서 시리즈 전적 4승 1패로 개인 일곱 번째 우승 트로피를 들어 올린 최형우는 해가 채 바뀌기도 전에 ‘여덟 번째 반지’를 손에 넣기 위한 여정을 시작했다. 삼성 후배들과 함께 28일 미국 괌으로 개인 훈련을 떠난 것. 다음 달 25일 같은 장소에서 시작되는 팀의 1차...",
+      "is_important": false,
+      "summary_line": "지난달 8일 끝난 KT와의 한국시리즈(KS)에서 시리즈 전적 4승 1패로 개인 일곱 번째 우승 트로피를 들어 올린 최형우는 해가 채 바뀌기도 전에 ‘여덟 번째 반지’를 손에 넣기 위한 여정을 시작했다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.stnsports.co.kr/news/articleView.html?idxno=327032",
@@ -4122,19 +4135,6 @@
       "snippet": "사진=SK텔레콤 제공 이동통신 3사(SK텔레콤, KT, LG유플러스)가 연말연시를 맞아 각종 프로모션으로 소통에 나서고 있다. 다양한 멤버십 혜택뿐만 아니라... KT는 장기고객 100명과 12월 초대드림 행사를 진행했다. 사진=KT 제공 KT는 지난 18일부터 20일까지 장기고객 100가족을 초청해 겨울 스포츠와 가족 여행을...",
       "is_important": false,
       "summary_line": "SK텔레콤 제공 이동통신 3사(SK텔레콤, KT, LG유플러스)가 연말연시를 맞아 각종 프로모션으로 소통에 나서고 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099215",
-      "title": "SKT·KT·LGU+, 연말 멤버십 혜택 확대…장기고객 마케팅 경쟁",
-      "press": "신아일보",
-      "reporter": "",
-      "time_text": "28분 전",
-      "published_ts": 1798257057,
-      "published_at": "2026-12-26 12:50:57",
-      "snippet": "SK텔레콤, KT, LG유플러스 등 국내 이동통신 3사가 연말 맞이 멤버십을 혜택을 확대해 마케팅 경쟁을 본격화했다. 26일 통신업계에 따르면, SK텔레콤은 연말을 맞아 'T 멤버십'을 확대 운영해 고객 만족도 제고에 나선다. KT는 장기고객 대상 프로그램 '12월 초대드림'을 통해 겨울 시즌 혜택을 늘렸고...",
-      "is_important": false,
-      "summary_line": "SK텔레콤, KT, LG유플러스 등 국내 이동통신 3사가 연말 맞이 멤버십을 혜택을 확대해 마케팅 경쟁을 본격화했다."
     }
   ]
 }
