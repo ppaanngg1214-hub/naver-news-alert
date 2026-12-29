@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 20:33:27",
+  "updated_at": "2026-12-29 21:23:06",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://news.jtbc.co.kr/article/NB12335384?influxDiv=NAVER",
+      "title": "'3대3 출신' 3인방의 반란…코트 뒤흔든 무서운 신인들",
+      "press": "JTBC",
+      "reporter": "",
+      "time_text": "28분 전",
+      "published_ts": 1798545306,
+      "published_at": "2026-12-29 20:55:06",
+      "snippet": "KT 이동근, 가스공사 이주영, 현대모비스 김승우까지 겁없는 신인들이 거센 돌풍을 일으키고 있습니다. 오선민 기자입니다. [기자] KT가 94대65로 크게 앞선 4쿼터. 두 손으로 덩크슛을 내리꽂은 KT 이동근. 그런데 림에서 내려온 순간 얼굴을 찌푸립니다. 상대가 3점슛으로 추격을 해 28점차가 된 상황, KT는...",
+      "is_important": false,
+      "summary_line": "KT 이동근, 가스공사 이주영, 현대모비스 김승우까지 겁없는 신인들이 거센 돌풍을 일으키고 있습니다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=208192",
+      "title": "카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한...",
+      "press": "생생비즈플러스",
+      "reporter": "",
+      "time_text": "49분 전",
+      "published_ts": 1798544046,
+      "published_at": "2026-12-29 20:34:06",
+      "snippet": "또 SK텔레콤·KT·LG유플러스 등 통신 3사도 최근 정부와 함께한 '모두의 AI' 프로젝트를 통해 일제히 실행형 AI 서비스를 출시하고 시장 공략에 나선 만큼 AI 에이전트 시장 선점을 위한 경쟁이 치열해질 전망이다. 카카오는 29일 오후부터 카카오톡 기반 개인용 인공지능(AI) 에이전트 '하츠' 비공개 베타 테스트...",
+      "is_important": true,
+      "important_sentence": "또 SK텔레콤·KT·LG유플러스 등 통신 3사도 최근 정부와 함께한 '모두의 AI' 프로젝트를 통해 일제히 실행형 AI 서비스를 출시하고 시장 공략에 나선 만큼 AI 에이전트 시장 선점을 위한 경쟁이 치열해질 전망이다.",
+      "summary_line": "카카오는 29일 오후부터 카카오톡 기반 개인용 인공지능(AI) 에이전트 '하츠' 비공개 베타 테스트..."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/025/0003576000?sid=101",
@@ -4062,33 +4089,6 @@
       "snippet": "상용·오프로드 시장에서는 '위성 기본 탑재'가 차별화된 상품성으로 작동할 수 있다. 한국 통신사(SKT·KT·LGU+)와 전장 모뎀·안테나 업계 입장에서는 지리의 독자망 구축이 3GPP 비지상망(NTN) 기반 제휴 모델과 경쟁하며 차량용 위성 단말기 검토 압박을 키울 가능성이 있다. 진형근 글로벌이코노믹 기자",
       "is_important": false,
       "summary_line": "상용·오프로드 시장에서는 '위성 기본 탑재'가 차별화된 상품성으로 작동할 수 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232156447100700",
-      "title": "표준 올라탄 피클…네이버는 ‘개별 제휴’ 고수",
-      "press": "대한경제",
-      "reporter": "",
-      "time_text": "45분 전",
-      "published_ts": 1798402817,
-      "published_at": "2026-12-28 05:20:17",
-      "snippet": "KT와 LG유플러스는 22일 피클과 각각 업무협약(MOU)을 맺고 AI 인프라를 제공하기로 했다. 인프라 제공으로 벌 수익과 함께 소비자 대상(B2C) 사업을 확대할... KT도 같은 방식으로 피클을 활용할 것으로 보인다. 통신 시장에서 SK텔레콤을 추격하는 발판으로 피클을 삼을 수 있다는 것이다. 모빌리티 기업 엠블은...",
-      "is_important": false,
-      "summary_line": "KT와 LG유플러스는 22일 피클과 각각 업무협약(MOU)을 맺고 AI 인프라를 제공하기로 했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231429146940624",
-      "title": "[KT 아픈 자회사] 새 대표 맞는 계열사 4곳… 공통점은 이익 감소",
-      "press": "대한경제",
-      "reporter": "",
-      "time_text": "45분 전",
-      "published_ts": 1798402817,
-      "published_at": "2026-12-28 05:20:17",
-      "snippet": "KT클라우드 순이익 54% 줄어들어 KT ds·KT SAT도 순이익 감소세 지니뮤직 음원 이익은 73% 급감 이익 늘어난 에스테이트는 유임 [대한경제=최형균 기자]박윤영 KT 대표가 새 대표를 내정한 계열사들은 공통적으로 실적 부담이 큰 곳이다. KT클라우드와 KT지니뮤직, KT ds, KT SAT 네 곳 모두 올해 이익이...",
-      "is_important": true,
-      "important_sentence": "KT클라우드 순이익 54% 줄어들어 KT ds·KT SAT도 순이익 감소세 지니뮤직 음원 이익은 73% 급감 이익 늘어난 에스테이트는 유임 [대한경제=최형균 기자]박윤영 KT 대표가 새 대표를 내정한 계열사들은 공통적으로 실적 부담이 큰 곳이다.",
-      "summary_line": "KT클라우드와 KT지니뮤직, KT ds, KT SAT 네 곳 모두 올해 이익이..."
     }
   ]
 }
