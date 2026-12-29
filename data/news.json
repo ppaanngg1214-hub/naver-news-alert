@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 21:23:06",
+  "updated_at": "2026-12-29 22:32:29",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -67,6 +67,33 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=159169",
+      "title": "[청년뉴스] 용인FC, 스포츠산업 인재육성 프로그램 ‘필드워커’ 1기 성...",
+      "press": "베이비뉴스",
+      "reporter": "",
+      "time_text": "6분 전",
+      "published_ts": 1798550789,
+      "published_at": "2026-12-29 22:26:29",
+      "snippet": "◇ KT, 청년의 2027년 응원하는 ‘Y아티스트 럭키 캘린더’ 공개 KT(대표이사 박윤영)가 청년들의 새해 행운을 응원하는 ‘2027 Y아티스트 럭키 캘린더(LuckY Calendar)’를 선보인다고 29일 밝혔다. 이번 캘린더는 KT의 20대 브랜드 ‘Y’가 운영하는 청년 창작자 지원 프로그램 ‘Y아티스트’ 활동의 하나로...",
+      "is_important": true,
+      "important_sentence": "◇ KT, 청년의 2027년 응원하는 ‘Y아티스트 럭키 캘린더’ 공개 KT(대표이사 박윤영)가 청년들의 새해 행운을 응원하는 ‘2027 Y아티스트 럭키 캘린더(LuckY Calendar)’를 선보인다고 29일 밝혔다.",
+      "summary_line": "이번 캘린더는 KT의 20대 브랜드 ‘Y’가 운영하는 청년 창작자 지원 프로그램 ‘Y아티스트’ 활동의 하나로..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.koreatimes.co.kr/path/A2026122920380003568",
+      "title": "About 398,000 records of foreign nationals likely leaked in cyberattacks ...",
+      "press": "코리아타임스",
+      "reporter": "",
+      "time_text": "1시간 전",
+      "published_ts": 1798547549,
+      "published_at": "2026-12-29 21:32:29",
+      "snippet": "A breach at KT exposed personal information on about 22,000 customers, while 368 customers were affected by unauthorized micropayments. A breach at Lotte Card exposed data on about 2.97 million customers. In November 2025, Coupang said a breach affected 33.7 million...",
+      "is_important": false,
+      "summary_line": "A breach at KT exposed personal information on about 22,000 customers, while 368 customers were affected by unauthorized micropayments."
+    },
     {
       "keyword": "KT",
       "url": "https://news.jtbc.co.kr/article/NB12335384?influxDiv=NAVER",
@@ -4062,33 +4089,6 @@
       "is_important": true,
       "important_sentence": "참여 기업 중 KT는 오는 31일부터 '이음큐브'에서 대화만으로 KTX 운행 정보와 잔여 좌석을 조회하고 승차권 예매와 결제까지 할 수 있는 기능을 제공할 예정입니다.",
       "summary_line": "SK텔레콤은 AI 전화 서비스 '에이닷올'에서 연락처에 저장된 사람의 이름만 말해도 전화를 걸 수 있도록 개선했습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://n.news.naver.com/mnews/article/417/0001169332?sid=105",
-      "title": "AI발 메모리 쇼크에 클라우드 요금 '들썩'",
-      "press": "시대신문",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1798405200,
-      "published_at": "2026-12-28 06:00:00",
-      "snippet": "KT클라우드는 접속 요청을 여러 서버로 나눠 보내는 '로드밸런서'의 시간당 사용료를 20원에서 42원으로 인상했다. 신규 고객에게는 지난 7월부터 적용했고 기존 고객에게는 내년 1월 사용분부터 적용한다. 해외도 사정은 비슷하다. 프랑스 OVH클라우드는 지난 9월부터 전용 서버 요금을 2024년형은 평균 28...",
-      "is_important": false,
-      "body_preview": "서버값 1년 새 2~4배 급등 카카오·카페24·KT 줄인상장기계약 업체는 부담 덜해가격 안정은 2028년 이후 /클립아트코리아클라우드 서비스 요금이 잇따라 오르고 있다. AI(인공지능) 확산으로 메모리 반도체 가격이 뛰면서 서버 원가가 높아진 영향이다. 국내외 업체들이 차례로 인상에 나서면서 서버와 저장공간을 빌려 쓰는 기업들의 비용 부담도 커지고 있다.클라우드 요금은 그동안 꾸준히 내려가는 추세였다. 이용자가 늘수록 서버와 데이터센터 운영 효율이 높아져 요금을 낮출 여력이 생겼기 때문이다. 실제로 글로벌 1위 업체 아마존웹서비스(AWS)는 2006년부터 2023년 9월까지 134차례 가격을 내렸다.이런 흐름은 AI 데이터센터가 늘면서 바뀌었다. 메모리 수요가 공급을 앞지르자 서버 가격도 뛰었다. 미국의 IT 전문 시장조사·자문업체 가트너에 따르면 올해 서버 가격은 지난해보다 2~4배 올랐다. 서버 제조원가에서 메모리가 차지하는 비중도 2015년 39%에서 올해 59%로 높아졌다.원가 부담이 커지자 국내 업체들은 요금 인상에 나섰다. 카카오엔터프라이즈는 지난 1일부터 카카오클라우드 가상서버 일부 상품의 요금을 올렸다. 인상 폭은 메모리 비중이 높은 상품에서 가장 컸다. 메모리 최적화 상품(r2a.large)은 시간당 134원에서 162.5원으로 약 21% 올랐다. 회사 관계자는 \"메모리 등 부품 가격 상승에 따른 원가 부담을 반영했다\"고 밝혔다.카페24도 지난 8월 서버를 통째로 빌려주는 '퀵서버호스팅' 스타트업 상품의 신규 고객 요금을 월 9만원에서 11만원으로 인상했다. 서버·메모리·스토리지 등 핵심 부품",
-      "summary_line": "서버값 1년 새 2~4배 급등 카카오·카페24·KT 줄인상장기계약 업체는 부담 덜해가격 안정은 2028년 이후 /클립아트코리아클라우드 서비스 요금이 잇따라 오르고 있다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.g-enews.com/view.php?ud=2026122805264193292bd56fbc3c_1",
-      "title": "[위성 vs 지상망]中 지리차, ‘중국판 스타링크’ 위성 72기 완성…현대...",
-      "press": "글로벌이코노믹",
-      "reporter": "",
-      "time_text": "23분 전",
-      "published_ts": 1798404137,
-      "published_at": "2026-12-28 05:42:17",
-      "snippet": "상용·오프로드 시장에서는 '위성 기본 탑재'가 차별화된 상품성으로 작동할 수 있다. 한국 통신사(SKT·KT·LGU+)와 전장 모뎀·안테나 업계 입장에서는 지리의 독자망 구축이 3GPP 비지상망(NTN) 기반 제휴 모델과 경쟁하며 차량용 위성 단말기 검토 압박을 키울 가능성이 있다. 진형근 글로벌이코노믹 기자",
-      "is_important": false,
-      "summary_line": "상용·오프로드 시장에서는 '위성 기본 탑재'가 차별화된 상품성으로 작동할 수 있다."
     }
   ]
 }
