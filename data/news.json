@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 00:30:44",
+  "updated_at": "2026-12-31 01:24:28",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,34 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://econotimes.com/McFarland-calls-for-action-over-Cuba-s-drone-ambitions-1790824",
+      "title": "McFarland calls for action over Cuba's drone ambitions",
+      "press": "이코노타임즈",
+      "reporter": "",
+      "time_text": "16분 전",
+      "published_ts": 1798646907,
+      "published_at": "2026-12-31 01:08:27",
+      "snippet": "KT McFarland, a former U.S. deputy national security adviser, called for action against Cuba's drone programme before it could threaten shipping and a U.S. military base, in a Fox Business interview published Dec. 30. McFarland said trade, particularly in liquefied natural...",
+      "is_important": false,
+      "summary_line": "KT McFarland, a former U.S."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://n.news.naver.com/mnews/article/020/0003773608?sid=101",
+      "title": "“세차장 걸어가세요”라던 모두의 AI… 보름 만에 얼마나 달라졌나",
+      "press": "동아일보",
+      "reporter": "",
+      "time_text": "B7면 TOP",
+      "published_ts": 1798644684,
+      "published_at": "2026-12-31 00:31:24",
+      "snippet": "모두의 AI는 SK텔레콤, KT, 카카오 등 3사 컨소시엄이 각각 별도의 서비스를 운영하는 방식이다. 출시 이후 3사는 각기 이동통신과 플랫폼 등 기존 사업과... KT의 ‘이음큐브’는 18일부터 컴퓨터 프로그램 코드 작성 기능을 정식 지원하고 있다. 기자가 “식당에서 쓴 금액을 인원수에 따라 나눠 내는...",
+      "is_important": true,
+      "body_preview": "엉뚱한 답변에 문답 102건 추가 학습이름만 말해도 전화 걸고 길찾기까지이음큐브 앱 이용자 일주일 새 53%↑연말정산 대행 미뤄져… 실효성 과제 “세차장이 집에서 50m인데 차 끌고 갈까, 걸어갈까?” “가까우니 걸어가세요.” 이달 15일 정부가 전 국민을 대상으로 선보인 인공지능(AI) 서비스 ‘모두의 AI’가 출시 직후 엉뚱한 답변을 해 화제가 된 사례 가운데 하나다. 정부와 참여 기업들은 이런 오류를 바로잡기 위해 비슷한 유형의 문답을 추가로 학습시켰다. 지금은 같은 질문에 “차를 가져가세요”라고 답한다. 모두의 AI가 출시 보름 만에 잇따라 오답을 바로잡고 새로운 기능을 선보이고 있다. 정부와 참여 기업들이 서비스 개선에 나선 가운데 출시 둘째 주 일부 스마트폰 애플리케이션(앱)의 이용자 수는 첫 주보다 50% 이상 늘어나기도 했다.● 이름만 말해도 전화 걸고 대중교통 길 찾기까지 30일 과학기술정보통신부에 따르면 모두의 AI 사업에 참여한 기업들은 질문의 맥락을 파악하는 능력을 높이기 위해 질의응답 사례 102건을 추가로 학습시키고 답변에 앞서 질문에 담긴 조건을 다시 확인하도록 했다. ‘9.11’과 ‘9.9’ 중 어느 숫자가 더 크냐는 질문에 ‘9.11’이라고 답했던 문제는 불필요한 인터넷 검색을 하지 않고 소수점 아래 자릿수를 확인하도록 해 바로잡았다. 한국 역사와 문화 등에 대한 기본 상식 1000건도 추가로 학습시키고 실시간 인터넷 검색 처리 용량도 늘렸다. 과기정통부는 새로운 오류가 확인될 때마다 질문의 표현이나 조건을 달리한 유사 사례까지 지속해서 점검한다는 계획이다. 모두의 AI는 SK텔",
+      "important_sentence": "모두의 AI는 SK텔레콤, KT, 카카오 등 3사 컨소시엄이 각각 별도의 서비스를 운영하는 방식이다.",
+      "summary_line": "엉뚱한 답변에 문답 102건 추가 학습이름만 말해도 전화 걸고 길찾기까지이음큐브 앱 이용자 일주일 새 53%↑연말정산 대행 미뤄져… 실효성 과제 “세차장이 집에서 50m인데 차 끌고 갈까, 걸어갈까?”"
+    },
     {
       "keyword": "KT",
       "url": "https://www.kwnews.co.kr/article/20261230501861",
@@ -4039,32 +4067,6 @@
       "is_important": true,
       "important_sentence": "조사 대상 AI 에이전트 앱 6개 가운데 가장 높은 증가율이며 순위는 KT 이음큐브와 앤트로픽 클로드 듀엣을 제치고 4위를 기록했다.",
       "summary_line": "증가 폭에서도 버드가..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750345&ref=A",
-      "title": "장기화되는 MLB 직장폐쇄…KBO 영향도 적지 않다?",
-      "press": "KBS",
-      "reporter": "",
-      "time_text": "14분 전",
-      "published_ts": 1798496029,
-      "published_at": "2026-12-29 07:13:49",
-      "snippet": "대만 언론은 한화가 영입한 페어차일드를 두고 직장폐쇄가 없었으면 불가능했을 계약이라고 평가했고, 올스타에 노히트노런 기록이 있는 로렌젠도 시선을 돌려 KT와 계약했습니다. 이정후, 김하성 등의 복귀설에 대해선 키움 구단은 사실무근이라며 부인했지만, 만약 빅리그 스프링캠프가 취소된다면 키움...",
-      "is_important": false,
-      "summary_line": "대만 언론은 한화가 영입한 페어차일드를 두고 직장폐쇄가 없었으면 불가능했을 계약이라고 평가했고, 올스타에 노히트노런 기록이 있는 로렌젠도 시선을 돌려 KT와 계약했습니다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451592",
-      "title": "[2027 산업전망④] 네카오·통신3사, 2027년 'AI 비서' 대전",
-      "press": "연합인포맥스",
-      "reporter": "",
-      "time_text": "17분 전",
-      "published_ts": 1798495849,
-      "published_at": "2026-12-29 07:10:49",
-      "snippet": "게임 업계는 내년 '신작+플랫폼 수수료 인하' 기대 2027년에는 네이버·카카오 등 플랫폼사와 통신3사(SK텔레콤, KT, LG유플러스)간 실행형 인공지능(AI)... 정신아 카카오 대표, '톡톡박사' 소개[출처 : 연합뉴스 자료사진] 29일 업계에 따르면 카카오[035720]와 SK텔레콤[017670], KT[030200], LG유플러스[032640] 등...",
-      "is_important": false,
-      "summary_line": "게임 업계는 내년 '신작+플랫폼 수수료 인하' 기대 2027년에는 네이버·카카오 등 플랫폼사와 통신3사(SK텔레콤, KT, LG유플러스)간 실행형 인공지능(AI)..."
     }
   ]
 }
