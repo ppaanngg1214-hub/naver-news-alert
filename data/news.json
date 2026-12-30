@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 21:42:43",
+  "updated_at": "2026-12-30 22:44:10",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=570056",
+      "title": "가스공사, 올해 최종전 '3연승 피날레'",
+      "press": "대구신문",
+      "reporter": "",
+      "time_text": "39분 전",
+      "published_ts": 1798635909,
+      "published_at": "2026-12-30 22:05:09",
+      "snippet": "가스공사는 내년 1월 2일 수원 KT전을 시작으로 3일과 6일 서울 SK, 9일 고양 소노를 차례로 대구체육관으로 불러들인다. 새해 첫 4경기를 모두 홈에서... 안정적인 수비가 승부의 열쇠가 될 전망이다. 가스공사는 내년 1월 2일 오후 2시 대구체육관에서 수원 KT를 상대로 정규리그 3라운드 홈 경기를 치른다.",
+      "is_important": false,
+      "summary_line": "가스공사는 내년 1월 2일 수원 KT전을 시작으로 3일과 6일 서울 SK, 9일 고양 소노를 차례로 대구체육관으로 불러들인다."
+    },
     {
       "keyword": "KT",
       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314245",
@@ -4052,20 +4065,6 @@
       "snippet": "28일 IT업계에 따르면 최근 한 달 사이 네이버클라우드와 KT클라우드, NHN클라우드 서비스에서 연이어 침해사고가 발생했다. 고객사 클라우드를 대신... KT클라우드에서는 18일 제휴 형태로 제공하는 기업용 그룹웨어 '비즈오피스'가 SQL 인젝션 공격을 받았다. 이메일 주소 7만7000여건과 휴대전화번호 등...",
       "is_important": false,
       "summary_line": "28일 IT업계에 따르면 최근 한 달 사이 네이버클라우드와 KT클라우드, NHN클라우드 서비스에서 연이어 침해사고가 발생했다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.kukinews.com/article/view/kuk202612220180?mtm_campaign=naver",
-      "title": "‘모두아이’ 잡도리하면 똑똑해질까 [취재진담]",
-      "press": "쿠키뉴스",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1798491776,
-      "published_at": "2026-12-29 06:02:56",
-      "snippet": "카카오 ‘톡톡박사’와 KT ‘이음큐브’는 학습용 데이터를 최대 5년간 보관한다. 톡톡박사의 경우 별도 동의를 받으면 개인정보 보호 조치를 거친 정보를 LG유플러스와 LG AI연구원에도 제공한다. SK텔레콤 ‘에이닷올’은 품질 개선용 음성정보 수집 기능을 켠 이용자의 텍스트와 음성 정보를 비식별 처리해...",
-      "is_important": true,
-      "important_sentence": "카카오 ‘톡톡박사’와 KT ‘이음큐브’는 학습용 데이터를 최대 5년간 보관한다.",
-      "summary_line": "톡톡박사의 경우 별도 동의를 받으면 개인정보 보호 조치를 거친 정보를 LG유플러스와 LG AI연구원에도 제공한다."
     }
   ]
 }
