@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 20:52:54",
+  "updated_at": "2026-12-30 21:42:43",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,19 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314245",
+      "title": "유연석, 대상 후보 제외 이유",
+      "press": "톱스타뉴스",
+      "reporter": "",
+      "time_text": "34분 전",
+      "published_ts": 1798632523,
+      "published_at": "2026-12-30 21:08:43",
+      "snippet": "오는 2027년 하반기 ENA와 KT 지니 TV를 통해 공개될 예정이다. 이 밖에도 유연석은 개인 유튜브 채널 '주말연석극'을 통해 토크 콘텐츠와 취미 생활 등을 공개하며 팬들과 소통하고 있다. 올해 법정 판타지와 심리 스릴러를 오가며 연기 변신을 시도한 유연석이 내년에는 타임슬립 로맨스로 안방극장에...",
+      "is_important": false,
+      "summary_line": "오는 2027년 하반기 ENA와 KT 지니 TV를 통해 공개될 예정이다."
+    },
     {
       "keyword": "KT",
       "url": "https://n.news.naver.com/mnews/article/032/0003492291?sid=110",
@@ -4053,19 +4066,6 @@
       "is_important": true,
       "important_sentence": "카카오 ‘톡톡박사’와 KT ‘이음큐브’는 학습용 데이터를 최대 5년간 보관한다.",
       "summary_line": "톡톡박사의 경우 별도 동의를 받으면 개인정보 보호 조치를 거친 정보를 LG유플러스와 LG AI연구원에도 제공한다."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004294",
-      "title": "국내 클라우드 업계 잇단 침해사고…보안 역량·책임 체계 시험대",
-      "press": "IT조선",
-      "reporter": "",
-      "time_text": "5분 전",
-      "published_ts": 1798491776,
-      "published_at": "2026-12-29 06:02:56",
-      "snippet": "KT클라우드는 21일 개인정보 유출을 확인해 고객에게 알리면서도 \"파일 반출은 없었다\"고 설명했다. 비즈오피스는 가온아이가 개발·운영하는 외부 솔루션으로 KT클라우드의 핵심 클라우드 기반 시설 자체가 침해된 것은 아니다. 다만 자사 브랜드로 제공하는 서비스에서 기본적인 웹 취약점이 뚫린 만큼...",
-      "is_important": false,
-      "summary_line": "KT클라우드는 21일 개인정보 유출을 확인해 고객에게 알리면서도 \"파일 반출은 없었다\"고 설명했다."
     }
   ]
 }
