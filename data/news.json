@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 04:40:25",
+  "updated_at": "2027-01-01 05:22:04",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,20 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "KT",
+      "url": "https://www.ajunews.com/view/20261230110907640",
+      "title": "[한국경제, NEXT 20] 2047년, 우리가 살아갈 세상…AI가 가르치고 로봇이...",
+      "press": "아주경제",
+      "reporter": "",
+      "time_text": "20분 전",
+      "published_ts": 1798747323,
+      "published_at": "2027-01-01 05:02:03",
+      "snippet": "맞춤형 교육·예방 중심 의료 확산…평생직장 대신 평생학습 시대 기술 발전이 가져올 시간의 여유…삶의 질이 국가 발전 척도로 아주경제=박기락 기자 kirock@ajunews.com 정부의 대국민 인공지능(AI) 서비스 '모두의 AI' 정식 출시 첫날인 2026년 12월 15일 서울 종로구 KT플라자 광화문온맞이점에서 시연되는 KT...",
+      "is_important": true,
+      "important_sentence": "…삶의 질이 국가 발전 척도로 아주경제=박기락 기자 kirock@ajunews.com 정부의 대국민 인공지능(AI) 서비스 '모두의 AI' 정식 출시 첫날인 2026년 12월 15일 서울 종로구 KT…",
+      "summary_line": "맞춤형 교육·예방 중심 의료 확산…평생직장 대신 평생학습 시대 기술 발전이 가져올 시간의 여유…삶의 질이 국가 발전 척도로 아주경제=박기락 기자 kirock@ajunews.com 정부의 대국민 인공지능(AI) 서비스 '모두의 AI' 정식 출시 첫날인 2026년 12월 15일 서울 종로구 KT플라자 광화문온맞이점에서 시연되는 KT..."
+    },
     {
       "keyword": "KT",
       "url": "https://m.sports.naver.com/basketball/article/065/0000307164",
@@ -4068,19 +4082,6 @@
       "snippet": "NHN클라우드 침해 사고로 NHN페이코 회원 약 570만 명 등의 개인정보가 유출됐다. KT클라우드 기업용 그룹웨어에서는 무단 정보 조회가 일어났다. LG CNS는 클라우드PC 관리 서버가 해킹을 당해 LG전자, LG에너지솔루션 등 주요 계열사들이 한동안 업무망 접속에 차질을 빚었다. 정부 긴급 소집…\"열쇠 바꾸는...",
       "is_important": false,
       "summary_line": "NHN클라우드 침해 사고로 NHN페이코 회원 약 570만 명 등의 개인정보가 유출됐다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771458",
-      "title": "'취임 5년' 구자은 회장, 양손잡이 경영으로 LS 매출·영업익 3배 껑충....",
-      "press": "소비자가 만드는 신문",
-      "reporter": "",
-      "time_text": "42분 전",
-      "published_ts": 1798579000,
-      "published_at": "2026-12-30 06:16:40",
-      "snippet": "2023년 5월 강원도 동해사업장에 초고압직류송전(HVDC) 해저케이블 전용 공장을 준공했고, 3달 뒤에는 LS전선이 해저케이블 시공 전문업체인 KT서브마린(현 LS마린솔루션)을 인수했다. 케이블 생산부터 시공까지 아우르는 사업 체계를 구축한 것이다. 구 회장은 지난해 11월 LS마린솔루션 지분을...",
-      "is_important": false,
-      "summary_line": "2023년 5월 강원도 동해사업장에 초고압직류송전(HVDC) 해저케이블 전용 공장을 준공했고, 3달 뒤에는 LS전선이 해저케이블 시공 전문업체인 KT서브마린(현 LS마린솔루션)을 인수했다."
     }
   ]
 }
