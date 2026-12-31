@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:42:46",
+  "updated_at": "2027-01-01 07:23:53",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,72 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "다크웹",
+      "url": "https://n.news.naver.com/mnews/article/001/0016530955?sid=105",
+      "title": "[뚫는AI 막는AI] ⑤ AI 해커는 AI로 잡는다…사이버 방어 대전환",
+      "press": "연합뉴스",
+      "reporter": "",
+      "time_text": "10분 전",
+      "published_ts": 1798755227,
+      "published_at": "2027-01-01 07:13:47",
+      "snippet": "김 CPO는 \"소스코드 점검만으로는 공격자들이 어떤 취약점을 눈여겨보고 공격 도구를 얼마나 쉽게 확보하는지 파악하기 어렵다\"며 다크웹·텔레그램 기반 위협 인텔리전스(CTI)의 필요성을 강조했다. 김 CPO는 또 \"북한 배후 해킹 조직의 공격 수법과 국내 공공·금융기관 보안 체계에 대한 높은 이해도가 한국...",
+      "is_important": false,
+      "summary_line": "김 CPO는 \"소스코드 점검만으로는 공격자들이 어떤 취약점을 눈여겨보고 공격 도구를 얼마나 쉽게 확보하는지 파악하기 어렵다\"며 다크웹·텔레그램 기반 위협 인텔리전스(CTI)의 필요성을 강조했다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004561",
+      "title": "새해 통신사 멤버십 재산정… VIP 사라지나",
+      "press": "IT조선",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1798754447,
+      "published_at": "2027-01-01 07:00:47",
+      "snippet": "SK텔레콤이 가입 기간에 따라 납부액 기준을 차등 적용하는 것과 달리 KT와 LG유플러스는 여러 통신서비스의 이용금액을 합산해 멤버십 등급을 산정한다. KT와 LG유플러스는 2025년 11월부터 2026년 10월까지의 휴대전화·인터넷·인터넷멀티미디어방송(IPTV)·인터넷전화 이용금액을 합산한다. KT는 집전화...",
+      "is_important": false,
+      "summary_line": "SK텔레콤이 가입 기간에 따라 납부액 기준을 차등 적용하는 것과 달리 KT와 LG유플러스는 여러 통신서비스의 이용금액을 합산해 멤버십 등급을 산정한다."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=133458",
+      "title": "[루키 신년 인터뷰 ①] 12년 만에 돌아온 김상식 감독의 진심 \"우리의 목...",
+      "press": "루키",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1798754447,
+      "published_at": "2027-01-01 07:00:47",
+      "snippet": "그는 \"오래전 SBS 시절부터 정관장(KT&G)에 오래 있었고 삼성에도 2년 있었는데, 와보니 시설이 그대로 다 좋더라고요\"라며 \"옛날 생각도 나고 좋은 기억도... 실제로 5연패를 끊어낸 KT전의 경우 라커룸 분위기도 이전과는 사뭇 달랐다는 후문이다. 이날 삼성은 큰 리드를 지키지 못하고 경기 막판 추격을 허용하는...",
+      "is_important": false,
+      "summary_line": "그는 \"오래전 SBS 시절부터 정관장(KT&G)에 오래 있었고 삼성에도 2년 있었는데, 와보니 시설이 그대로 다 좋더라고요\"라며 \"옛날 생각도 나고 좋은 기억도..."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004130",
+      "title": "[금융 빅블러 ③] 카드없는 결제 시대… 무한경쟁 시작됐다",
+      "press": "IT조선",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1798754447,
+      "published_at": "2027-01-01 07:00:47",
+      "snippet": "신한카드와 하나카드는 SK텔레콤, BC카드는 KT와 손잡고 정부의 대국민 AI 서비스인 '모두의 AI'에 결제 기능을 넣는 작업을 하고 있다. 2027년 상반기 출시가 목표다. BC카드는 피클과도 업무협약을 맺고 상품 검색부터 결제까지 AI가 맡는 '에이전틱 페이'를 검증하기로 했다. KB국민카드는 온라인 결제 기술 기업...",
+      "is_important": true,
+      "important_sentence": "신한카드와 하나카드는 SK텔레콤, BC카드는 KT와 손잡고 정부의 대국민 AI 서비스인 '모두의 AI'에 결제 기능을 넣는 작업을 하고 있다.",
+      "summary_line": "2027년 상반기 출시가 목표다."
+    },
+    {
+      "keyword": "단독 KT",
+      "url": "https://n.news.naver.com/mnews/article/031/0001088782?sid=105",
+      "title": "올해 5G SA 시대 열린다⋯이통3사 특화 서비스 경쟁 본격화",
+      "press": "아이뉴스24",
+      "reporter": "",
+      "time_text": "23분 전",
+      "published_ts": 1798754447,
+      "published_at": "2027-01-01 07:00:47",
+      "snippet": "2021년 7월 KT에 이어 지난해 11월 30일 LG유플러스와 12월 1일 SK텔레콤이 5G SA 전국망 서비스를 시작했다. 기존 5G 비단독모드(NSA)는 통신망 접속과 제어 과정에서 LTE망을 활용한다. 반면 SA는 기지국부터 핵심망(코어망)까지 5G 기술로 구성한다. 통신 지연시간을 줄이고 스마트폰의 배터리 효율을 개선할 수...",
+      "is_important": false,
+      "summary_line": "2021년 7월 KT에 이어 지난해 11월 30일 LG유플러스와 12월 1일 SK텔레콤이 5G SA 전국망 서비스를 시작했다."
+    },
     {
       "keyword": "kt개인정보",
       "url": "https://n.news.naver.com/mnews/article/014/0005627400?sid=105",
@@ -4015,72 +4081,6 @@
       "snippet": "관람객들은 전편보다 확장된 스케일과 생존 과정에서 느껴지는 긴장감에 호평을 보냈다. 한편 폴2: 데드포인트는 이날부터 KT 지니 TV, SK B tv, LG U+ TV, 스튜디오 초이스, 스카이라이프, 웨이브, 쿠팡플레이, 왓챠, 티빙, 구글플레이 등에서 만나볼 수 있다. 사진=바이포엠스튜디오",
       "is_important": false,
       "summary_line": "관람객들은 전편보다 확장된 스케일과 생존 과정에서 느껴지는 긴장감에 호평을 보냈다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509873",
-      "title": "강남구, \"겨울방학에 AI 배워요\" 강남인강 무료 특강 운영",
-      "press": "이뉴스투데이",
-      "reporter": "",
-      "time_text": "9분 전",
-      "published_ts": 1798585526,
-      "published_at": "2026-12-30 08:05:26",
-      "snippet": "구가 운영하는 강남구청 인터넷수능방송(이하 강남인강)은 KT와 협력해 12월 30일부터 내년 2월 28일까지 'AICE(AI Certificate for Everyone) 학습과정'을 무료로 운영한다. AICE는 KT가 개발하고 한국경제신문이 주관하는 인공지능 능력시험으로, AI를 올바르게 이해하고 활용하는 역량을 평가한다. 구는 지난...",
-      "is_important": false,
-      "summary_line": "구가 운영하는 강남구청 인터넷수능방송(이하 강남인강)은 KT와 협력해 12월 30일부터 내년 2월 28일까지 'AICE(AI Certificate for Everyone) 학습과정'을 무료로 운영한다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725881",
-      "title": "내년 정보보호 공시 대폭 확대…기업 보안 투자 확대 주목",
-      "press": "디지털투데이",
-      "reporter": "",
-      "time_text": "14분 전",
-      "published_ts": 1798585226,
-      "published_at": "2026-12-30 08:00:26",
-      "snippet": "일례로 통신 3사의 지난해 정보보호 투자액은 KT가 약 1276억원으로 가장 많았다. SK텔레콤이 약 1111억원, LG유플러스가 약 966억원으로 뒤를 이었다. 그러나 IT 투자 대비 정보보호 투자 비중은 투자액이 가장 적었던 LG유플러스가 7.7%로 가장 높았다. SKT는 7.2%, KT는 6.3%였다. 정보보호 전담 인력 규모와 IT 인력...",
-      "is_important": false,
-      "summary_line": "일례로 통신 3사의 지난해 정보보호 투자액은 KT가 약 1276억원으로 가장 많았다."
-    },
-    {
-      "keyword": "KT",
-      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35625",
-      "title": "[기획] 식탁 위로 번진 KT‧티오더 '테이블오더 전쟁'",
-      "press": "알티케이뉴스",
-      "reporter": "",
-      "time_text": "28분 전",
-      "published_ts": 1798584386,
-      "published_at": "2026-12-30 07:46:26",
-      "snippet": "수원의 한 식당에 올라와 있는 티 오더 공개호소문 / 남기두 기자 티오더는 지난 10월부터 전국에 누적 약 35만 대가 깔린 자사 태블릿에 KT 비판 기사와 권성택 대표 명의의 'KT 박윤영 대표님께 드리는 공개 호소문'을 띄웠다. KT는 11월 6일 서울남부지법에 게시물 삭제와 게시금지 가처분을 신청했다. 이번...",
-      "is_important": true,
-      "important_sentence": "…부터 전국에 누적 약 35만 대가 깔린 자사 태블릿에 KT 비판 기사와 권성택 대표 명의의 'KT 박윤영 대표님께 드리는 공개 호소문'을 띄웠다.",
-      "summary_line": "수원의 한 식당에 올라와 있는 티 오더 공개호소문 / 남기두 기자 티오더는 지난 10월부터 전국에 누적 약 35만 대가 깔린 자사 태블릿에 KT 비판 기사와 권성택 대표 명의의 'KT 박윤영 대표님께 드리는 공개 호소문'을 띄웠다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.itdaily.kr/news/articleView.html?idxno=243894",
-      "title": "[해저케이블①] AIDC 늘어나는데…바닷속 연결망 충분한가",
-      "press": "아이티데일리",
-      "reporter": "",
-      "time_text": "26분 전",
-      "published_ts": 1798582233,
-      "published_at": "2026-12-30 07:10:33",
-      "snippet": "전명준 KT 본부장은 올해 열린 AI 인프라 행사에서 \"글로벌 빅테크의 투자가 AI 허브 국가를 중심으로 확대되는 만큼, 한국도 글로벌 네트워크 인프라... 한국의 경우 통신 3사(KT·SK브로드밴드‧LG유플러스)가 이러한 국제 연결망 확보의 중심 역할을 맡고 있다. 각사는 기존 국제망을 바탕으로 신규 케이블...",
-      "is_important": false,
-      "summary_line": "전명준 KT 본부장은 올해 열린 AI 인프라 행사에서 \"글로벌 빅테크의 투자가 AI 허브 국가를 중심으로 확대되는 만큼, 한국도 글로벌 네트워크 인프라..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026122916365285698",
-      "title": "5G SA 전환부터 정책 변화까지…통신 3사 '탈바꿈'[2026 리뷰｜통신]",
-      "press": "뉴스웨이",
-      "reporter": "",
-      "time_text": "28분 전",
-      "published_ts": 1798582113,
-      "published_at": "2026-12-30 07:08:33",
-      "snippet": "KT는 2021년 국내 이동통신사 가운데 가장 먼저 5G SA를 도입했으며 지난 1일 SK텔레콤과 LG유플러스가 잇달아 SA 상용화에 나서면서 통신 3사 모두 SA... 지난 6월 LG유플러스를 시작으로 7월에는 KT와 SK텔레콤이 관련 요금제를 순차적으로 개편�으며, 고객들은 통합요금제 도입에 따라 월 2만원대 요금제로도 5G를...",
-      "is_important": false,
-      "summary_line": "KT는 2021년 국내 이동통신사 가운데 가장 먼저 5G SA를 도입했으며 지난 1일 SK텔레콤과 LG유플러스가 잇달아 SA 상용화에 나서면서 통신 3사 모두 SA..."
     }
   ]
 }
