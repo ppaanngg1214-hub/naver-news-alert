@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:32:42",
+  "updated_at": "2027-01-01 12:29:48",
   "cutoff_at": "2026-12-17 19:20:00",
   "tg_update_offset": 342010973,
   "config_snapshot": {
@@ -69,6 +69,46 @@
     "kt 모두의 AI"
   ],
   "articles": [
+    {
+      "keyword": "다크웹",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210650",
+      "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대...",
+      "press": "데일리시큐",
+      "reporter": "",
+      "time_text": "21분 전",
+      "published_ts": 1798772928,
+      "published_at": "2027-01-01 12:08:48",
+      "snippet": "■ 해킹 범죄 법정형 상향…다크웹 개인정보 불법유통 단속 강화 정부는 해킹 범죄에 대한 처벌 수위를 높이고 범죄수익을 차단하는 정책도 추진한다.... 다크웹과 텔레그램 등을 통해 유통되는 국내 기업의 탈취 데이터와 국민 개인정보에 대한 탐지·차단을 강화하고 불법적인 개인정보 구매·판매·유포...",
+      "is_important": false,
+      "summary_line": "■ 해킹 범죄 법정형 상향…다크웹 개인정보 불법유통 단속 강화 정부는 해킹 범죄에 대한 처벌 수위를 높이고 범죄수익을 차단하는 정책도 추진한다...."
+    },
+    {
+      "keyword": "KT",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=125422",
+      "title": "[새해 다시 뛰는 IT] 귀해진 반도체, 비싸진 완제품",
+      "press": "뉴스드림",
+      "reporter": "",
+      "time_text": "29분 전",
+      "published_ts": 1798772448,
+      "published_at": "2027-01-01 12:00:48",
+      "snippet": "이밖에 SK텔레콤·KT·LG유플러스 등 이동통신3사, 네이버·카카오 등 플랫폼업체들은 2027년 AI 관련 서비스를 본격적으로 사업화하기 위한 작업에 자원을 집중할 것으로 보인다. 기존 통신·광고·커머스 사업에 AI 기술을 접목해 수익성을 제고하고, AI 데이터센터와 기업용 AI 서비스 등에서 직접 매출을...",
+      "is_important": false,
+      "summary_line": "이밖에 SK텔레콤·KT·LG유플러스 등 이동통신3사, 네이버·카카오 등 플랫폼업체들은 2027년 AI 관련 서비스를 본격적으로 사업화하기 위한 작업에 자원을 집중할 것으로 보인다."
+    },
+    {
+      "keyword": "KT",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=763106",
+      "title": "[IT큐레이션] \"2027년, 난 여기서 에이전트에게 맡기는 선택을 해버려\"",
+      "press": "이코노믹리뷰",
+      "reporter": "",
+      "time_text": "29분 전",
+      "published_ts": 1798772448,
+      "published_at": "2027-01-01 12:00:48",
+      "snippet": "SK텔레콤의 '에이닷올'·KT의 '이음큐브'·카카오의 '톡톡박사'가 이 사업으로 태어났다. 이용자는 비서가 없어 고민하던 처지에서 누구를 해고할지 고민하는 처지가 됐다. 지갑을 맡기는 순간 에이전트 각축전이 벌어지는 가운데 이들이 진짜 비서가 되려면 결제 인프라에서 진가를 보여야 한다는 주장에 힘이...",
+      "is_important": true,
+      "important_sentence": "SK텔레콤의 '에이닷올'·KT의 '이음큐브'·카카오의 '톡톡박사'가 이 사업으로 태어났다.",
+      "summary_line": "이용자는 비서가 없어 고민하던 처지에서 누구를 해고할지 고민하는 처지가 됐다."
+    },
     {
       "keyword": "KT",
       "url": "https://kr.aving.net/news/articleView.html?idxno=1818734",
@@ -4042,46 +4082,6 @@
       "snippet": "카카오뱅크는 향후 고객의 금융 활동에 따른 개인화 정보 제공 기능을 강화할 방침이다. 한편, 국내 인터넷전문은행들은 AI 활용 범위를 단순 고객... 케이뱅크는 지난해 KT·KT클라우드·업스테이지와의 협업을 통해 금융 특화 프라이빗 LLM을 도입하고 광고심의, 고객센터 상담 등 내부 업무에 활용하고...",
       "is_important": false,
       "summary_line": "카카오뱅크는 향후 고객의 금융 활동에 따른 개인화 정보 제공 기능을 강화할 방침이다."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640025",
-      "title": "[테크家] 피클 ①ㅣ 아임웹 자사몰 연동·1천억 투자 유치…AI 에이전트...",
-      "press": "CBC뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1798595172,
-      "published_at": "2026-12-30 10:46:12",
-      "snippet": "● 2026-12-22 KT·LG유플러스, AI 스타트업 피클과 협력…인프라·통신 역량 결합 피클 (사진=연합뉴스) KT와 LG유플러스가 개인 인공지능(AI) 에이전트 스타트업 피클과 각각 업무협약(MOU)을 체결하며 AI 인프라와 통신 역량을 결합한 생태계 확장에 나섰다. KT는 서울 종로구 KT 광화문 웨스트사옥에서 피클과...",
-      "is_important": false,
-      "summary_line": "KT는 서울 종로구 KT 광화문 웨스트사옥에서 피클과..."
-    },
-    {
-      "keyword": "kt개인정보",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640025",
-      "title": "[테크家] 피클 ①ㅣ 아임웹 자사몰 연동·1천억 투자 유치…AI 에이전트...",
-      "press": "CBC뉴스",
-      "reporter": "",
-      "time_text": "1분 전",
-      "published_ts": 1798595172,
-      "published_at": "2026-12-30 10:46:12",
-      "snippet": "피클은 이번에 확보한 자금을 인공지능 에이전트의 업무 처리 능력 강화와 개인 맞춤형 서비스 고도화, 개인정보 보호 체계의 강화에 사용할... ● 2026-12-22 KT·LG유플러스, AI 스타트업 피클과 협력…인프라·통신 역량 결합 피클 (사진=연합뉴스) KT와 LG유플러스가 개인 인공지능(AI) 에이전트 스타트업...",
-      "is_important": false,
-      "summary_line": "피클은 이번에 확보한 자금을 인공지능 에이전트의 업무 처리 능력 강화와 개인 맞춤형 서비스 고도화, 개인정보 보호 체계의 강화에 사용할..."
-    },
-    {
-      "keyword": "KT",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640017",
-      "title": "[정치家] 배경훈 부총리 겸 과학기술정보통신부 장관 ⑦ㅣ \"글로벌 SMR 공...",
-      "press": "CBC뉴스",
-      "reporter": "",
-      "time_text": "7분 전",
-      "published_ts": 1798594812,
-      "published_at": "2026-12-30 10:40:12",
-      "snippet": "이 서비스는 정부의 지원 아래 SK텔레콤, KT, 카카오 등 3개 기업 컨소시엄이 개발했다. 출시 이후 3개 서비스의 일평균 이용자 수는 200만명을 넘었다.... 모두의 AI는 정부의 지원 아래 SK텔레콤, KT, 카카오 등 3개 컨소시엄이 각각 개발한 무료 AI 서비스로, 전날 정식으로 출시됐다. 배 부총리는 AI 에이전트가...",
-      "is_important": true,
-      "important_sentence": "모두의 AI는 정부의 지원 아래 SK텔레콤, KT, 카카오 등 3개 컨소시엄이 각각 개발한 무료 AI 서비스로, 전날 정식으로 출시됐다.",
-      "summary_line": "이 서비스는 정부의 지원 아래 SK텔레콤, KT, 카카오 등 3개 기업 컨소시엄이 개발했다."
     }
   ]
 }
